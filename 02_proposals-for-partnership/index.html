@@ -15,12 +15,14 @@
       var base = "/common_assets/";
       if (location.protocol === "file:") {
         var i = p.toLowerCase().indexOf("/sc_web/");
-        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../common_assets/";
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../common_assets/";
       }
       document.write('<link rel="stylesheet" href="' + base + 'common_new.css">');
       document.write('<script src="' + base + 'nav_new.js" defer><\/script>');
     })();
   </script>
+  <meta name="description" content="Redirecting to https://proposal.sistarcompany.com/ ..." />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","name":"Proposals for Partnership | *SC (SISTAR Company)","headline":"Proposals for Partnership | *SC (SISTAR Company)","url":"https://partnership.sistarcompany.com/02_proposals-for-partnership/","isPartOf":{"@type":"Organization","name":"*SC (SISTAR Company)","url":"https://sistarcompany.com/"}}</script>
 </head>
 <body>
   <p style="font-family:sans-serif;padding:32px;">
