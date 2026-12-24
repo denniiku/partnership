@@ -8,6 +8,19 @@
   <script>
     window.location.replace("https://proposal.sistarcompany.com/");
   </script>
+  <link rel="canonical" href="https://partnership.sistarcompany.com/02_proposals-for-partnership/" />
+  <script>
+    (function() {
+      var p = location.pathname.replace(/\\/g, "/");
+      var base = "/common_assets/";
+      if (location.protocol === "file:") {
+        var i = p.toLowerCase().indexOf("/sc_web/");
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../../common_assets/";
+      }
+      document.write('<link rel="stylesheet" href="' + base + 'common_new.css">');
+      document.write('<script src="' + base + 'nav_new.js" defer><\/script>');
+    })();
+  </script>
 </head>
 <body>
   <p style="font-family:sans-serif;padding:32px;">
