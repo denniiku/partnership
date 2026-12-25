@@ -505,3 +505,96 @@
   }
 })();
 /* === SC_GLOBAL_FOOTER_V20_END === */
+
+/* === SC_CANONICAL_ROUTE_BREADCRUMB_START === */
+(function () {
+  function getFolderDepth() {
+    var p = (location.pathname || "").replace(/\\/g, "/");
+    p = p.replace(/\/index\.html?$/i, "").replace(/^\/+|\/+$/g, "");
+    if (!p) return 0;
+    if (location.protocol === "file:") {
+      var lower = p.toLowerCase();
+      var idxMgnt = lower.indexOf("sc_web/mgnt");
+      if (idxMgnt !== -1) {
+        var restM = p.substring(idxMgnt + "sc_web/mgnt".length).replace(/^\/+|\/+$/g, "");
+        return restM ? restM.split("/").filter(Boolean).length : 0;
+      }
+      var idxWeb = lower.indexOf("sc_web/");
+      if (idxWeb !== -1) {
+        var afterWeb = p.substring(idxWeb + "sc_web/".length).replace(/^\/+|\/+$/g, "");
+        var segs = afterWeb ? afterWeb.split("/").filter(Boolean) : [];
+        // segs[0] is the domain repository folder itself (depth 0)
+        return segs.length > 1 ? segs.length - 1 : 0;
+      }
+    }
+    return p.split("/").filter(Boolean).length;
+  }
+
+  function initRouteBreadcrumbs() {
+    var routes = document.querySelectorAll(".sc-route, .breadcrumb, .page-path");
+    var depth = getFolderDepth();
+
+    for (var i = 0; i < routes.length; i++) {
+      var el = routes[i];
+      if (el.closest("#sc-left-nav")) continue;
+      if (el.querySelector(".sc-bc-wrap") || el.querySelector("a")) continue;
+
+      var raw = (el.textContent || "").replace(/\s+/g, " ").trim();
+      if (!raw) continue;
+
+      var parts = raw.split(/\s+-\s+/);
+      var wrap = document.createElement("span");
+      wrap.className = "sc-bc-wrap notranslate";
+      wrap.setAttribute("translate", "no");
+
+      // Cap clickable parent links to actual folder depth so links never escape domain root
+      var parentCount = depth > 0 && parts.length > 1 ? Math.min(depth, parts.length - 1) : 0;
+
+      for (var j = 0; j < parentCount; j++) {
+        if (j > 0) {
+          var sep = document.createElement("span");
+          sep.className = "sc-bc-sep";
+          sep.textContent = "-";
+          wrap.appendChild(sep);
+        }
+        var upLevels = depth - j;
+        var relHref = "";
+        for (var k = 0; k < upLevels; k++) {
+          relHref += "../";
+        }
+        relHref += "index.html";
+
+        var a = document.createElement("a");
+        a.className = "sc-bc-item";
+        a.href = relHref;
+        a.textContent = parts[j].trim();
+        wrap.appendChild(a);
+      }
+
+      if (parentCount > 0) {
+        var lastSep = document.createElement("span");
+        lastSep.className = "sc-bc-sep";
+        lastSep.textContent = "-";
+        wrap.appendChild(lastSep);
+      }
+
+      var currText = parts.slice(parentCount).join(" - ").trim();
+      var curr = document.createElement("span");
+      curr.className = "sc-bc-curr";
+      curr.textContent = currText;
+      wrap.appendChild(curr);
+
+      el.textContent = "";
+      el.appendChild(wrap);
+    }
+  }
+
+  window.scInitRouteBreadcrumbs = initRouteBreadcrumbs;
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initRouteBreadcrumbs);
+  } else {
+    initRouteBreadcrumbs();
+  }
+})();
+/* === SC_CANONICAL_ROUTE_BREADCRUMB_END === */
