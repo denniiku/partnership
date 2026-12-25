@@ -24,11 +24,9 @@ const PRIORITY_DOMAINS = [
   "intelligence-core",
   "scarlet-ai",
   "qubit-biz",
-  "challengers",
   "ir-pitchdeck",
   "partnership",
   "media",
-  "biz-directory",
   "biz-hub",
   "biz-galaxy"
 ];

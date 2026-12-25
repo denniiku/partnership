@@ -20,7 +20,7 @@ if (Test-Path $navJsPath) {
 
 # 2. 오직 공개 12개 도메인만 미러링 및 GitHub Push (mgnt는 100% 제외하여 절대 간섭하지 않음)
 $publicDomains = Get-ChildItem -Path $root -Directory | Where-Object {
-    $_.Name -notin @("common_assets", "mgnt", "mgt", ".github", ".vscode", ".agy") -and (Test-Path (Join-Path $_.FullName ".git"))
+    $_.Name -notin @("common_assets", "mgnt", "mgt", ".github", ".vscode", ".agy") -and ($_.Name -notlike "_*") -and (Test-Path (Join-Path $_.FullName ".git"))
 }
 
 foreach ($d in $publicDomains) {

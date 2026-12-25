@@ -10,8 +10,6 @@ $orderedDomains = @(
     @{ repo = "qubit-biz";         label = "qubit-biz" },
     @{ repo = "biz-galaxy";        label = "biz-galaxy" },
     @{ repo = "biz-hub";           label = "biz-hub" },
-    @{ repo = "biz-directory";     label = "biz-directory" },
-    @{ repo = "challengers";       label = "challengers" },
     @{ repo = "partnership";       label = "partnership" },
     @{ repo = "ir-pitchdeck";      label = "ir-pitchdeck" },
     @{ repo = "media";             label = "media" },
@@ -27,6 +25,7 @@ function Format-MenuTitle($folderName, $prefixIcon) {
     $clean = $clean -replace '-', ' '
     $clean = $clean -replace '~', '-'
     $clean = $clean -replace '\s+', ' '
+    if ($clean -eq "biz directory") { $clean = "biz-directory" }
     if ($clean -eq "sc") { $clean = "*sc" }
     # SC_CORP_LABELS_START
     elseif ($clean -eq "sistar korea") { $clean = "sistar korea co. ltd." }
@@ -36,7 +35,7 @@ function Format-MenuTitle($folderName, $prefixIcon) {
     # SC_CORP_LABELS_END
     elseif ($clean -eq "and i") { $clean = "& I" }
     elseif ($clean -eq "mall sistv") { $clean = "mall.sisTV" }
-    return "$prefixIcon $clean"
+    if ([string]::IsNullOrWhiteSpace($prefixIcon)) { return $clean } else { return "$prefixIcon $clean" }
 }
 
 $menuTree = @()
@@ -59,7 +58,25 @@ foreach ($d in $orderedDomains) {
     foreach ($dir2 in $allDirs2) {
         if ($ignoreDirs -notcontains $dir2.Name) { $lvl2Folders += $dir2 }
     }
-    $lvl2Folders = Sort-Object -InputObject $lvl2Folders -Property Name
+    $lvl2Folders = $lvl2Folders | Sort-Object -Property @{ Expression = {
+        if ($repoName -eq "sc-sistarcompany") {
+            switch ($_.Name) {
+                "01_sc"               { return "010" }
+                "02_sistar-intl"      { return "020" }
+                "03_intl-alliance"    { return "030" }
+                "sistar-korea"        { return "810" }
+                "sistar-bh-korea"     { return "820" }
+                "pt-sistar-indonesia" { return "830" }
+                "sistar-vietnam"      { return "840" }
+                "challengers"         { return "999" }
+                default               { return "500_" + $_.Name }
+            }
+        } elseif ($repoName -eq "biz-galaxy" -and $_.Name -match "biz-directory") {
+            return "999"
+        } else {
+            return $_.Name
+        }
+    } }
     # SC_CORP_ORDER_START
     if ($repoName -eq "sc-sistarcompany") {
         $corpOrder = @{ "sistar-korea" = "90_1"; "sistar-bh-korea" = "90_2"; "pt-sistar-indonesia" = "90_3"; "sistar-vietnam" = "90_4" }
@@ -72,7 +89,7 @@ foreach ($d in $orderedDomains) {
     foreach ($l2 in $lvl2Folders) {
         if (-not (Test-Path (Join-Path $l2.FullName "index.html"))) { continue }
 
-        $l2Title = Format-MenuTitle $l2.Name "\uD83D\uDD38"
+        if (($repoName -eq "sc-sistarcompany" -and $l2.Name -eq "challengers") -or ($repoName -eq "biz-galaxy" -and $l2.Name -eq "12_biz-directory")) { $l2Title = Format-MenuTitle $l2.Name "" } else { $l2Title = Format-MenuTitle $l2.Name "\uD83D\uDD38" }
         # SC_CORP_EXT_START
         if ($repoName -eq "sc-sistarcompany" -and $l2.Name -in @("sistar-korea", "sistar-bh-korea", "pt-sistar-indonesia", "sistar-vietnam")) {
             $corpEntry = @{
@@ -188,7 +205,7 @@ $navNewJs = @"
         l2Html += '<div class="sc-l2-item" data-l2="' + l2.path + '"><a class="sc-l2-link" href="' + l2Url + '"' + (l2.ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + l2.title + '</a>' + l3Html + '</div>';
       });
 
-      treeHtml += '<div class="sc-l1-item" data-repo="' + l1.repo + '"><a class="sc-l1-link" href="' + l1Url + '">' + l1.title + '</a><div class="sc-l2-wrap"><div class="sc-l2-inner">' + l2Html + '</div></div></div>';
+      treeHtml += '<div class="sc-l1-item" data-repo="' + l1.repo + '"><a class="sc-l1-link" href="' + l1Url + '">' + l1.title.replace(/^[\uD800-\uDBFF][\uDC00-\uDFFF]\s*|^[^\w*]+\s*/, '') + '</a><div class="sc-l2-wrap"><div class="sc-l2-inner">' + l2Html + '</div></div></div>';
     });
 
     const homeUrl = resolveUrl('sc-sistarcompany', '');

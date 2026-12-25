@@ -474,10 +474,10 @@
             '<a href="https://qubit-biz.sistarcompany.com/">qubit-biz</a>' +
             '<a href="https://biz-galaxy.sistarcompany.com/">biz-galaxy</a>' +
             '<a href="https://biz-hub.sistarcompany.com/">biz-hub</a>' +
-            '<a href="https://challengers.sistarcompany.com/">challengers</a>' +
+            '<a href="https://sistarcompany.com/challengers/">challengers</a>' +
             '<a href="https://partnership.sistarcompany.com/">partnership</a>' +
             '<a href="https://ir-pitchdeck.sistarcompany.com/">ir-pitchdeck</a>' +
-            '<a href="https://biz-directory.sistarcompany.com/">biz-directory</a>' +
+            '<a href="https://biz-galaxy.sistarcompany.com/12_biz-directory/">biz-directory</a>' +
             '<a href="https://media.sistarcompany.com/">media</a>' +
           '</div>' +
         '</div>' +

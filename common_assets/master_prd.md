@@ -20,8 +20,8 @@ The `*SC` digital universe comprises **three distinct public architectural tiers
   5. `qubit-biz` (`https://qubit-biz.sistarcompany.com`) — Open Showcase & Cross-Project Platform for `Cosmo Seed™` Business Models (`Qubit Factory™`, `Commerce™`, `Star™`, `Link™`, `Flow™`, `c.a.n.`, `4-Way Offsetting`).
   6. `biz-galaxy` (`https://biz-galaxy.sistarcompany.com`) — Shining Constellation of Active Industry Verticals (`SISTAR MedIX`, `SISPet` [`Dazzle`, `CA Korea`], `SISPharm`, `SISTAR Dx`, `Aquasis`, `SisAyurvedic`, `Mind Company`, `SISTAR Edu / FlexKids AI`, `SISMii`, `SISLoa`).
   7. `biz-hub` (`https://biz-hub.sistarcompany.com`) — *"Together Gets Stronger"* Co-Creation & Shared Infrastructure Hub (`Auto-Formulator`, `Rp 1,320` Micro-Sachet ODM, `Space Sharing`, `Zero Wastage`, `Mint` Franchises, `Studio Butter Int'l`).
-  8. `biz-directory` (`https://biz-directory.sistarcompany.com`) — Category-by-Category Open B2B Proposal & Corporate Directory *(Protected layout)*.
-  9. `challengers` (`https://challengers.sistarcompany.com`) — International SISTAR Family (`SISTAR Challengers`) Vibe Working & 30% Net-Profit-Sharing Portal (`S1–S6 Franchise-ship`).
+  8. `biz-directory` (`https://biz-galaxy.sistarcompany.com/12_biz-directory/`) — Category-by-Category Open B2B Proposal & Corporate Directory *(Protected layout)*.
+  9. `challengers` (`https://sistarcompany.com/challengers/`) — International SISTAR Family (`SISTAR Challengers`) Vibe Working & 30% Net-Profit-Sharing Portal (`S1–S6 Franchise-ship`).
   10. `partnership` (`https://partnership.sistarcompany.com`) — Global B2B Partner Motivation & Onboarding Gateway.
   11. `ir-pitchdeck` (`https://ir-pitchdeck.sistarcompany.com`) — Institutional & VC Investment Conviction Hub (Holding Equity, Project SPVs, Country JVs).
   12. `media` (`https://media.sistarcompany.com`) — Autonomous Content Forge (`SISTAR Studio` 10 daily assets/project) & Global Journalism (`The SISTAR Post`).
