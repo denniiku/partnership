@@ -9,9 +9,22 @@
   <link rel="canonical" href="https://proposal.sistarcompany.com/" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Proposals for Partnership","url":"https://proposal.sistarcompany.com/"}</script>
   <script>window.location.replace("https://proposal.sistarcompany.com/");</script>
+  <script>
+    (function() {
+      var p = location.pathname.replace(/\\/g, "/");
+      var base = "/common_assets/";
+      if (location.protocol === "file:") {
+        var i = p.toLowerCase().indexOf("/sc_web/");
+        base = i !== -1 ? "file://" + p.substring(0, i + 8) + "common_assets/" : "../common_assets/";
+      }
+      document.write('<link rel="stylesheet" href="' + base + 'common_new.css">');
+      document.write('<script src="' + base + 'nav_new.js" defer><\/script>');
+    })();
+  </script>
 </head>
-<body>
-  <main>
+<body class="sc-nav-open">
+  <main class="sc-monograph">
+    <p class="sc-route">partnership - proposals for partnership</p>
     <h1>Proposals for Partnership — Official *SC B2B Deal Room</h1>
     <p>Redirecting to <a href="https://proposal.sistarcompany.com/">https://proposal.sistarcompany.com/</a>...</p>
   </main>
