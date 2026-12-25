@@ -1385,3 +1385,82 @@ body.sc-nav-folded .sc-nav-bottom-icons {
   pointer-events: none !important;
 }
 /* === SC_L1_CUSTOM_BADGES_END === */
+
+/* === SC_NAV_TOP_BASELINE_ALIGN_START === */
+:root {
+  --sc-top-baseline-y: 46px;
+}
+
+@media (min-width: 769px) {
+  /* 1) 좌측 네비게이터 최상단 (*sc - sistar company) 상단 여백을 본문 루트 라인과 동일하게 하향 정렬 */
+  body.sc-nav-open #sc-left-nav .sc-nav-top {
+    min-height: 0 !important;
+    padding: var(--sc-top-baseline-y) 12px 8px 12px !important;
+    align-items: center !important;
+  }
+  body.sc-nav-folded #sc-left-nav .sc-nav-top {
+    min-height: 0 !important;
+    padding: var(--sc-top-baseline-y) 8px 10px 10px !important;
+    align-items: center !important;
+  }
+  #sc-left-nav .sc-brand-link {
+    line-height: 22px !important;
+  }
+
+  /* 2) *sc - sistar company 헤더 아래 한 줄 여백을 띄운 뒤 ● sistar company 메뉴 시작 */
+  #sc-left-nav .sc-nav-scroll {
+    padding-top: 22px !important;
+  }
+  #sc-left-nav .sc-lang-bar + .sc-nav-scroll {
+    padding-top: 14px !important;
+  }
+
+  /* 3) 우측 메인 페이지 최상단 루트(.sc-route) 시작 높이를 좌측 타이틀과 1:1 고정 */
+  body.sc-nav-open > main,
+  body.sc-nav-open main,
+  body.sc-nav-open main.sc-monograph,
+  body.sc-nav-open .sc-monograph,
+  body.sc-nav-folded > main,
+  body.sc-nav-folded main,
+  body.sc-nav-folded main.sc-monograph,
+  body.sc-nav-folded .sc-monograph {
+    padding-top: var(--sc-top-baseline-y) !important;
+  }
+
+  main > .sc-route:first-child,
+  .sc-monograph > .sc-route:first-child,
+  main > .sc-top-bar:first-child,
+  .sc-monograph > .sc-top-bar:first-child,
+  main > [class*="-top-bar"]:first-child,
+  .sc-monograph > [class*="-top-bar"]:first-child,
+  main > .pd-top:first-child,
+  .sc-monograph > .pd-top:first-child {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  .sc-top-bar,
+  [class*="-top-bar"],
+  .pd-top {
+    align-items: flex-start !important;
+  }
+  .sc-top-bar .sc-action-btns,
+  [class*="-top-bar"] .sc-action-btns {
+    margin-top: -6px !important;
+  }
+
+  .sc-route,
+  .sc-route .sc-bc-wrap {
+    line-height: 22px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  body.sc-nav-open #sc-left-nav .sc-nav-top {
+    padding: 18px 12px 8px 12px !important;
+  }
+  body.sc-nav-open #sc-left-nav .sc-nav-scroll {
+    padding-top: 16px !important;
+  }
+}
+/* === SC_NAV_TOP_BASELINE_ALIGN_END === */
