@@ -202,7 +202,7 @@ $navNewJs = @"
             '</div></div>';
         }
 
-        l2Html += '<div class="sc-l2-item" data-l2="' + l2.path + '"><a class="sc-l2-link" href="' + l2Url + '"' + (l2.ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + l2.title + '</a>' + l3Html + '</div>';
+        l2Html += '<div class="sc-l2-item" data-l2="' + l2.path + '"><a class="sc-l2-link" href="' + l2Url + '"' + (l2.ext ? ' target="_blank" rel="noopener noreferrer"' : '') + '>' + ((l2.path === 'challengers' || l2.path === '12_biz-directory') ? '<span class="sc-l2-ico-slot" aria-hidden="true"><span class="sc-l2-ico-ghost">\uD83D\uDD38</span></span> ' + l2.title.trim() : l2.title) + '</a>' + l3Html + '</div>';
       });
 
       treeHtml += '<div class="sc-l1-item" data-repo="' + l1.repo + '"><a class="sc-l1-link" href="' + l1Url + '">' + l1.title.replace(/^[\uD800-\uDBFF][\uDC00-\uDFFF]\s*|^[^\w*]+\s*/, '') + '</a><div class="sc-l2-wrap"><div class="sc-l2-inner">' + l2Html + '</div></div></div>';
