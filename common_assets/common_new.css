@@ -1464,3 +1464,81 @@ body.sc-nav-folded .sc-nav-bottom-icons {
   }
 }
 /* === SC_NAV_TOP_BASELINE_ALIGN_END === */
+
+/* === SC_L2_PIXEL_ALIGN_FIX_START === */
+/* 2단계 challengers(◆) & biz-directory(■)를 위 🔸/▫️ 이모지 중심축과 픽셀 단위로 1:1 정렬 */
+#sc-left-nav .sc-l2-item[data-l2="12_biz-directory"] > .sc-l2-link,
+#sc-left-nav .sc-l2-item[data-l2="challengers"] > .sc-l2-link {
+  position: relative !important;
+  padding-left: 24px !important;
+}
+#sc-left-nav .sc-l2-item[data-l2="12_biz-directory"] > .sc-l2-link::after,
+#sc-left-nav .sc-l2-item[data-l2="challengers"] > .sc-l2-link::after {
+  left: 24px !important;
+}
+#sc-left-nav .sc-l2-item[data-l2="12_biz-directory"] > .sc-l2-link::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 8px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 7px !important;
+  height: 7px !important;
+  border-radius: 1.5px !important;
+  background-color: #eab308 !important;
+  display: inline-block !important;
+  pointer-events: none !important;
+}
+#sc-left-nav .sc-l2-item[data-l2="challengers"] > .sc-l2-link::before {
+  content: "" !important;
+  position: absolute !important;
+  left: 8.25px !important;
+  top: 50% !important;
+  transform: translateY(-50%) rotate(45deg) !important;
+  width: 6.5px !important;
+  height: 6.5px !important;
+  border-radius: 1px !important;
+  background-color: #3b82f6 !important;
+  display: inline-block !important;
+  pointer-events: none !important;
+}
+
+/* 상단 루트 브레드크럼 클릭 링크 & 현재 페이지 굵은 강조(최우선 순위) */
+.sc-route .sc-bc-wrap,
+.sc-bc-wrap {
+  display: inline-flex !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+  gap: 0 !important;
+  line-height: 22px !important;
+}
+.sc-route a.sc-bc-item,
+.sc-bc-wrap a.sc-bc-item,
+.sc-bc-wrap a.sc-bc-item:visited {
+  color: #64748b !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  transition: color 0.15s ease !important;
+}
+.sc-route a.sc-bc-item:hover,
+.sc-bc-wrap a.sc-bc-item:hover {
+  color: #0f766e !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px !important;
+}
+.sc-route .sc-bc-sep,
+.sc-bc-wrap .sc-bc-sep {
+  color: #94a3b8 !important;
+  font-weight: 400 !important;
+  padding: 0 7px !important;
+}
+.sc-route .sc-bc-curr,
+.sc-bc-wrap .sc-bc-curr {
+  color: #0f172a !important;
+  font-weight: 700 !important;
+}
+/* === SC_L2_PIXEL_ALIGN_FIX_END === */
