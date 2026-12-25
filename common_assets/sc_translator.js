@@ -33,7 +33,7 @@
       "  padding: 6px 18px 12px 18px !important;",
       "  margin: 0 !important;",
       "  border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important;",
-      "  font-family: 'Space Grotesk', 'Inter', sans-serif !important;",
+      "  font-family:\'Space Grotesk\', 'Inter', sans-serif !important;",
       "  font-size: 13.5px !important;",
       "  line-height: 1.2 !important;",
       "  user-select: none !important;",
@@ -447,7 +447,7 @@
         '<div>' +
           '<div class="sc-gf-brand">*sc - sistar company</div>' +
           '<p id="sc-gf-desc" style="margin:0 0 10px 0 !important;font-size:0.84rem;line-height:1.62;color:#475569;">' + t.desc + '</p>' +
-          '<div style="font-family:'Space Grotesk',monospace;font-size:0.78rem;color:#0f766e;font-weight:600;">' +
+          '<div style="font-family:\'Space Grotesk\',monospace;font-size:0.78rem;color:#0f766e;font-weight:600;">' +
             '<a href="mailto:sc@sistarcompany.com" style="color:#0f766e;text-decoration:none;">sc@sistarcompany.com</a> &bull; ' +
             '<a href="https://sistarcompany.com/connect/" style="color:#0f172a;text-decoration:none;">connect hub &rarr;</a>' +
           '</div>' +
