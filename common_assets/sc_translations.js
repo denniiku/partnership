@@ -130970,5 +130970,47 @@ window.SC_TRANSLATIONS = {
     "vi": "Trong khi tên miền này trình bày kiến trúc kỹ thuật 24/7, SISTAR Intelligence (intelligence.sistarcompany.com) là pháp nhân vận hành chuyên trách phát triển Intelligence-Core, dẫn dắt R&D và thực thi thương mại IT-AI quốc tế chủ quyền.",
     "zh-CN": "本域名详述 24/7 自主技术架构，而 SISTAR Intelligence (intelligence.sistarcompany.com) 则是直接研发 Intelligence-Core 核心技术并执行主权跨境 IT-AI 国际贸易的专职运营法人。",
     "ja": "本ドメインが24時間自律技術アーキテクチャを解説するのに対し、SISTAR Intelligence（intelligence.sistarcompany.com）はIntelligence-Coreの研究開発を主導しソブリンIT-AI国際取引を実行する専任事業法人です。"
+  },
+  "sovereign it ai & saas trade": {
+    "ko": "sovereign it ai & saas trade",
+    "id": "sovereign it ai & saas trade",
+    "vi": "sovereign it ai & saas trade",
+    "zh-CN": "sovereign it ai & saas trade",
+    "ja": "sovereign it ai & saas trade"
+  },
+  "sovereign saas publishing alliance": {
+    "ko": "sovereign saas publishing alliance",
+    "id": "sovereign saas publishing alliance",
+    "vi": "sovereign saas publishing alliance",
+    "zh-CN": "sovereign saas publishing alliance",
+    "ja": "sovereign saas publishing alliance"
+  },
+  "Compliant Cross-Border Software Commerce Across 8 Hubs.": {
+    "ko": "8개국 현지 실체·디지털 세무·데이터 주권을 준수하는 크로스보더 소프트웨어·AI 상거래.",
+    "id": "Perdagangan Perangkat Lunak & AI Lintas-Batas yang Patuh Pajak & Data di 8 Hub.",
+    "vi": "Thương mại phần mềm & AI xuyên biên giới tuân thủ thuế số và chủ quyền dữ liệu tại 8 cứ điểm.",
+    "zh-CN": "覆盖八国本地实体、数字税务与数据合规的跨境软件与 AI 商业贸易。",
+    "ja": "8カ国の現地法人・デジタル税務・データ主権に準拠した越境ソフトウェア＆AI取引。"
+  },
+  "Scale AI Abroad Without Foreign Subsidiary Overhead.": {
+    "ko": "해외 법인 설립과 고정 판관비 부담 없이 글로벌 8개국으로 AI·SaaS를 확장하십시오.",
+    "id": "Ekspansi AI & SaaS ke Luar Negeri Tanpa Beban Biaya Pendirian Anak Perusahaan Asing.",
+    "vi": "Mở rộng AI & SaaS ra toàn cầu không cần gánh nặng chi phí lập pháp nhân nước ngoài.",
+    "zh-CN": "无需承担海外设立子公司的固定开支，即可将 AI 与 SaaS 拓展至全球八大走廊。",
+    "ja": "海外現地法人の設立コストや固定費負担なしでAI・SaaSを世界8拠点へ展開。"
+  },
+  "Scarlet-AI is directly engineered and governed by SISTAR Intelligence (intelligence.sistarcompany.com)—executing physical cross-border volume deals alongside compliant Sovereign IT-AI & SaaS international trade.": {
+    "ko": "Scarlet-AI는 씨스타 인텔리전스(intelligence.sistarcompany.com)가 직접 구축·관제하며, 실물 크로스보더 볼륨 딜과 각국 세무·데이터 규약을 준수하는 소버린 IT-AI·SaaS 국제교역을 동시에 실행합니다.",
+    "id": "Scarlet-AI direkayasa dan dikelola langsung oleh SISTAR Intelligence (intelligence.sistarcompany.com)—menjalankan transaksi volume fisik lintas-batas bersama perdagangan internasional IT-AI & SaaS berdaulat.",
+    "vi": "Scarlet-AI được phát triển và vận hành trực tiếp bởi SISTAR Intelligence (intelligence.sistarcompany.com)—thực thi giao dịch hàng hóa số lượng lớn song hành cùng thương mại IT-AI & SaaS quốc tế chủ quyền.",
+    "zh-CN": "Scarlet-AI 由 SISTAR Intelligence (intelligence.sistarcompany.com) 直接研发与统管，同步执行实体跨境大宗交易与合规主权 IT-AI / SaaS 国际贸易。",
+    "ja": "Scarlet-AIはSISTAR Intelligence（intelligence.sistarcompany.com）が直接構築・統括し、実物越境ボリューム取引と法令準拠型ソブリンIT-AI・SaaS国際取引を同時実行します。"
+  },
+  "Qubit-Biz is directly built and operated by SISTAR Intelligence (intelligence.sistarcompany.com)—transplanting Enterprise AI OS, Cosmo Seed™ venture models, and Sovereign Cross-Border SaaS Publishing across 8 global hubs.": {
+    "ko": "Qubit-Biz는 씨스타 인텔리전스(intelligence.sistarcompany.com)가 직접 개발·운영하며, 엔터프라이즈 AI OS 이식, Cosmo Seed™ 벤처 클로닝 및 8개국 소버린 크로스보더 SaaS 퍼블리싱을 총괄합니다.",
+    "id": "Qubit-Biz dibangun dan dioperasikan langsung oleh SISTAR Intelligence (intelligence.sistarcompany.com)—mentransplantasikan Enterprise AI OS, model ventura Cosmo Seed™, dan Penerbitan SaaS Lintas-Batas di 8 hub global.",
+    "vi": "Qubit-Biz được xây dựng và vận hành trực tiếp bởi SISTAR Intelligence (intelligence.sistarcompany.com)—chuyển giao Enterprise AI OS, nhân bản mô hình Cosmo Seed™ và phát hành SaaS xuyên biên giới tại 8 cứ điểm.",
+    "zh-CN": "Qubit-Biz 由 SISTAR Intelligence (intelligence.sistarcompany.com) 直接构建与运营，统筹企业级 AI OS 移植、Cosmo Seed™ 风险项目克隆及八国主权跨境 SaaS 发行。",
+    "ja": "Qubit-BizはSISTAR Intelligence（intelligence.sistarcompany.com）が直接開発・運営し、Enterprise AI OS移植、Cosmo Seed™事業複製、8拠点ソブリン越境SaaSパブリッシングを統괄します。"
   }
 };
