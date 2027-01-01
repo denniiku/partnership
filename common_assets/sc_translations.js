@@ -21469,7 +21469,7 @@ window.SC_TRANSLATIONS = {
     "ja": "第3章 • Vibe-Working & プレイブック"
   },
   "*SC - Vibe Working": {
-    "ko": "*SC - Vibe Working",
+    "ko": "*SC - 바이브 워킹",
     "id": "*SC - Vibe Working",
     "vi": "*SC - Vibe Working",
     "zh-CN": "*SC - Vibe Working",
@@ -108228,19 +108228,24 @@ window.SC_TRANSLATIONS = {
     "ja": "380,000ウォン"
   },
   "PHASE 01": {
-    "ja": "フェーズ 01"
+    "ja": "フェーズ 01",
+    "ko": "제1단계"
   },
   "PHASE 02": {
-    "ja": "フェーズ 02"
+    "ja": "フェーズ 02",
+    "ko": "제2단계"
   },
   "PHASE 03": {
-    "ja": "フェーズ 03"
+    "ja": "フェーズ 03",
+    "ko": "제3단계"
   },
   "PHASE 04": {
-    "ja": "フェーズ 04"
+    "ja": "フェーズ 04",
+    "ko": "제4단계"
   },
   "PHASE 05": {
-    "ja": "フェーズ 05"
+    "ja": "フェーズ 05",
+    "ko": "제5단계"
   },
   "*SC 엔터프라이즈 아키텍처: 더 퀀텀 오토노머스 OS — 국문판 (15페이지 슬라이드 덱 PDF) Qubit Algorithm™ 5대 양자 비즈니스 법칙(양자 요동, 중첩, 얽힘, 터널링, 양자화)과 Intelligence-Core 4대 무인 자율 실행 파이프라인(SENSE, THINK, GOVERN, CREATE) 및 5대 Cosmo Seed 엔진 융합 설계도.": {
     "ja": "*SC エンタープライズ・アーキテクチャ：The Quantum Autonomous OS — 韓国語版（15ページ スライドデックPDF） Qubit Algorithm™ 5大量子ビジネス法則（量子揺らぎ、重ね合わせ、量子もつれ、トンネリング、量子化）、Intelligence-Core 4大無人自律実行パイプライン（SENSE、THINK、GOVERN、CREATE）、および5大 Cosmo Seed™ エンジンの融合設計図。"
@@ -130923,7 +130928,7 @@ window.SC_TRANSLATIONS = {
     "ko": "Shopee 및 Tokopedia"
   },
   "sistar intelligence": {
-    "ko": "sistar intelligence",
+    "ko": "SISTAR 인텔리전스",
     "id": "sistar intelligence",
     "vi": "sistar intelligence",
     "zh-CN": "sistar intelligence",
@@ -131012,5 +131017,1197 @@ window.SC_TRANSLATIONS = {
     "vi": "Qubit-Biz được xây dựng và vận hành trực tiếp bởi SISTAR Intelligence (intelligence.sistarcompany.com)—chuyển giao Enterprise AI OS, nhân bản mô hình Cosmo Seed™ và phát hành SaaS xuyên biên giới tại 8 cứ điểm.",
     "zh-CN": "Qubit-Biz 由 SISTAR Intelligence (intelligence.sistarcompany.com) 直接构建与运营，统筹企业级 AI OS 移植、Cosmo Seed™ 风险项目克隆及八国主权跨境 SaaS 发行。",
     "ja": "Qubit-BizはSISTAR Intelligence（intelligence.sistarcompany.com）が直接開発・運営し、Enterprise AI OS移植、Cosmo Seed™事業複製、8拠点ソブリン越境SaaSパブリッシングを統괄します。"
+  },
+  "co rnd ai delight venture studio": {
+    "ko": "co rnd ai delight venture studio",
+    "id": "co rnd ai delight venture studio",
+    "vi": "co rnd ai delight venture studio",
+    "zh-CN": "co rnd ai delight venture studio",
+    "ja": "co rnd ai delight venture studio"
+  },
+  "Co-Building Vertical AI Ventures With SISTAR Intelligence.": {
+    "ko": "씨스타 인텔리전스(SISTAR Intelligence)와 함께하는 버티컬 AI 앱 및 글로벌 벤처 공동 개발.",
+    "id": "Membangun Bersama Ventura AI Vertikal dengan SISTAR Intelligence.",
+    "vi": "Đồng kiến tạo các dự án AI chuyên ngành cùng SISTAR Intelligence.",
+    "zh-CN": "与 SISTAR Intelligence 携手共建垂直行业 AI 应用与跨境风险项目。",
+    "ja": "SISTAR Intelligenceと共に創るバーティカルAIアプリ＆グローバルベンチャー。"
+  },
+  "South Korea anchors three specialized *SC corporations: SISTAR Korea (Physical Trade & K-SURE Finance), SISTAR BH Korea (25+ Yr ISO/KVGMP Manufacturing), and SISTAR Intelligence (Sovereign IT-AI R&D & Global SaaS Trade).": {
+    "ko": "대한민국 본사 거점([SC.KR])은 실물 무역·무역금융 전담 씨스타코리아(SISTAR Korea), 25년+ ISO/KVGMP 바이오 제조 전담 씨스타비에이치코리아(SISTAR BH Korea), 소버린 IT-AI 원천개발·글로벌 SaaS 국제교역 전담 씨스타 인텔리전스(SISTAR Intelligence)의 3대 전문 법인으로 운영됩니다.",
+    "id": "Korea Selatan menjadi jangkar bagi tiga korporasi spesialis *SC: SISTAR Korea (Perdagangan Fisik & Pembiayaan K-SURE), SISTAR BH Korea (Manufaktur ISO/KVGMP 25+ Tahun), dan SISTAR Intelligence (R&D IT-AI Berdaulat & Perdagangan SaaS Global).",
+    "vi": "Trụ sở Hàn Quốc vận hành ba pháp nhân chuyên biệt của *SC: SISTAR Korea (Thương mại hàng hóa & Tài trợ K-SURE), SISTAR BH Korea (Sản xuất ISO/KVGMP 25+ năm) và SISTAR Intelligence (R&D IT-AI chủ quyền & Thương mại SaaS toàn cầu).",
+    "zh-CN": "韩国总部基地由三大专职法人协同运作：SISTAR Korea（实体跨境贸易与 K-SURE 金融）、SISTAR BH Korea（25 年+ ISO/KVGMP 生物诊断制造）以及 SISTAR Intelligence（主权 IT-AI 研发与全球 SaaS 贸易）。",
+    "ja": "韓国本社拠点は、実物貿易・K-SURE金融のSISTAR Korea、25年超ISO/KVGMP製造のSISTAR BH Korea、ソブリンIT-AI研究開発・SaaS国際取引のSISTAR Intelligenceの3大専門法人で構成されています。"
+  },
+  "Looking for Cross-Border SaaS Publishing, Country JVs, Enterprise Qubit ERP transplantation, or Co-R&D AI Venture Studio partnerships? Configure your proposal on SISTAR Intelligence.": {
+    "ko": "해외 진출 AI·SaaS 로컬 퍼블리싱, 국가별 로컬 JV, 기업용 Dual RAG·Qubit ERP 도입, 또는 공동 R&D 벤처 스튜디오 제휴를 원하신다면 씨스타 인텔리전스 파트너십 데스크에서 제안서를 구성하십시오.",
+    "id": "Mencari kemitraan Penerbitan SaaS Lintas-Batas, JV Negara, transplantasi Qubit ERP, atau Studio Ventura Co-R&D AI? Susun proposal Anda di SISTAR Intelligence.",
+    "vi": "Bạn quan tâm đến Phát hành SaaS xuyên biên giới, Liên doanh quốc gia (JV), chuyển giao Qubit ERP hay Co-R&D AI Venture Studio? Hãy gửi đề xuất trực tiếp tại SISTAR Intelligence.",
+    "zh-CN": "如需跨境 SaaS 本地化发行、国家合资经营 (JV)、企业级 Qubit ERP 移植或联合研发 AI 风险工坊合作，请在 SISTAR Intelligence 配置您的合作方案。",
+    "ja": "越境SaaSローカライズ配信、国別ローカルJV、企業向けQubit ERP導入、共同R&Dベンチャースタジオ提携のご提案はSISTAR Intelligenceパートナーシップデスクより構成いただけます。"
+  },
+  "SISTAR Intelligence — New Ways in AI Engineering & Global SaaS Trade.": {
+    "ko": "SISTAR Intelligence — AI 엔지니어링 및 글로벌 SaaS 무역의 새로운 패러다임."
+  },
+  "Bridging Pure AI Code With Local Entity, Digital Tax & Data Sovereignty Rules": {
+    "ko": "순수 AI 코드와 현지 법인, 디지털 과세 및 데이터 주권 규제의 유기적 연결"
+  },
+  "The Engineering & Commercial Engine Behind Intelligence-Core, Scarlet-AI & Qubit-Biz": {
+    "ko": "Intelligence-Core, Scarlet-AI 및 Qubit-Biz를 구동하는 엔지니어링 및 상업화 엔진"
+  },
+  "Five Partnership Tracks With SISTAR Intelligence": {
+    "ko": "SISTAR Intelligence와의 5대 파트너십 트랙"
+  },
+  "Bi-Directional (A+B) Global SaaS & AI Trade": {
+    "ko": "양방향(A+B) 글로벌 SaaS 및 AI 무역"
+  },
+  "Continuous Engineering of Intelligence-Core": {
+    "ko": "Intelligence-Core의 지속적 엔지니어링"
+  },
+  "Qubit Venture Models & Brand New AI Delights": {
+    "ko": "Qubit 벤처 모델 및 혁신적 AI 딜라이트(Brand New AI Delights)"
+  },
+  "Direct Governance of Scarlet-AI & Qubit-Biz": {
+    "ko": "Scarlet-AI 및 Qubit-Biz의 직접 거버넌스"
+  },
+  "SISTAR Intelligence (intelligence.sistarcompany.com) is *SC (SISTAR Company)'s dedicated IT-AI operating subsidiary and software engineering powerhouse. Uniting five years of Biondi (BiOnDi — Brand New Online Delight) product engineering with *SC's 20-year international trade foundation across 8 country corridors, SISTAR Intelligence develops our proprietary Intelligence-Core technologies, governs Scarlet-AI and Qubit-Biz, and executes local-entity, digital-tax, and data-compliant cross-border IT-AI trade.": {
+    "ko": "SISTAR Intelligence(intelligence.sistarcompany.com)는 *SC(SISTAR Company)의 IT-AI 전담 운영 자회사이자 소프트웨어 엔지니어링 파워하우스입니다. 지난 5년간 축적된 Biondi(BiOnDi — Brand New Online Delight) 제품 엔지니어링 역량과 8개국 거점을 아우르는 *SC의 20년 국제무역 인프라를 결합하여, 독자적인 Intelligence-Core 기술을 고도화하고, Scarlet-AI 및 Qubit-Biz를 총괄 거버넌스하며, 현지 법인·디지털 과세·데이터 규제 준수 기반의 크로스보더 IT-AI 무역을 실행합니다."
+  },
+  "Explore Sovereign IT-AI International Trade, Intelligence-Core R&D, Qubit Venture Models, AI Delights, and 5 Global B2B Partnership Tracks on intelligence.sistarcompany.com.": {
+    "ko": "intelligence.sistarcompany.com에서 주권형 IT-AI 국제무역, Intelligence-Core R&D, Qubit 벤처 모델, AI Delights 및 5대 글로벌 B2B 파트너십 트랙을 확인하십시오."
+  },
+  "While intelligence-core.sistarcompany.com documents our 24/7 autonomous technical architecture, SISTAR Intelligence serves as the operating corporation that continuously builds those engines, structures cross-border SaaS contracts, and deploys vertical applications across all Biz-Galaxy sister companies:": {
+    "ko": "intelligence-core.sistarcompany.com이 당사의 연중무휴(24/7) 자율 기술 아키텍처를 정의한다면, SISTAR Intelligence는 해당 엔진을 지속적으로 구축하고 크로스보더 SaaS 계약을 구조화하며 전 Biz-Galaxy 계열사를 아우르는 버티컬 애플리케이션을 배포하는 운영 법인 역할을 수행합니다:"
+  },
+  "As jurisdictions such as Indonesia (UU PDP, PP 71/2019 electronic system registration, PMSE digital VAT) and Vietnam (PDPL & data governance rules) tighten requirements on foreign software providers, we localize Korean and global AI/SaaS through onshore entity rails (Direction A) while exporting *SC's own AI engines globally (Direction B).": {
+    "ko": "인도네시아(개인정보보호법 UU PDP, 전자 시스템 등록 규정 PP 71/2019, 전자상거래 디지털 부가세 PMSE) 및 베트남(개인정보보호법 PDPL 및 데이터 거버넌스 규정) 등 각국 사법관할권이 해외 소프트웨어 공급업체에 대한 규제를 강화함에 따라, 당사는 온쇼어 법인 레일(Direction A)을 통해 한국 및 글로벌 AI/SaaS를 현지화하는 동시에, *SC 자체 AI 엔진을 전 세계로 수출(Direction B)합니다."
+  },
+  "Advances *SC's 4-stage autonomous OS—SENSE (22:00–08:00 Data Factory), THINK (Dual Vector/GraphRAG & Exo-Brain), GOVERN (Workspace-native 8-Team Qubit ERP & Vision Stock Opname), and CREATE (6-language Web Builder & MCP Agent Forge).": {
+    "ko": "*SC의 4단계 자율 운영체제인 SENSE(22:00–08:00 데이터 팩토리), THINK(Dual Vector/GraphRAG 및 Exo-Brain), GOVERN(워크스페이스 네이티브 8개팀 Qubit ERP 및 비전 기반 재고 실사 Vision Stock Opname), CREATE(6개 국어 웹 빌더 및 MCP 에이전트 포지)를 지속적으로 고도화합니다."
+  },
+  "Combines the mathematical operators of the Qubit Algorithm™ with Biondi's 5-year UX/app heritage (Pet Tech, Lean ERP, Studio Butter, gamified QRIS/O2O loops, and Money Making Designs) to spin up high-retention vertical portals in 24–72 hours.": {
+    "ko": "Qubit Algorithm™의 수학적 연산자와 Biondi의 5개년 UX/앱 헤리티지(Pet Tech, Lean ERP, Studio Butter, 게이미피케이션 QRIS/O2O 루프 및 Money Making Designs)를 결합하여, 24–72시간 이내에 사용자 잔존율(Retention)을 극대화한 버티컬 포털을 신속하게 기동(spin up)합니다."
+  },
+  "Builds and operates *SC's two commercial gateways—powering Ms. Scarlet 24/7 multilingual B2B closing, Buy4Me demand pooling, and 70/30 PG split clearing on Scarlet-AI alongside enterprise SaaS licensing and HTTP x402 MCP APIs on Qubit-Biz.": {
+    "ko": "*SC의 양대 커머셜 게이트웨이를 구축 및 운영합니다. Scarlet-AI에서는 Ms. Scarlet의 연중무휴 다국어 B2B 계약 체결, Buy4Me 수요 풀링, 70/30 PG 분할 정산을 구동하며, Qubit-Biz에서는 엔터프라이즈 SaaS 라이선싱 및 HTTP x402 MCP API를 총괄합니다."
+  },
+  "01. Cross-Border SaaS & AI Publishing": {
+    "ko": "01. 크로스보더 SaaS & AI 퍼블리싱"
+  },
+  "Korean & global AI, SaaS, EdTech, or vertical software companies expanding abroad": {
+    "ko": "해외 진출을 추진하는 한국 및 글로벌 AI, SaaS, 에듀테크 또는 버티컬 소프트웨어 기업"
+  },
+  "Compliant local distribution, digital tax billing, 6-language localization & enterprise B2B sales via *SC's 8 country hubs": {
+    "ko": "*SC의 8개국 허브를 통한 규제 준수형 현지 유통, 디지털세 과세 인보이싱, 6개 국어 로컬라이제이션 및 엔터프라이즈 B2B 세일즈"
+  },
+  "02. Country JV & Regional Operator": {
+    "ko": "02. 국가별 합작법인(JV) 및 리저널 오퍼레이터"
+  },
+  "Established regional IT integrators, telecom/channel leaders & B2B distributors": {
+    "ko": "역내 유수 IT SI 기업, 통신/채널 선도 기업 및 B2B 총판사"
+  },
+  "Co-operating localized Cosmo Seed™ ventures and vertical AI portals under ring-fenced regional JV structures": {
+    "ko": "위험 격리형(ring-fenced) 역내 합작법인(JV) 구조 기반 현지화된 Cosmo Seed™ 벤처 및 버티컬 AI 포털 공동 운영"
+  },
+  "03. Enterprise AI & Qubit ERP Adoption": {
+    "ko": "03. 엔터프라이즈 AI 및 Qubit ERP 도입"
+  },
+  "Mid-market exporters, hospital networks, manufacturers & distribution groups": {
+    "ko": "중견 수출 기업, 병원 네트워크, 제조 및 유통 그룹"
+  },
+  "Turnkey transplantation of Private Dual RAG, 8-Team Qubit ERP, and custom role-specific MCP agents": {
+    "ko": "프라이빗 듀얼 RAG(Private Dual RAG), 8-Team Qubit ERP 및 직무 특화 커스텀 MCP 에이전트의 턴키 이식"
+  },
+  "04. Scarlet-AI & Qubit-Biz Marketplace Deals": {
+    "ko": "04. Scarlet-AI 및 Qubit-Biz 마켓플레이스 딜"
+  },
+  "Verified B2B suppliers, SaaS vendors & API/MCP tool developers": {
+    "ko": "검증된 B2B 공급사, SaaS 벤더 및 API/MCP 툴 개발사"
+  },
+  "Volume deal syndication, K-SURE BNPL / 4-Way offsetting & metered agentic API monetization": {
+    "ko": "대규모 딜 신디케이션, K-SURE BNPL / 4자 상계 정산 및 종량제 에이전틱 API 수익화"
+  },
+  "05. Co-R&D & AI Delight Venture Studio": {
+    "ko": "05. 공동 R&D 및 AI Delight 벤처 스튜디오"
+  },
+  "Domain founders & brands across Pet Tech, Bio-Health, AgTech, Retail & Media": {
+    "ko": "펫테크, 바이오 헬스, 애그테크(AgTech), 리테일 및 미디어 분야의 도메인 파운더 및 브랜드"
+  },
+  "Joint product engineering leveraging our Korea R&D base, Studio Butter UX & 24–72h portal cloning forge": {
+    "ko": "한국 R&D 거점, Studio Butter UX 및 24–72시간 포털 클로닝 포지(forge)를 활용한 공동 프로덕트 엔지니어링"
+  },
+  "Partnership Track": {
+    "ko": "파트너십 트랙"
+  },
+  "Execution & Value-Share Mechanism": {
+    "ko": "실행 및 밸류 셰어(가치 공유) 메커니즘"
+  },
+  "Sovereign IT-AI Operating Corporation: Connecting Korean AI engineering with compliant onshore commercial execution across 8 international hubs.": {
+    "ko": "소버린 IT-AI 운영 공기업/법인: 한국의 AI 엔지니어링과 글로벌 8개 핵심 허브의 규제 준수 온쇼어 상업 실행을 연결"
+  },
+  "Inbound & Outbound SaaS Trade: Addressing local corporate presence, digital VAT/withholding tax, and national data residency rules.": {
+    "ko": "인바운드 및 아웃바운드 SaaS 무역: 현지 법인 설립, 디지털 부가가치세(VAT)/원천징수세 및 국가 데이터 주권(Data Residency) 규제 완벽 대응"
+  },
+  "Intelligence-Core R&D Lab: Semantic routing across 9 compartmentalized AI Centers and 8 functional Team AIs.": {
+    "ko": "인텔리전스 코어 R&D 랩: 9개 구획화된 AI 센터 및 8개 기능별 Team AI 전반에 걸친 시맨틱 라우팅"
+  },
+  "From Biondi (5 Yrs) to SISTAR Intelligence: Pet Tech, O2O QRIS experiences, Studio Butter UX & modular MCP hardware/software bridges.": {
+    "ko": "Biondi(5개년)부터 SISTAR Intelligence까지: 펫테크, O2O QRIS 결제 경험, Studio Butter UX 및 모듈형 MCP 하드웨어/소프트웨어 브리지"
+  },
+  "Official Site: intelligence.sistarcompany.com ↗": {
+    "ko": "공식 사이트: intelligence.sistarcompany.com ↗"
+  },
+  "OFFICIAL IT-AI OPERATING PORTAL (EN | KR)": {
+    "ko": "공식 IT-AI 운영 포털 (EN | KR)"
+  },
+  "Visit intelligence.sistarcompany.com ↗": {
+    "ko": "intelligence.sistarcompany.com 방문하기 ↗"
+  },
+  "Flagship Hub ↗": {
+    "ko": "플래그십 허브 ↗"
+  },
+  "Biondi 5-Yr Heritage & About ↗": {
+    "ko": "Biondi 5년의 헤리티지 & 기업 개요 ↗"
+  },
+  "Sovereign IT-AI Trade (8 Hubs) ↗": {
+    "ko": "소버린 IT-AI 무역 (8대 허브) ↗"
+  },
+  "Intelligence-Core R&D ↗": {
+    "ko": "인텔리전스 코어 R&D ↗"
+  },
+  "Qubit & Cosmo Seed™ Models ↗": {
+    "ko": "Qubit & Cosmo Seed™ 모델 ↗"
+  },
+  "Scarlet-AI & Qubit-Biz Ops ↗": {
+    "ko": "Scarlet-AI & Qubit-Biz 운영 ↗"
+  },
+  "Apps & AI Delights ↗": {
+    "ko": "애플리케이션 & AI 딜라이트 ↗"
+  },
+  "B2B Partnership Desk ↗": {
+    "ko": "B2B 파트너십 데스크 ↗"
+  },
+  "CORPORATE SNAPSHOT // KOREA R&D BASE × 8-CORRIDOR SOVEREIGN EXECUTION": {
+    "ko": "기업 개요 // 한국 R&D 베이스 × 8대 코리도 소버린 실행 체계"
+  },
+  "AI, INTERNATIONAL": {
+    "ko": "AI 및 글로벌 통상"
+  },
+  "Sovereign SaaS Corridors": {
+    "ko": "소버린 SaaS 코리도"
+  },
+  "KR HQ + ID (PT. SISTAR), VN, SG, CN, JP, US & IN local tax & data-aligned rails": {
+    "ko": "한국 본사 및 ID (PT. SISTAR), VN, SG, CN, JP, US, IN 현지 세무·데이터 규제 정합 레일"
+  },
+  "5 Yrs + 20 Yrs": {
+    "ko": "5년 + 20년"
+  },
+  "Biondi × *SC Convergence": {
+    "ko": "Biondi × *SC 융복합"
+  },
+  "Pet Tech, Lean ERP, Studio Butter UX & MCP apps fused with 20-yr global B2B trade": {
+    "ko": "펫테크, 린 ERP, Studio Butter UX 및 MCP 앱과 20년 업력의 글로벌 B2B 무역 융합"
+  },
+  "Intelligence-Core R&D Lead": {
+    "ko": "인텔리전스 코어 R&D 리드"
+  },
+  "Overnight Data Factory, Dual Vector RAG, 8-Team Qubit ERP & Agent Creation Forge": {
+    "ko": "오버나이트 데이터 팩토리, 듀얼 벡터 RAG, 8개 팀 Qubit ERP 및 에이전트 생성 포지"
+  },
+  "2 Arenas": {
+    "ko": "2대 핵심 아레나"
+  },
+  "Direct Platform Governance": {
+    "ko": "직접 플랫폼 거버넌스"
+  },
+  "Engineering & operating Scarlet-AI (trade deals) and Qubit-Biz (B2B SaaS & venture cloning)": {
+    "ko": "Scarlet-AI(무역 딜) 및 Qubit-Biz(B2B SaaS 및 벤처 클로닝) 엔지니어링 및 운영"
+  },
+  "01 // FOUR CORE BUSINESS MANDATES": {
+    "ko": "01 // 4대 핵심 비즈니스 맨데이트"
+  },
+  "PILLAR 01 • SOVEREIGN IT-AI TRADE": {
+    "ko": "PILLAR 01 • 소버린 IT-AI 무역"
+  },
+  "PILLAR 02 • CORE TECHNOLOGY R&D": {
+    "ko": "PILLAR 02 • 핵심 기술 R&D"
+  },
+  "PILLAR 03 • COSMO SEED™ & DELIGHTS": {
+    "ko": "PILLAR 03 • COSMO SEED™ & 딜라이트"
+  },
+  "PILLAR 04 • COMMERCIAL PLATFORM OPS": {
+    "ko": "PILLAR 04 • 커머셜 플랫폼 운영"
+  },
+  "02 // OPEN GLOBAL B2B ALLIANCE SPECTRUM": {
+    "ko": "02 // 오픈 글로벌 B2B 얼라이언스 스펙트럼"
+  },
+  "8mm & 13mm": {
+    "ko": "8mm 및 13mm"
+  },
+  "Scarlett Cat ↗": {
+    "ko": "스칼렛 캣(Scarlett Cat) ↗"
+  },
+  "FYD Dog ↗": {
+    "ko": "FYD 도그(FYD Dog) ↗"
+  },
+  "7 + 10 SKUs": {
+    "ko": "7 + 10개 SKU"
+  },
+  "Clinical & Botanical;": {
+    "ko": "클리니컬 & 보태니컬;"
+  },
+  "10 SKUs": {
+    "ko": "10개 SKU"
+  },
+  "Ayurvedic Therapy;": {
+    "ko": "아유르베딕 테라피;"
+  },
+  "11 SKUs": {
+    "ko": "11개 SKU"
+  },
+  "1. Clinical Edition; (7 SKUs)": {
+    "ko": "1. 클리니컬 에디션; (7개 SKU)"
+  },
+  "2. Botanical Edition; (10 SKUs)": {
+    "ko": "2. 보태니컬 에디션; (10개 SKU)"
+  },
+  "3. Ayurvedic Therapy; (10 SKUs)": {
+    "ko": "3. 아유르베딕 테라피; (10개 SKU)"
+  },
+  "4. Vet Rx; (11 SKUs) + CHD & UroScan": {
+    "ko": "4. Vet Rx(전문 처방 라인); (11개 SKU) + CHD & UroScan"
+  },
+  "sisFarm the Agentic": {
+    "ko": "에이전틱 sisFarm (sisFarm the Agentic)"
+  },
+  "sisFarm Verify QR": {
+    "ko": "sisFarm 정품 인증 QR"
+  },
+  "Stream A & B": {
+    "ko": "스트림 A & B"
+  },
+  "IPSA Indonesia (Divisi 08) ↗": {
+    "ko": "IPSA 인도네시아 (제08사업부) ↗"
+  },
+  "SISTAR Intelligence (intelligence.sistarcompany.com) leads IT-AI R&D, Intelligence-Core engineering, and sovereign international SaaS trade across all Biz-Galaxy verticals.": {
+    "ko": "SISTAR Intelligence(intelligence.sistarcompany.com)는 전(全) Biz-Galaxy 버티컬을 아우르며 IT-AI R&D, Intelligence-Core 엔지니어링 및 주권형 글로벌 SaaS 무역을 선도합니다."
+  },
+  "ANCHOR 01 • IT-AI & SAAS TRADE CORP": {
+    "ko": "ANCHOR 01 • IT-AI & SAAS 무역 법인"
+  },
+  "Overview →": {
+    "ko": "개요 →"
+  },
+  "Explore the interactive 9 AI Centers & 8 Team AIs semantic routing explorer and continuous R&D roadmap on SISTAR Intelligence.": {
+    "ko": "SISTAR Intelligence 상에서 대화형 9대 AI 센터 및 8대 팀 AI 시맨틱 라우팅 익스플로러와 지속적 R&D 로드맵을 확인하십시오."
+  },
+  "Live 9-Center Routing: intelligence.sistarcompany.com ↗": {
+    "ko": "실시간 9대 센터 라우팅: intelligence.sistarcompany.com ↗"
+  },
+  "SISTAR INTELLIGENCE • CORE R&D LAB": {
+    "ko": "SISTAR INTELLIGENCE • 코어 R&D 랩"
+  },
+  "Open Core R&D Portal ↗": {
+    "ko": "코어 R&D 포털 바로가기 ↗"
+  },
+  "Inspect how SISTAR Intelligence executes local-entity, digital-tax, and data-compliant cross-border AI & SaaS trade across 8 global hubs.": {
+    "ko": "SISTAR Intelligence가 8대 글로벌 거점에 걸쳐 현지 법인, 디지털세 및 데이터 규제 준수 체계를 통합한 크로스보더 AI & SaaS 무역을 집행하는 구조를 검증하십시오."
+  },
+  "Sovereign IT-AI Trade: intelligence.sistarcompany.com ↗": {
+    "ko": "소버린 IT-AI 무역: intelligence.sistarcompany.com ↗"
+  },
+  "SOVEREIGN IT-AI & SAAS INTERNATIONAL TRADE": {
+    "ko": "소버린 IT-AI 및 SaaS 국제 무역"
+  },
+  "Open Sovereign Trade Desk ↗": {
+    "ko": "소버린 트레이드 데스크 열기 ↗"
+  },
+  "Experience live Pet Tech, gamified O2O/QRIS loops, Studio Butter Money Making Designs, and 6-language portal engineering on SISTAR Intelligence.": {
+    "ko": "SISTAR Intelligence 기반의 실시간 펫테크(Pet Tech), 게이미피케이션 O2O/QRIS 루프, Studio Butter 머니 메이킹 디자인 및 6개 국어 포털 엔지니어링을 경험하십시오."
+  },
+  "BIONDI 5-YR HERITAGE × SISTAR INTELLIGENCE": {
+    "ko": "BIONDI 5년의 헤리티지 × SISTAR INTELLIGENCE"
+  },
+  "Explore Apps & AI Delights ↗": {
+    "ko": "애플리케이션 및 AI Delights 둘러보기 ↗"
+  },
+  "IT-AI Corp: intelligence.sistarcompany.com ↗": {
+    "ko": "IT·AI 사업 법인: intelligence.sistarcompany.com ↗"
+  },
+  "OPERATING IT-AI SUBSIDIARY • SISTAR INTELLIGENCE": {
+    "ko": "IT·AI 운영 자회사 • SISTAR INTELLIGENCE"
+  },
+  "Core R&D Roadmap ↗": {
+    "ko": "핵심 R&D 로드맵 ↗"
+  },
+  "AI Delights & Media Tech →": {
+    "ko": "ai delights & media tech"
+  },
+  "SISTAR Studio — In-House Product Film, Packaging & 6-Language Video Forge.": {
+    "ko": "SISTAR Studio — 인하우스 제품 영상, 패키징 및 6개 국어 비디오 포지(Video Forge)"
+  },
+  "Four Creative Outputs Engineered Directly for Commercial Conversion": {
+    "ko": "상업적 전환(Commercial Conversion)을 위해 직결 엔지니어링된 4대 크리에이티브 산출물"
+  },
+  "How SISTAR Studio Drives Organic Discovery Without Paid-Ad Dependency": {
+    "ko": "SISTAR Studio가 유료 광고 의존 없이 오가닉 디스커버리(Organic Discovery)를 견인하는 메커니즘"
+  },
+  "1. Fact-Grounded Clinical & Nutritional Scripts": {
+    "ko": "1. 팩트 기반 임상 및 영양학적 검증 스크립트"
+  },
+  "2. Native 6-Language Cultural Adaptation": {
+    "ko": "2. 6개 국어 네이티브 문화적 최적화(Cultural Adaptation)"
+  },
+  "3. Synchronized Launch With Daily Venture Cloning": {
+    "ko": "3. 일간 벤처 클로닝과 동기화된 동시 론칭 파이프라인"
+  },
+  "Anchored by AI Center 03 (MEDIA_CENTER) in Seoul and synced with Studio Butter in Indonesia, SISTAR Studio eliminates external ad-agency retainers across all 15+ *SC ventures—combining authentic tabletop product photography and packaging design (such as our 18-SKU sisPet and 38-SKU SISTAR MedIX visual systems) with programmatic 6-language voiceover, captioning, and mall.sisTV QR checkout overlays.": {
+    "ko": "서울의 AI Center 03 (MEDIA_CENTER)을 기점으로 인도네시아 Studio Butter와 실시간 동기화되는 SISTAR Studio는 15개 이상의 전 *SC 벤처 전반에서 외부 광고 대행사 리테이너를 완전히 배제합니다. 진정성 있는 테이블탑 제품 촬영 및 패키징 디자인(18개 SKU sisPet 및 38개 SKU SISTAR MedIX 비주얼 시스템 등)을 프로그래머틱 6개 국어 보이스오버, 자막 생성, 그리고 mall.sisTV QR 결제 오버레이와 유기적으로 결합합니다."
+  },
+  "Discover how SISTAR Intelligence combines Studio Butter creative craft, commercial packaging systems, and automated 6-language shoppable media.": {
+    "ko": "SISTAR Intelligence가 Studio Butter의 크리에이티브 크래프트, 상업적 패키징 시스템, 그리고 자동화된 6개 국어 쇼퍼블 미디어를 결합하는 방식을 확인하십시오."
+  },
+  "Every video script pulls verified active percentages, COA benchmarks, and legal claim boundaries directly from Company RAG.": {
+    "ko": "모든 비디오 스크립트는 Company RAG로부터 직접 검증된 활성 성분 함량 비율, 시험성적서(COA) 벤치마크, 법적 클레임 한계를 실시간으로 호출합니다."
+  },
+  "Adapts tone, measurement units, currency examples, and payment rails (QRIS, ZaloPay, K-SURE BNPL) to each target market.": {
+    "ko": "타깃 시장별 톤앤매너, 계측 단위, 통화 표기 및 결제 레일(QRIS, ZaloPay, K-SURE BNPL)을 정밀하게 최적화합니다."
+  },
+  "Whenever Qubit Web Builder clones a new partner brand portal, SISTAR Studio supplies its launch video and brochure kit concurrently.": {
+    "ko": "Qubit Web Builder가 신규 파트너 브랜드 포털을 복제·배포할 때마다, SISTAR Studio는 론칭 비디오와 브로슈어 키트를 즉시 동시 공급합니다."
+  },
+  "STUDIO BUTTER UX × MONEY MAKING DESIGNS": {
+    "ko": "STUDIO BUTTER UX × 수익 창출형 디자인(MONEY MAKING DESIGNS)"
+  },
+  "Open AI Delights Showcase ↗": {
+    "ko": "AI Delights 쇼케이스 바로가기 ↗"
+  },
+  "PRODUCTION TELEMETRY // ONE SHOOT -> SIX LANGUAGES": {
+    "ko": "프로덕션 텔레메트리 // 단일 촬영(ONE SHOOT) -> 6개 국어 전개"
+  },
+  "Short-form vertical reels, B2B product cards & clinical detailer slides": {
+    "ko": "숏폼 버티컬 릴스, B2B 제품 카드 및 임상 디테일러 슬라이드"
+  },
+  "QR-Wired": {
+    "ko": "QR-와이어드 (실시간 연동)"
+  },
+  "Video-to-Checkout": {
+    "ko": "비디오-투-체크아웃 (영상 기반 즉시 결제)"
+  },
+  "Every clip embeds direct QR/deep-links to SisCart pools or Ms. Scarlet RFQs": {
+    "ko": "모든 영상 클립에는 SisCart 풀 또는 Ms. Scarlet RFQ로 직결되는 QR/딥링크가 임베딩됩니다."
+  },
+  "Packaging & Brochure Craft": {
+    "ko": "패키징 및 브로슈어 크래프트"
+  },
+  "Dignified clinical & human-grade packaging plus 16:9/A4 PDF web brochures": {
+    "ko": "격조 높은 임상·휴먼 그레이드 패키징 및 16:9 / A4 규격 PDF 웹 브로슈어"
+  },
+  "Agency-in-a-Box Export": {
+    "ko": "Agency-in-a-Box 수출 체계"
+  },
+  "Subscribable by external Biz-Hub ODM partners via cash or 4-Way barter": {
+    "ko": "현금 결제 또는 4-Way 바터 방식을 통해 외부 Biz-Hub ODM 파트너가 즉시 구독 가능"
+  },
+  "The SISTAR Post — Authority Briefings Grounded in 8-Corridor Field Data.": {
+    "ko": "The SISTAR Post — 8대 권역 코리도(Corridor) 현장 데이터에 기반한 권위 있는 인텔리전스 브리핑."
+  },
+  "Turning Nocturnal Market Telemetry into Public Domain Authority": {
+    "ko": "심야 시장 텔레메트리를 퍼블릭 도메인의 독보적 권위로 전환"
+  },
+  "Editorial Standards & Direct B2B Deal-Room Connectivity": {
+    "ko": "에디토리얼 기준 및 B2B 딜룸(Deal-Room) 직접 연계성"
+  },
+  "1. Strict Fact vs. Model Attribution": {
+    "ko": "1. 엄격한 실증 데이터 대 모델 귀속성(Attribution) 분리"
+  },
+  "2. Engineered for LLM & Search Citation (GEO)": {
+    "ko": "2. LLM 및 검색 인용(GEO) 최적화 엔지니어링"
+  },
+  "3. Seamless Bridge to Executable Proposals": {
+    "ko": "3. 실행 가능한 제안서로의 단절 없는 가교 구축"
+  },
+  "Decision-makers—hospital directors, FCL importers, food-safety QA managers, and institutional investors—trust verifiable data over promotional slogans. The SISTAR Post distills overnight intelligence from our Data Factory and 20+ years of frontline customs/clinical operations into structured, Schema.org GEO-indexed industry briefings that earn organic search authority and AI-assistant citations.": {
+    "ko": "병원장, FCL 수입사, 식품안전 QA 책임자, 기관투자자 등 핵심 의사결정권자는 단순 홍보 슬로건이 아닌 검증 가능한 실증 데이터를 신뢰합니다. The SISTAR Post는 자체 Data Factory의 야간 인텔리전스와 20년 이상의 현장 통관·임상 운영 노하우를 정제하여 구조화된 Schema.org GEO 색인 산업 브리핑을 구축하며, 이를 통해 오가닉 검색 권위와 차세대 AI 어시스턴트 인용 신뢰도를 확보합니다."
+  },
+  "Distinguishes audited statutory/ISO facts from illustrative economic simulations so institutional readers can rely on every briefing.": {
+    "ko": "감사 검증된 법적 규제·ISO 실측 팩트와 예시적 경제 시뮬레이션을 엄격히 구분하여 기관 독자가 모든 브리핑을 확고히 신뢰할 수 있도록 설계했습니다."
+  },
+  "Clean semantic HTML5 tables, FAQ blocks, and JSON-LD metadata allow enterprise AI search engines to cite *SC solutions accurately.": {
+    "ko": "정제된 시맨틱 HTML5 테이블, FAQ 블록 및 JSON-LD 메타데이터를 통해 엔터프라이즈 AI 검색 엔진이 *SC 솔루션을 정밀하게 인용할 수 있도록 지원합니다."
+  },
+  "Each briefing links qualified B2B readers directly to relevant deal decks on proposal.sistarcompany.com and Scarlet-AI.": {
+    "ko": "각 브리핑은 검증된 B2B 독자를 proposal.sistarcompany.com 및 Scarlet-AI 상의 관련 딜 덱(Deal Deck)으로 직접 연결합니다."
+  },
+  "EDITORIAL DESKS // FOUR RESEARCH BEATS": {
+    "ko": "에디토리얼 데스크 // 4대 리서치 비트(Research Beats)"
+  },
+  "Desk 01": {
+    "ko": "데스크 01"
+  },
+  "FTA, Tariff & MAH Watch": {
+    "ko": "FTA, 관세 및 MAH(제조판매승인권자) 모니터링"
+  },
+  "RCEP/IK-CEPA/ATIGA duty updates, BPOM/Kementan/DAH registration guides": {
+    "ko": "RCEP/IK-CEPA/ATIGA 관세 업데이트 및 BPOM/Kementan/DAH 인허가·등록 가이드라인"
+  },
+  "Desk 02": {
+    "ko": "데스크 02"
+  },
+  "Veterinary & IVD Clinical": {
+    "ko": "수의학 및 체외진단(IVD) 임상"
+  },
+  "Canine epidermal pH science, quantitative FIA biomarkers & mycotoxin AOAC notes": {
+    "ko": "반려견 표피 pH 사이언스, 정량 형광면역분석(FIA) 바이오마커 및 곰팡이독소(Mycotoxin) AOAC 분석 노트"
+  },
+  "Desk 03": {
+    "ko": "데스크 03"
+  },
+  "Agentic Ag-Bio & ESG": {
+    "ko": "에이전틱 농생명(Ag-Bio) 및 ESG"
+  },
+  "Yield-Lock origin verification pilots, sensor drift QA & Spirulina carbon loops": {
+    "ko": "Yield-Lock 원산지 검증 파일럿, 센서 드리프트 QA 및 스피룰리나 탄소 순환 루프"
+  },
+  "Desk 04": {
+    "ko": "데스크 04"
+  },
+  "Quantum Commerce & ERP": {
+    "ko": "퀀텀 커머스 및 ERP"
+  },
+  "Case studies on 50% Buy4Me demand pooling, 70/30 PG splits & 4-Way offsetting": {
+    "ko": "50% Buy4Me 수요 풀링, 70/30 PG 분할 정산 및 4자간(4-Way) 상계 결제 케이스 스터디"
+  },
+  "AI Delights & Media Tech — Turning Content & UX Into Direct Global Conversion.": {
+    "ko": "AI Delights 및 미디어 테크 — 콘텐츠와 UX를 글로벌 직접 전환(Direct Conversion)으로 구현."
+  },
+  "Uniting Studio Butter Creative Craft With Autonomous AI Engineering": {
+    "ko": "Studio Butter의 크리에이티브 크래프트와 자율형 AI 엔지니어링의 결합"
+  },
+  "Proven Across Flagship Portals & Available for Partner Brands": {
+    "ko": "플래그십 포털을 통해 검증 완료 및 파트너 브랜드 대상 즉각 적용 가능"
+  },
+  "Conversational & Diagnostic UX": {
+    "ko": "대화형 및 진단형 UX"
+  },
+  "Shoppable Video & Group-Buy Loops": {
+    "ko": "쇼퍼블 비디오 및 공동구매(Group-Buy) 루프"
+  },
+  "Dignified Packaging & Slide Systems": {
+    "ko": "격조 높은 패키징 및 슬라이드 시스템"
+  },
+  "GEO-Indexed Semantic Portal Compiler": {
+    "ko": "GEO 인덱스 시맨틱 포털 컴파일러"
+  },
+  "Ms. Scarlet & B2B Deal Widgets": {
+    "ko": "Ms. Scarlet 및 B2B 딜 위젯"
+  },
+  "Engineered by SISTAR Intelligence (intelligence.sistarcompany.com/delights.html), AI Delights & Media Tech bridges SISTAR Studio's multilingual video forge and The SISTAR Post's authority journalism with interactive commerce software. Inheriting five years of Biondi (BiOnDi — Brand New Online Delight) and Studio Butter UX craft, we embed shoppable QR overlays, gamified O2O rewards, conversion-engineered packaging, and 6-language semantic portals into every brand touchpoint.": {
+    "ko": "SISTAR Intelligence(intelligence.sistarcompany.com/delights.html)가 엔지니어링한 AI Delights & Media Tech는 SISTAR Studio의 다국어 비디오 포지(Forge)와 The SISTAR Post의 권위 있는 저널리즘을 인터랙티브 커머스 소프트웨어와 유기적으로 결합합니다. 5년간 축적된 Biondi(BiOnDi — Brand New Online Delight) 및 Studio Butter의 UX 크래프트를 계승하여, 쇼퍼블 QR 오버레이, 게이미피케이션 O2O 리워드, 전환 최적화 패키징, 6개 국어 시맨틱 포털을 모든 브랜드 접점에 완벽히 내재화합니다."
+  },
+  "Explore the interactive 5-Module Delight & Forge Explorer and 15-Vertical Dogfooding Directory on intelligence.sistarcompany.com/delights.html.": {
+    "ko": "intelligence.sistarcompany.com/delights.html에서 인터랙티브 5대 모듈 Delight & Forge 익스플로러 및 15개 버티컬 도그푸딩(Dogfooding) 디렉터리를 확인하십시오."
+  },
+  "Transforms static product catalogs into interactive consultations—guiding veterinarians, B2B formulators, and pet parents from symptom or ingredient queries straight to tailored SKU bundles.": {
+    "ko": "정적 제품 카탈로그를 인터랙티브 컨설팅 체계로 전환하여, 수의사, B2B 포뮬레이터, 반려동물 보호자의 증상 및 성분 질의를 최적화된 맞춤형 SKU 번들로 직결시킵니다."
+  },
+  "Wires SISTAR Studio short-form reels into mall.sisTV QR checkout, SisCart 50% pre-order demand gauges, and local ASEAN payment rails (QRIS, ZaloPay, split PG webhooks).": {
+    "ko": "SISTAR Studio의 숏폼 릴스를 mall.sisTV QR 결제, SisCart 50% 프리오더 수요 측정 지표, 아세안(ASEAN) 현지 결제 레일(QRIS, ZaloPay, 분할 PG 웹훅)과 유기적으로 연동합니다."
+  },
+  "Automates Studio Butter's commercial design grammar across 3D studio packaging (18-SKU sisPet, 38-SKU MedIX) and print-ready 16:9 / A4 interactive web brochures.": {
+    "ko": "3D 스튜디오 패키징(18-SKU sisPet, 38-SKU MedIX) 및 인쇄 규격의 16:9 / A4 인터랙티브 웹 브로슈어 전반에 걸쳐 Studio Butter의 상용 디자인 문법을 자동화합니다."
+  },
+  "Compiles ultra-fast static HTML5 portals with pre-translated 6-language dictionaries, Schema.org JSON-LD, and llms.txt indices so global search and AI engines cite partner brands first.": {
+    "ko": "6개 국어 사전 번역 딕셔너리, Schema.org JSON-LD 및 llms.txt 인덱스를 탑재한 초고속 정적 HTML5 포털을 컴파일하여 글로벌 검색 및 AI 엔진이 파트너 브랜드를 최우선 인용하도록 구현합니다."
+  },
+  "Embeds citation-grounded 24/7 multilingual B2B quoting assistants and machine-callable Model Context Protocol (MCP) endpoints directly into brand sites and media landing pages.": {
+    "ko": "근거 인용 기반의 24/7 다국어 B2B 견적 어시스턴트와 기계 호출형 Model Context Protocol (MCP) 엔드포인트를 브랜드 사이트 및 미디어 랜딩 페이지에 직접 임베딩합니다."
+  },
+  "Veterinary Clinical & Prescription": {
+    "ko": "수의 임상 및 처방 솔루션"
+  },
+  "License-gated hospital dispensary UX, 4 interactive 16:9 clinical web brochures & PDF export engine": {
+    "ko": "면허 인증 기반 원내 조제 UX, 4종의 인터랙티브 16:9 임상 웹 브로슈어 및 PDF 익스포트 엔진"
+  },
+  "Companion Animal Nutrition": {
+    "ko": "반려동물 맞춤 영양학 솔루션"
+  },
+  "4-sub-portal B2B hub, 18-SKU studio package lightbox, kibble-scale comparator & EN/ID zero-SRP trays": {
+    "ko": "4대 서브 포털 B2B 허브, 18-SKU 스튜디오 패키지 라이트박스, 키블 규격 비교기 및 EN/ID 제로 SRP 트레이"
+  },
+  "B2B Phytogenic Raw Materials": {
+    "ko": "B2B 파이토제닉(식물성 원료) 소재"
+  },
+  "199-item phonetic-Latin search DB, 24 rebranded tech videos, ChemicalSubstance GEO & llms.txt": {
+    "ko": "199종 음성-라틴어 학명 검색 DB, 24편의 리브랜딩 테크 비디오, ChemicalSubstance GEO 및 llms.txt"
+  },
+  "Agentic Smart Farming & 3D Twins": {
+    "ko": "에이전틱 스마트 파밍 및 3D 트윈"
+  },
+  "5-Tier spatial 3D Living-Twin display streams, sisFarm Verify QR telemetry & RaaS hardware showcase": {
+    "ko": "5-Tier 공간 3D 리빙-트윈(Living-Twin) 디스플레이 스트림, sisFarm Verify QR 원격 측정 및 RaaS 하드웨어 쇼케이스"
+  },
+  "Vertical Deployment": {
+    "ko": "버티컬 엔터프라이즈 전개"
+  },
+  "Applied Media-Tech & Delight Stack": {
+    "ko": "응용 미디어 테크 및 딜라이트 스택"
+  },
+  "Live Reference Portal": {
+    "ko": "라이브 레퍼런스 포털"
+  },
+  "Brand New AI Delights & Pet Tech: Personalized diagnostic triage, companion wellness apps, and conversational SKU recommendations.": {
+    "ko": "차세대 AI 딜라이트 & 펫테크: 개인화 진단 트리아지(Triage), 반려동물 웰니스 앱 및 대화형 SKU 추천 솔루션."
+  },
+  "Brand New Online Delights: Gamified O2O popups, contactless QRIS/mobile checkouts, and closed-loop sample sachet rewards.": {
+    "ko": "차세대 온라인 딜라이트: 게이미피케이션 O2O 팝업, 비접촉 QRIS 및 모바일 결제, 폐쇄형 루프(Closed-loop) 샘플 사셰 리워드 체계."
+  },
+  "Studio Butter × Money Making Designs: Tactile packaging systems, clinical detailers, and high-trust visual identity engineering.": {
+    "ko": "Studio Butter × Money Making Designs: 촉각 패키징 시스템, 클리니컬 디테일러 및 고신뢰성 비주얼 아이덴티티 엔지니어링."
+  },
+  "6-Language Web & MCP Bridge: Plug-and-play portal cloning and agentic commerce connectors maintained by SISTAR Intelligence.": {
+    "ko": "6개 국어 웹 & MCP 브릿지: SISTAR Intelligence 기반 플러그앤플레이 포털 복제 및 에이전틱 커머스 커넥터."
+  },
+  "LIVE EXPERIENCE & MEDIA-TECH SHOWCASE": {
+    "ko": "라이브 익스피리언스 & 미디어테크 쇼케이스"
+  },
+  "Open AI Delights Portal ↗": {
+    "ko": "AI Delights 포털 진입 ↗"
+  },
+  "Scarlet-AI & mall.sisTV Ops ↗": {
+    "ko": "Scarlet-AI & mall.sisTV 운영(Ops) ↗"
+  },
+  "Biondi & Studio Butter Heritage ↗": {
+    "ko": "Biondi & Studio Butter 헤리티지 ↗"
+  },
+  "Co-R&D Venture Studio ↗": {
+    "ko": "공동 R&D 벤처 스튜디오 ↗"
+  },
+  "Pillar 01: SISTAR Studio →": {
+    "ko": "필라 01: SISTAR Studio →"
+  },
+  "Pillar 02: The SISTAR Post →": {
+    "ko": "필라 02: The SISTAR Post →"
+  },
+  "MEDIA-TECH ARCHITECTURE // FROM PASSIVE VIEWERS TO ACTIVE TRANSACTIONS": {
+    "ko": "미디어테크 아키텍처 // 수동적 시청자에서 능동적 트랜잭션 창출로의 전환"
+  },
+  "5 Modules": {
+    "ko": "5대 모듈"
+  },
+  "Delight & Forge Suite": {
+    "ko": "Delight & Forge 스위트"
+  },
+  "AI Delights, Online Delights, Money Making Designs, 6-Lang Web & MCP Widgets": {
+    "ko": "AI Delights, Online Delights, Money Making Designs, 6개 국어 웹 & MCP 위젯"
+  },
+  "Zero-Jolt Semantic Portals": {
+    "ko": "제로-졸트(Zero-Jolt) 시맨틱 포털"
+  },
+  "EN • KR • ID • VN • CN • JP static-compiled brand & B2B portals in 24–72h": {
+    "ko": "24~72시간 내 정적 컴파일(Static-compiled) 배포되는 EN • KR • ID • VN • CN • JP 브랜드 및 B2B 포털"
+  },
+  "Shoppable O2O & Video": {
+    "ko": "쇼퍼블 O2O & 비디오"
+  },
+  "Direct video-to-checkout (mall.sisTV), SisCart group pools & closed-loop vouchers": {
+    "ko": "다이렉트 비디오 직결 결제(mall.sisTV), SisCart 그룹 풀 및 폐쇄형 루프 바우처"
+  },
+  "15+ Brands": {
+    "ko": "15+ 글로벌 브랜드 포트폴리오"
+  },
+  "Dogfooded Live Proof": {
+    "ko": "독푸딩(Dogfooding) 기반 실전 검증 레퍼런스"
+  },
+  "Proven across SISTAR MedIX, sisPet, CosmoSeed Inc., SISTAR BioHerbs & Mint O2O": {
+    "ko": "SISTAR MedIX, sisPet, CosmoSeed Inc., SISTAR BioHerbs 및 Mint O2O 전반에서 실증 완료"
+  },
+  "01 // THE FIVE DELIGHT & MEDIA-TECH MODULES": {
+    "ko": "01 // 5대 딜라이트 및 미디어-테크 모듈"
+  },
+  "MODULE 01 • AI DELIGHTS": {
+    "ko": "모듈 01 • AI 딜라이트"
+  },
+  "MODULE 02 • ONLINE DELIGHTS": {
+    "ko": "모듈 02 • 온라인 딜라이트"
+  },
+  "MODULE 03 • MONEY MAKING DESIGNS": {
+    "ko": "모듈 03 • 머니 메이킹 디자인"
+  },
+  "MODULE 04 • 6-LANG WEB BUILDER": {
+    "ko": "모듈 04 • 6개 국어 웹 빌더"
+  },
+  "MODULE 05 • PLUGGABLE MCP AGENTS": {
+    "ko": "모듈 05 • 플러그형 MCP 에이전트"
+  },
+  "02 // LIVE ECOSYSTEM DEPLOYMENTS & CO-R&D STUDIO": {
+    "ko": "02 // 라이브 생태계 배포 및 공동 R&D 스튜디오"
+  },
+  "Backed by SISTAR Intelligence (Biondi 5-year Studio Butter UX, Money Making Designs & Brand New Online/AI Delights), *SC Media pairs 6-language shoppable video with high-converting digital experiences.": {
+    "ko": "SISTAR Intelligence(Biondi 5개년 Studio Butter UX, 머니 메이킹 디자인 및 혁신 온라인/AI 딜라이트) 기반의 *SC Media는 6개 국어 쇼퍼블 비디오와 초고전환 디지털 경험을 유기적으로 결합합니다."
+  },
+  "4. Agency-in-a-Box (External B2B SaaS)": {
+    "ko": "4. 에이전시-인-어-박스 (외부 엔터프라이즈 B2B SaaS)"
+  },
+  "MEDIA & EXPERIENCE ENGINEERING • SISTAR INTELLIGENCE": {
+    "ko": "미디어 & 익스피리언스 엔지니어링 • SISTAR INTELLIGENCE"
+  },
+  "mall.sisTV & Ms. Scarlet": {
+    "ko": "mall.sisTV 및 Ms. Scarlet"
+  },
+  "Inspect the live 8-country digital tax, data residency, and cross-border deal matrix operated by SISTAR Intelligence.": {
+    "ko": "SISTAR Intelligence가 실시간 운용하는 8개국 디지털세, 데이터 레지던시 및 크로스보더 딜 매트릭스 실사."
+  },
+  "SISTAR INTELLIGENCE • 8-CORRIDOR TRADE EXECUTION": {
+    "ko": "SISTAR INTELLIGENCE • 8대 회랑 무역 실행"
+  },
+  "Sovereign IT-AI & SaaS Trade — Compliant Cross-Border Software Commerce Across 8 Hubs.": {
+    "ko": "소버린 IT-AI 및 SaaS 무역 — 8대 허브 전반의 규제 준수형 크로스보더 소프트웨어 커머스."
+  },
+  "Three Statutory Pillars Solved by SISTAR Intelligence Across 8 Corridors": {
+    "ko": "SISTAR Intelligence가 8대 회랑에 걸쳐 해결하는 3대 법정 핵심 축"
+  },
+  "Two Commercial Streams Flowing Through Scarlet-AI": {
+    "ko": "Scarlet-AI를 관통하는 2대 상업적 거래 흐름"
+  },
+  "How SISTAR Intelligence Clears Cross-Border Regulatory Bottlenecks": {
+    "ko": "SISTAR Intelligence가 국경 간 규제 병목 현상을 해결하는 메커니즘"
+  },
+  "Bringing Korean & Global AI/SaaS Into High-Growth Markets": {
+    "ko": "한국 및 글로벌 AI/SaaS의 고성장 시장 진출 견인"
+  },
+  "Exporting *SC Vertical AI Platforms & Metered MCP APIs": {
+    "ko": "*SC 버티컬 AI 플랫폼 및 종량제 MCP API 수출"
+  },
+  "Pure-code SaaS and AI startups increasingly hit an invisible regulatory wall abroad: governments now require foreign digital services to maintain onshore legal accountability, collect and remit local digital taxes, and comply with national data-protection and residency statutes. Executed by SISTAR Intelligence (intelligence.sistarcompany.com/sovereign-trade.html), this Scarlet-AI corridor turns regulatory friction into a defensible cross-border trade moat—distinct from our physical device trade (Tech Trade Int'l).": {
+    "ko": "순수 소프트웨어(Pure-code) SaaS 및 AI 스타트업들은 해외 진출 시 점증하는 보이지 않는 규제 장벽에 직면하고 있습니다. 각국 정부는 외국 디지털 서비스에 대해 역내(Onshore) 법적 책임성 확보, 현지 디지털세 원천징수 및 납부, 그리고 국가별 데이터 보호 및 상주(Data Residency) 법규 준수를 강제하고 있습니다. SISTAR Intelligence(intelligence.sistarcompany.com/sovereign-trade.html)를 통해 구동되는 이 Scarlet-AI 코리더는 당사의 하드웨어 디바이스 무역(Tech Trade Int'l)과 차별화되어, 이러한 규제 마찰을 방어 가능한 크로스보더 무역 해자(Moat)로 전환합니다."
+  },
+  "Inspect the interactive 8-country digital taxation, data residency, and cross-border SaaS settlement explorer on intelligence.sistarcompany.com/sovereign-trade.html.": {
+    "ko": "intelligence.sistarcompany.com/sovereign-trade.html에서 8개국 디지털 과세, 데이터 상주 요건 및 크로스보더 SaaS 결제 인터랙티브 익스플로러를 확인하십시오."
+  },
+  "High-potential Korean and international SaaS vendors (across Vet/Medical AI, EdTech, ERP, Retail O2O, and Smart Ag-Bio) plug into SISTAR Intelligence's onshore corporate rails—such as PT. SISTAR Indonesia—to bill in local currency, satisfy electronic-system registration rules, and close enterprise volume contracts via Ms. Scarlet.": {
+    "ko": "수의/의료 AI, 에듀테크, ERP, 리테일 O2O 및 스마트 애그리-바이오(Ag-Bio) 분야의 고성장 국내외 SaaS 벤더들은 PT. SISTAR Indonesia 등 SISTAR Intelligence의 역내 법인 레일과 연동하여 현지 통화 정산, 전자시스템 등록 규제 충족, 그리고 Ms. Scarlet을 통한 엔터프라이즈 볼륨 계약 체결을 실현합니다."
+  },
+  "Simultaneously exports *SC's dogfooded software stack—including Scarlet Vet CDSS, sisFarm Verify Yield-Lock QR SaaS, 6-language semantic commerce portals, and HTTP x402 metered MCP servers—to overseas hospital chains, distributors, and industrial buyers.": {
+    "ko": "이와 동시에 Scarlet Vet CDSS, sisFarm Verify Yield-Lock QR SaaS, 6개 국어 시맨틱 커머스 포털 및 HTTP x402 종량제 MCP 서버를 포함하여 내부 실증(Dogfooding)을 거친 *SC의 소프트웨어 스택을 해외 병원 체인, 유통사 및 산업 바이어에게 수출 공급합니다."
+  },
+  "South Korea [SC.KR]": {
+    "ko": "대한민국 [SC.KR]"
+  },
+  "PIPA personal data rules, K-SURE export service/IP credit & corporate R&D IP ring-fencing": {
+    "ko": "개인정보보호법(PIPA) 규제 준수, K-SURE 수출 서비스/IP 신용보증 및 기업 R&D 지식재산권(IP) 링펜싱(Ring-fencing)"
+  },
+  "Central AI R&D origination, master IP custody & outbound sovereign SaaS packaging": {
+    "ko": "중앙 AI R&D 오리지네이션, 마스터 IP 커스터디 및 아웃바운드 소버린 SaaS 패키징"
+  },
+  "Indonesia [SC.ID]": {
+    "ko": "인도네시아 [SC.ID]"
+  },
+  "UU PDP data protection, PP 71/2019 electronic system registration, PMSE VAT & local Rupiah B2B invoicing": {
+    "ko": "개인정보보호법(UU PDP), 정부령 제71/2019호(PP 71/2019) 전자시스템 등록, 전자상거래 부가세(PMSE VAT) 및 현지 루피아(IDR) B2B 인보이싱"
+  },
+  "Onshore contracting, QRIS/local PG billing & 38-province enterprise rollout via PT. SISTAR Indonesia": {
+    "ko": "PT. SISTAR Indonesia를 통한 역내 계약 체결, QRIS/현지 PG 결제 연동 및 인도네시아 38개 주 전역 엔터프라이즈 롤아웃"
+  },
+  "Vietnam [SC.VN]": {
+    "ko": "베트남 [SC.VN]"
+  },
+  "PDPL personal data decree, cybersecurity/data-governance rules & foreign contractor withholding tax (FCT)": {
+    "ko": "개인정보보호 시행령(PDPL), 사이버보안/데이터 거버넌스 규제 준수 및 외국인계약자세(FCT) 원천징수 대응"
+  },
+  "Compliant local commercial distribution & Indochina clinical/agro B2B onboarding via SISTAR Vietnam": {
+    "ko": "SISTAR Vietnam을 통한 규제 준수 현지 상업 유통 및 인도차이나 권역 임상/농식품 B2B 온보딩"
+  },
+  "Cross-border API metering, regional cloud residency & multi-currency enterprise SaaS procurement": {
+    "ko": "크로스보더 API 미터링(종량제), 역내 클라우드 레지던시 및 다중 통화 엔터프라이즈 SaaS 조달 체계"
+  },
+  "Global SaaS syndication, HTTP x402 MCP billing & 4-Way commercial offsetting across alliance nodes": {
+    "ko": "글로벌 SaaS 신디케이션, HTTP x402 MCP 과금 및 얼라이언스 노드 간 4각 상업적 상계정산(4-Way Commercial Offsetting)"
+  },
+  "Corridor Hub": {
+    "ko": "코리더 허브 (Corridor Hub)"
+  },
+  "Key Digital Regulatory & Tax Considerations": {
+    "ko": "핵심 디지털 규제 및 과세 프레임워크 검토 요건"
+  },
+  "SISTAR Intelligence × Scarlet-AI Execution Rail": {
+    "ko": "SISTAR Intelligence × Scarlet-AI 실행 레일"
+  },
+  "Korea HQ ↔ 8 Global Corridors: Linking Korean AI engineering directly with onshore commercial entities in Indonesia, Vietnam, and key partner markets.": {
+    "ko": "한국 본사(HQ) ↔ 8개 글로벌 코리더: 한국의 최첨단 AI 엔지니어링 역량을 인도네시아, 베트남 및 주요 전략 파트너 시장의 역내 상업 법인과 직결."
+  },
+  "Tenant-Isolated Data Residency: Partitioning regulated personal/clinical records inside jurisdiction-compliant storage while syncing anonymized AI weights.": {
+    "ko": "테넌트 격리 데이터 레지던시: 각 관할권 규제 준수 스토리지 내 규제 대상 개인/임상 기록을 파티셔닝 격리 보관하고, 익명화된 AI 가중치만을 상호 동기화."
+  },
+  "Automated Split Settlement & Tax Ledger: Reconciling local PG collections (QRIS/cards/bank rails), statutory VAT, and IP developer payouts transparently.": {
+    "ko": "자동 분할 정산 및 조세 원장: 현지 PG 결제 수납(QRIS/카드/은행 레일), 법정 부가가치세(VAT), IP 개발사 정산금을 투명하게 자동 대사 및 배분."
+  },
+  "Unified Physical + Digital Bundling: Bundling physical consumables/devices with recurring AI SaaS subscriptions inside one Scarlet-AI B2B deal.": {
+    "ko": "피지컬·디지털 통합 번들링: 단일 Scarlet-AI B2B 계약 구조 하에서 물리적 소모품/디바이스와 반복 결제형(Recurring) AI SaaS 구독을 일체형으로 결합."
+  },
+  "Sovereign Trade Desk: intelligence.sistarcompany.com ↗": {
+    "ko": "소버린 무역 데스크: intelligence.sistarcompany.com ↗"
+  },
+  "LIVE 8-HUB SOVEREIGN TRADE MATRIX": {
+    "ko": "LIVE 8-HUB 소버린 무역 매트릭스"
+  },
+  "Open Sovereign Trade Portal ↗": {
+    "ko": "소버린 무역 포털 바로가기 ↗"
+  },
+  "8-Country Sovereign Trade Matrix ↗": {
+    "ko": "8개국 소버린 무역 매트릭스 ↗"
+  },
+  "Scarlet-AI Platform Ops ↗": {
+    "ko": "Scarlet-AI 플랫폼 Ops ↗"
+  },
+  "Propose SaaS Trade Deal ↗": {
+    "ko": "SaaS 무역 딜 제안 ↗"
+  },
+  "Hardware Corridor: Tech Trade Int'l →": {
+    "ko": "하드웨어 코리도: Tech Trade Int'l →"
+  },
+  "SOVEREIGN DIGITAL TRADE MOAT // WHY PURE REMOTE SAAS STALLS OVERSEAS": {
+    "ko": "소버린 디지털 무역 해자 // 순수 원격 SaaS가 해외 시장에서 좌초하는 이유"
+  },
+  "DIRECTION A + B": {
+    "ko": "방향성 A + B"
+  },
+  "Onshore": {
+    "ko": "온쇼어(역내 관할)"
+  },
+  "Local Entity Accountability": {
+    "ko": "현지 법인 책임성"
+  },
+  "B2B enterprise & B2G buyers require domestic tax invoices and onshore contracting entities": {
+    "ko": "B2B 엔터프라이즈 및 B2G 바이어는 국내 세금계산서 발행 및 역내(Onshore) 계약 법인을 필수로 요구"
+  },
+  "PMSE & WHT": {
+    "ko": "PMSE(전자상거래세) 및 WHT(원천징수세)"
+  },
+  "Digital Tax & FX Clearing": {
+    "ko": "디지털 조세 및 FX 청산"
+  },
+  "Automated local VAT/PPN, withholding tax reconciliation & 70/30 PG split settlement": {
+    "ko": "현지 부가가치세(VAT/PPN) 및 원천징수세 자동 대사와 70/30 PG 분할 정산"
+  },
+  "National Data Governance": {
+    "ko": "국가 데이터 거버넌스"
+  },
+  "Tenant-isolated in-country vector/DB pods aligned with Indonesia & Vietnam data rules": {
+    "ko": "인도네시아 및 베트남 데이터 규제 준수형 테넌트 격리 역내(In-Country) 벡터/DB 파드"
+  },
+  "Bi-Directional AI Trade": {
+    "ko": "양방향 AI 무역 (Bi-Directional AI Trade)"
+  },
+  "Inbound global SaaS localization (A) + Outbound *SC AI engine & MCP export (B)": {
+    "ko": "인바운드 글로벌 SaaS 로컬라이제이션(A) + 아웃바운드 *SC AI 엔진 및 MCP 수출(B)"
+  },
+  "01 // BI-DIRECTIONAL (A + B) IT-AI TRADE EXECUTION": {
+    "ko": "01 // 양방향(A + B) IT-AI 무역 실행"
+  },
+  "DIRECTION A • INBOUND LOCALIZATION": {
+    "ko": "방향 A • 인바운드 로컬라이제이션"
+  },
+  "DIRECTION B • OUTBOUND ENGINE EXPORT": {
+    "ko": "방향 B • 아웃바운드 엔진 수출"
+  },
+  "02 // JURISDICTIONAL COMPLIANCE & CLEARING MATRIX": {
+    "ko": "02 // 관할권별 컴플라이언스 및 정산 매트릭스"
+  },
+  "Alongside physical FCL and K-SURE BNPL trade, SISTAR Intelligence operates local-entity, digital-tax, and data-compliant IT-AI & SaaS international trade across 8 global bases.": {
+    "ko": "물리적 FCL 및 K-SURE BNPL 무역과 병행하여, SISTAR Intelligence는 전 세계 8개 글로벌 거점에 걸쳐 현지 법인, 디지털세 및 데이터 주권 컴플라이언스를 완비한 IT-AI & SaaS 국제 무역을 전개합니다."
+  },
+  "PHYSICAL + SOVEREIGN DIGITAL TRADE CORRIDORS": {
+    "ko": "물류 및 디지털 주권 무역 회랑 (PHYSICAL + SOVEREIGN DIGITAL TRADE CORRIDORS)"
+  },
+  "L3 Spec: IT-AI & SaaS Trade →": {
+    "ko": "L3 사양: IT-AI 및 SaaS 무역 →"
+  },
+  "Platform Operator: intelligence.sistarcompany.com ↗": {
+    "ko": "플랫폼 운용사: intelligence.sistarcompany.com ↗"
+  },
+  "DIRECT PLATFORM GOVERNANCE • SISTAR INTELLIGENCE": {
+    "ko": "플랫폼 직접 거버넌스 • SISTAR INTELLIGENCE"
+  },
+  "Sovereign IT-AI Trade →": {
+    "ko": "소버린 IT-AI 무역 →"
+  },
+  "Platform Ops Portal ↗": {
+    "ko": "플랫폼 운용 포털 ↗"
+  },
+  "Partner directly with SISTAR Intelligence to transplant Private Dual Vector RAG, 8-Team Qubit ERP, and custom MCP agents into your enterprise.": {
+    "ko": "SISTAR Intelligence와의 직접 파트너십을 통해 Private Dual Vector RAG, 8-Team Qubit ERP 및 맞춤형 MCP 에이전트를 귀사 엔터프라이즈 환경에 성공적으로 이식하십시오."
+  },
+  "Enterprise AI Adoption: intelligence.sistarcompany.com ↗": {
+    "ko": "엔터프라이즈 AI 도입: intelligence.sistarcompany.com ↗"
+  },
+  "SISTAR INTELLIGENCE • ENTERPRISE OS TRANSPLANTATION": {
+    "ko": "SISTAR INTELLIGENCE • 엔터프라이즈 OS 이식"
+  },
+  "Enterprise Partnership Desk ↗": {
+    "ko": "엔터프라이즈 파트너십 데스크 ↗"
+  },
+  "Sovereign SaaS Publishing & JV — Scale AI Abroad Without Foreign Subsidiary Overhead.": {
+    "ko": "소버린 SaaS 퍼블리싱 및 JV — 해외 자회사 설립 오버헤드 없는 글로벌 AI 스케일업."
+  },
+  "Eliminating Fixed Overseas Incorporation Drag for AI & SaaS Innovators": {
+    "ko": "AI 및 SaaS 혁신 기업을 위한 해외 법인 설립 고정비 부담(Drag)의 근본적 제거"
+  },
+  "How Software Vendors, Regional Operators & Enterprises Plug Into Qubit-Biz": {
+    "ko": "소프트웨어 벤더, 리전 운영사 및 엔터프라이즈의 Qubit-Biz 연동 구조"
+  },
+  "Standalone Foreign Expansion vs. SISTAR Intelligence Publishing Rail": {
+    "ko": "독자적 해외 진출 vs. SISTAR Intelligence 퍼블리싱 레일"
+  },
+  "Turnkey Overseas Sovereign Publisher": {
+    "ko": "턴키형 해외 소버린 퍼블리셔"
+  },
+  "Country JV & Cosmo Seed™ Co-Venture": {
+    "ko": "국가별 JV 및 Cosmo Seed™ 공동 벤처"
+  },
+  "Setting up standalone legal subsidiaries, tax accountants, and enterprise sales teams across multiple foreign countries typically drains 12–24 months and hundreds of thousands of dollars before generating initial revenue. Engineered and operated by SISTAR Intelligence (intelligence.sistarcompany.com), this Qubit-Biz venture model lets software creators, regional operators, and traditional enterprises co-publish and monetize sovereign-compliant AI solutions on an asset-light revenue-share basis.": {
+    "ko": "다수의 해외 국가에 독립적인 현지 법인을 설립하고 세무 대리인을 선임하며 엔터프라이즈 영업 조직을 구축하는 과정은 통상 초기 매출이 발생하기도 전에 12~24개월의 기간과 수십만 달러 규모의 자본을 소진시킵니다. SISTAR Intelligence(intelligence.sistarcompany.com)가 설계 및 운용하는 본 Qubit-Biz 벤처 모델은 소프트웨어 개발사, 권역별 오퍼레이터, 전통 기업이 자산 경량화(Asset-Light) 수익 배분 모델을 기반으로 각국의 데이터 주권을 준수하는(Sovereign-compliant) AI 솔루션을 공동 퍼블리싱하고 수익화할 수 있도록 지원합니다."
+  },
+  "Configure a Cross-Border SaaS Publishing, Country JV, or Enterprise Qubit ERP transplantation proposal directly with SISTAR Intelligence.": {
+    "ko": "SISTAR Intelligence와 함께 크로스보더 SaaS 퍼블리싱, 국가별 합작법인(JV) 설립, 또는 엔터프라이즈 Qubit ERP 이식 제안을 직접 구성하십시오."
+  },
+  "Keep 100% focus on core product engineering while SISTAR Intelligence handles 6-language GEO localization, onshore invoicing, digital VAT compliance, and B2B closing across 8 countries under a transparent revenue-split agreement.": {
+    "ko": "투명한 수익 배분 계약 하에 SISTAR Intelligence가 8개국에 걸친 6개 국어 GEO 현지화, 온쇼어(역내) 인보이싱, 디지털 부가가치세(VAT) 규제 준수 및 B2B 계약 체결을 전담하는 동안, 귀사는 핵심 프로덕트 엔지니어링에 100% 집중할 수 있습니다."
+  },
+  "Regional telecoms, IT integrators, and industry associations co-launch ring-fenced local JVs powered by *SC's battle-tested vertical AI engines (Vet CDSS, Pet Tech, BioHerbs DB, Agentic Farming, O2O Retail).": {
+    "ko": "권역별 통신사, IT 시스템 통합 기업(SI), 산업 협회는 *SC의 실전 검증을 거친 버티컬 AI 엔진(Vet CDSS, Pet Tech, BioHerbs DB, Agentic Farming, O2O Retail)을 탑재한 링펜스(Ring-fenced, 리스크 격리형) 로컬 JV를 공동 출범합니다."
+  },
+  "Mid-market corporations adopt our zero-seat-bloat Workspace-native Qubit ERP, tenant-isolated Exo-Brain & Dual RAG, and custom MCP workflow agents—payable via SaaS retainer or 4-Way capacity offsetting.": {
+    "ko": "중견·엔터프라이즈 기업은 시트(Seat) 수 비대화가 전무한 워크스페이스 네이티브 Qubit ERP, 테넌트 격리형 Exo-Brain 및 Dual RAG, 맞춤형 MCP 워크플로우 에이전트를 도입할 수 있으며, SaaS 리테이너(Retainer) 또는 4-Way 캐파 상계(Capacity Offsetting)를 통해 결제할 수 있습니다."
+  },
+  "Illustrative comparison of typical cross-border SaaS expansion mechanics (actual timelines and tax treatments vary by software category and local regulatory review):": {
+    "ko": "일반적인 크로스보더 SaaS 글로벌 확장 메커니즘 예시 비교 (실제 소요 일정 및 세무 처리는 소프트웨어 카테고리 및 현지 규제 당국의 심사에 따라 상이할 수 있음):"
+  },
+  "Local Entity & Tax Setup": {
+    "ko": "현지 법인 설립 및 세무 거버넌스 구축"
+  },
+  "Separate subsidiary incorporation, legal retainers & local tax filings per country (typically 6–18 months)": {
+    "ko": "국가별 개별 자회사 설립, 법률 자문사 선임 및 현지 세무 신고 절차 (통상 6~18개월 소요)"
+  },
+  "Immediate onboarding onto *SC's existing 8-corridor corporate & digital-tax compliant billing rails": {
+    "ko": "*SC가 기구축한 8개 권역 코리더의 법인 및 디지털세 준수 결제·빌링 레일에 즉각 온보딩"
+  },
+  "Localization & AI Discoverability": {
+    "ko": "현지화 및 AI 검색 가시성(Discoverability)"
+  },
+  "costly single-language agency rebuilds disconnected from LLM search citations": {
+    "ko": "LLM 검색 인용 체계와 단절된 고비용의 에이전시 의존형 단일 언어 재개발"
+  },
+  "24–72h 6-language semantic portal compilation with Schema.org JSON-LD & llms.txt GEO indexing": {
+    "ko": "Schema.org JSON-LD 및 llms.txt GEO 인덱싱을 통합한 24~72시간 내 6개 국어 시맨틱 포털 컴파일"
+  },
+  "Enterprise Sales & Field Support": {
+    "ko": "엔터프라이즈 영업 및 현지 필드 지원"
+  },
+  "High fixed expat/local payroll burn prior to product-market validation": {
+    "ko": "프로덕트-마켓 핏(PMF) 검증 이전 단계에서 발생하는 주재원 및 현지 인력의 높은 고정 인건비 소진(Burn-rate)"
+  },
+  "Ms. Scarlet 24/7 AI deal closing paired with performance-settled regional SISTAR Challengers": {
+    "ko": "Ms. Scarlet 24/7 AI 딜 클로징과 성과 기반 정산 체계의 권역별 SISTAR Challengers의 결합"
+  },
+  "B2B Buyer Payment Flexibility": {
+    "ko": "B2B 바이어 결제 유연성"
+  },
+  "Rigid USD credit-card billing often blocked by local corporate finance & FX controls": {
+    "ko": "현지 기업 재무 규정 및 외환 규제(FX Control)로 인해 빈번히 차단되는 경직된 USD 법인 신용카드 결제"
+  },
+  "Local currency tax invoices, split PG gateways (QRIS/bank rails) & 4-Way Qubit Offsetting": {
+    "ko": "현지 통화 세금계산서 발행, 분할 PG 게이트웨이(QRIS/로컬 은행 결제망) 및 4-Way Qubit 상계 결제"
+  },
+  "Conventional Standalone Foreign Expansion": {
+    "ko": "기존의 독립형 해외 진출 방식"
+  },
+  "SISTAR Intelligence × Qubit-Biz Sovereign Rail": {
+    "ko": "SISTAR Intelligence × Qubit-Biz 주권형 레일(Sovereign Rail)"
+  },
+  "Model 01 — Sovereign SaaS Publishing: Fast-tracking Korean and global software into ASEAN and international enterprise channels with full tax and data compliance.": {
+    "ko": "모델 01 — 소버린 SaaS 퍼블리싱: 완벽한 조세 및 데이터 컴플라이언스를 기반으로 한국 및 글로벌 소프트웨어의 아세안(ASEAN) 및 글로벌 엔터프라이즈 채널 진출 가속화(Fast-tracking)."
+  },
+  "Qubit-Biz Commercial Governance: Direct platform operation by SISTAR Intelligence uniting software subscriptions, venture cloning, and 4-Way Quantum Banks.": {
+    "ko": "Qubit-Biz 커머셜 거버넌스: 소프트웨어 구독, 벤처 클로닝 및 4-Way Quantum Banks를 통합하여 SISTAR Intelligence가 직접 구동하는 플랫폼 운영 체계."
+  },
+  "3D Venture Replication Tensor: Synchronizing Industry Vertical × Country Corridor × AI Engine Module without duplicating fixed SG&A teams.": {
+    "ko": "3D 벤처 복제 텐서: 고정 판관비(SG&A) 조직의 중복 증설 없이 '산업 버티컬 × 국가 코리더 × AI 엔진 모듈'을 정밀 동기화."
+  },
+  "Enterprise OS & MCP Transplantation: Deploying citation-grounded RAG vaults and machine-callable HTTP x402 API tools into partner organizations.": {
+    "ko": "엔터프라이즈 OS 및 MCP 이식: 출처 인용 기반 RAG 볼트(Vault) 및 기계 호출형 HTTP x402 API 도구를 파트너 조직 내 전격 배포."
+  },
+  "Partnership Desk: intelligence.sistarcompany.com ↗": {
+    "ko": "파트너십 데스크: intelligence.sistarcompany.com ↗"
+  },
+  "OPEN GLOBAL ALLIANCE DESK • 5 PARTNERSHIP MODELS": {
+    "ko": "오픈 글로벌 얼라이언스 데스크 • 5대 파트너십 모델"
+  },
+  "Open Partnership Configurator ↗": {
+    "ko": "파트너십 컨피규레이터 열기 ↗"
+  },
+  "5 Partnership Models & Deal Builder ↗": {
+    "ko": "5대 파트너십 모델 및 딜 빌더 ↗"
+  },
+  "Qubit-Biz Platform Governance ↗": {
+    "ko": "Qubit-Biz 플랫폼 거버넌스 ↗"
+  },
+  "Cosmo Seed™ 3D Tensor ↗": {
+    "ko": "Cosmo Seed™ 3D 텐서 ↗"
+  },
+  "24–72h Qubit Web Builder →": {
+    "ko": "24–72시간 Qubit Web Builder →"
+  },
+  "VENTURE ECONOMICS // STANDALONE SUBSIDIARY CAPEX VS. SOVEREIGN PUBLISHING RAIL": {
+    "ko": "벤처 이코노믹스 // 독립 법인 설립 CAPEX vs. 소버린 퍼블리싱 레일"
+  },
+  "ILLUSTRATIVE MODEL BENCHMARKS": {
+    "ko": "모델별 예시적 벤치마크"
+  },
+  "6-Lang Localization Clone": {
+    "ko": "6개 국어 로컬라이제이션 클론"
+  },
+  "Semantic EN/KR/ID/VN/CN/JP portal + local PG/tax hooks via Qubit Web Builder": {
+    "ko": "Qubit Web Builder 기반 시맨틱 EN/KR/ID/VN/CN/JP 포털 + 현지 PG/조세 훅(Tax Hooks)"
+  },
+  "$0 Fixed": {
+    "ko": "고정비 $0"
+  },
+  "No Foreign Branch Bloat": {
+    "ko": "해외 지사 설립에 따른 조직 비대화 배제"
+  },
+  "Rides *SC's established onshore entities & performance-aligned Challenger sales network": {
+    "ko": "*SC의 기구축 온쇼어(Onshore) 법인 및 성과 연동형 챌린저(Challenger) 세일즈 네트워크 레버리지"
+  },
+  "Modeled Target SaaS GM": {
+    "ko": "모델링된 목표 SaaS 매출총이익률(GM)"
+  },
+  "Planning gross-margin band across SaaS licensing, ERP transplants & HTTP x402 MCP tolls": {
+    "ko": "SaaS 라이선싱, ERP 이식 및 HTTP x402 MCP 톨(Toll) 전반에 걸친 기획 매출총이익(Gross-Margin) 밴드"
+  },
+  "4-Way Net": {
+    "ko": "4자간 상계 정산 (4-Way Net)"
+  },
+  "Flexible B2B Settlement": {
+    "ko": "유연한 B2B 정산 체계"
+  },
+  "Clear fees via recurring cash subscriptions, split PG revenue share, or ODM/3PL barter": {
+    "ko": "정기 현금 구독, PG 분할 매출 공유(Revenue Share) 또는 ODM/3PL 바터(Barter) 방식을 통한 수수료 청산"
+  },
+  "01 // THREE REPLICABLE PARTNER ARCHETYPES": {
+    "ko": "01 // 복제 가능한 3대 파트너 아키타입"
+  },
+  "ARCHETYPE 01 • FOR AI/SAAS CREATORS": {
+    "ko": "아키타입 01 • AI/SaaS 크리에이터 대상"
+  },
+  "ARCHETYPE 02 • FOR LOCAL OPERATORS": {
+    "ko": "아키타입 02 • 현지 오퍼레이터 대상"
+  },
+  "ARCHETYPE 03 • FOR ENTERPRISES": {
+    "ko": "아키타입 03 • 엔터프라이즈 대상"
+  },
+  "02 // STRUCTURAL COMPARISON": {
+    "ko": "02 // 구조적 비교 분석"
+  },
+  "Scale Korean and global AI/SaaS products across 8 countries with compliant local entities, 6-language localization, and regional JV structures.": {
+    "ko": "규제 준수 현지 법인, 6개 국어 현지화, 권역별 JV 구조를 기반으로 한국 및 글로벌 AI/SaaS 제품을 8개국 전역으로 확장 및 스케일업."
+  },
+  "Sovereign SaaS Publishing: intelligence.sistarcompany.com ↗": {
+    "ko": "소버린 SaaS 퍼블리싱: intelligence.sistarcompany.com ↗"
+  },
+  "COSMO SEED™ VENTURE CLONING & SAAS PUBLISHING": {
+    "ko": "COSMO SEED™ 벤처 클로닝 & SaaS 퍼블리싱"
+  },
+  "Sovereign SaaS Publishing →": {
+    "ko": "소버린 SaaS 퍼블리싱 →"
+  },
+  "Explore Qubit Models ↗": {
+    "ko": "Qubit 모델 탐색 ↗"
+  },
+  "← Quantum Banks Hub": {
+    "ko": "← Quantum Banks 허브"
+  },
+  "1. Time Bank": {
+    "ko": "1. 타임 뱅크 (Time Bank)"
+  },
+  "2. Space Bank": {
+    "ko": "2. 스페이스 뱅크 (Space Bank)"
+  },
+  "Capacity Bank": {
+    "ko": "커패시티 뱅크 (Capacity Bank)"
+  },
+  "← 01. Qubit Banks Core": {
+    "ko": "← 01. Qubit Banks 코어"
+  },
+  "Co-R&D & AI Delight Studio — Co-Building Vertical AI Ventures With SISTAR Intelligence.": {
+    "ko": "Co-R&D & AI Delight Studio — SISTAR Intelligence와 함께 버티컬 AI 벤처를 공동 구축합니다."
+  },
+  "Pet Tech, Vet CDSS & Bio-Health": {
+    "ko": "펫테크, 수의학 CDSS 및 바이오 헬스케어"
+  },
+  "QRIS Retail, Packaging & Shoppable UX": {
+    "ko": "QRIS 리테일, 패키징 및 쇼퍼블 UX"
+  },
+  "Zero-Agency-Bloat Co-Venture": {
+    "ko": "에이전시 오버헤드를 원천 배제한 공동 벤처(Co-Venture)"
+  },
+  "Domain experts—veterinary directors, GMP manufacturers, agricultural innovators, and retail operators—often hold deep industry insights (One Spark) without an in-house AI engineering or global UX team. Through Co-R&D & AI Delight Venture Studio, SISTAR Intelligence contributes its Korea R&D base, 5-year Biondi & Studio Butter product DNA, and Intelligence-Core modules to co-build and scale commercial AI ventures across 8 global corridors.": {
+    "ko": "수의학 임상 디렉터, GMP 제조업체, 농업 혁신 기업, 유통 운영사 등 현장 도메인 전문가는 독보적인 산업적 인사이트(One Spark)를 확보하고 있으나, 자체 AI 엔지니어링이나 글로벌 UX 조직이 부재한 경우가 많습니다. Co-R&D & AI Delight Venture Studio를 통해 SISTAR Intelligence는 한국 R&D 거점, 5개년에 걸친 Biondi 및 Studio Butter 제품 DNA, 핵심 Intelligence-Core 모듈을 직접 투입하여 8대 글로벌 코리더 전반에서 상용화 가능한 버티컬 AI 벤처를 공동 설립하고 가속화합니다."
+  },
+  "Explore 15 dogfooded vertical references and structure a Co-R&D or white-label AI app proposal on intelligence.sistarcompany.com.": {
+    "ko": "자체 실증(dogfooded)을 마친 15개 버티컬 레퍼런스를 확인하고, intelligence.sistarcompany.com에서 Co-R&D 또는 화이트라벨 AI 앱 제안을 구조화하십시오."
+  },
+  "Co-develops diagnostic decision support, companion wellness tags, and gated B2B formulary portals grounded in citation-verified Dual Vector RAG vaults.": {
+    "ko": "인용 검증(citation-verified) 기반 Dual Vector RAG 볼트를 토대로 임상 진단 결정 지원, 반려동물 웰니스 태그, 게이트형(gated) B2B 포뮬러리 포털을 공동 개발합니다."
+  },
+  "Unites tactile packaging systems and 16:9 interactive web brochures with gamified O2O pickup/refill kiosks, SisCart group pools, and mall.sisTV video checkout.": {
+    "ko": "촉각적 패키징 시스템과 16:9 인터랙티브 웹 브로슈어를 게이미피케이션 O2O 픽업/리필 키오스크, SisCart 그룹 풀, mall.sisTV 비디오 체크아웃과 결합합니다."
+  },
+  "Replaces one-off agency billing with aligned co-venture structures—combining lean launch milestones, 4-Way ODM/capacity offsetting, and shared cross-border revenue.": {
+    "ko": "단발성 외주 용역 정산 방식을 이해관계가 일치된 공동 벤처 구조로 전환합니다. 린(Lean) 론칭 마일스톤, 4-Way ODM/생산 캐파 상계(offsetting), 글로벌 크로스보더 매출 셰어링을 일원화합니다."
+  },
+  "Korea AI Engineering Base: Rapid prototyping atop proven Qubit ERP, Dual RAG, and MCP agent modules.": {
+    "ko": "한국 AI 엔지니어링 거점: 검증된 Qubit ERP, Dual RAG 및 MCP 에이전트 모듈 상에서의 초고속 프로토타이핑."
+  },
+  "15+ Vertical Reference Blueprints: Battle-tested across MedIX, sisPet, BioHerbs, CosmoSeed & Mint O2O.": {
+    "ko": "15개 이상의 버티컬 레퍼런스 블루프린트: MedIX, sisPet, BioHerbs, CosmoSeed 및 Mint O2O 전반에서 실전 검증 완료."
+  },
+  "8-Corridor Commercial Rollout: Immediate compliant distribution across ASEAN, East Asia, India & North America.": {
+    "ko": "8대 코리더 상업적 롤아웃: 아세안, 동아시아, 인도 및 북미 전역에 걸친 즉각적인 규제 준수형(compliant) 유통 전개."
+  },
+  "Venture Studio Desk: intelligence.sistarcompany.com ↗": {
+    "ko": "벤처 스튜디오 데스크: intelligence.sistarcompany.com ↗"
+  },
+  "PARTNERSHIP MODEL 05 • CO-R&D STUDIO": {
+    "ko": "파트너십 모델 05 • CO-R&D 스튜디오"
+  },
+  "Inspect 15 Live Verticals ↗": {
+    "ko": "15개 라이브 버티컬 실사 ↗"
+  },
+  "TRACK 01 • VERTICAL AI APPS": {
+    "ko": "트랙 01 • 버티컬 AI 앱"
+  },
+  "TRACK 02 • STUDIO BUTTER & O2O": {
+    "ko": "트랙 02 • STUDIO BUTTER & O2O"
+  },
+  "TRACK 03 • SHARED RISK & UPSIDE": {
+    "ko": "트랙 03 • 리스크 및 업사이드 공유"
+  },
+  "Co-develop vertical AI apps, RaaS field testbeds, and 6-language B2B portals with SISTAR Intelligence (intelligence.sistarcompany.com).": {
+    "ko": "SISTAR Intelligence(intelligence.sistarcompany.com)와 함께 버티컬 AI 앱, RaaS 필드 테스트베드 및 6개 국어 B2B 포털을 공동 개발하십시오."
+  },
+  "CO-R&D & VENTURE ENGINEERING • SISTAR INTELLIGENCE": {
+    "ko": "공동 R&D 및 벤처 엔지니어링 • SISTAR INTELLIGENCE"
+  },
+  "Co-R&D AI Delight Studio →": {
+    "ko": "공동 R&D AI Delight Studio →"
+  },
+  "Open Partnership Desk ↗": {
+    "ko": "오픈 파트너십 데스크 ↗"
+  },
+  "Studio Butter's 5-year creative UX, packaging, and shoppable media heritage is now integrated into SISTAR Intelligence (intelligence.sistarcompany.com/delights.html).": {
+    "ko": "Studio Butter의 5개년 크리에이티브 UX, 패키징 및 쇼퍼블 미디어 헤리티지는 현재 SISTAR Intelligence(intelligence.sistarcompany.com/delights.html)로 전격 통합되었습니다."
+  },
+  "Parent Tech Corp: intelligence.sistarcompany.com ↗": {
+    "ko": "모기업 테크 법인: intelligence.sistarcompany.com ↗"
+  },
+  "Explore AI Delights & UX ↗": {
+    "ko": "AI Delights & UX 탐색 ↗"
+  },
+  "SISTAR Intelligence ↗": {
+    "ko": "sistar intelligence"
+  },
+  "SISTAR Intelligence (intelligence.sistarcompany.com) is *SC's operating IT-AI corporation—advancing Intelligence-Core R&D, governing Scarlet-AI & Qubit-Biz, and executing sovereign international SaaS trade.": {
+    "ko": "SISTAR Intelligence(intelligence.sistarcompany.com)는 *SC의 IT·AI 사업 운영 법인으로서, Intelligence-Core R&D 고도화, Scarlet-AI 및 Qubit-Biz 총괄 거버넌스, 그리고 독자적인 글로벌 SaaS 무역을 전담 실행합니다."
+  },
+  "IT-AI Operating Corp: intelligence.sistarcompany.com ↗": {
+    "ko": "IT·AI 사업 운영 법인: intelligence.sistarcompany.com ↗"
+  },
+  "DEDICATED IT-AI SUBSIDIARY • SISTAR INTELLIGENCE": {
+    "ko": "IT·AI 전담 자회사 • SISTAR INTELLIGENCE"
+  },
+  "KOREA HQ [SC.KR] • TRI-ENTITY SPECIALIZED GOVERNANCE": {
+    "ko": "한국 본사 [SC.KR] • 3대 법인 특화 거버넌스"
+  },
+  "QUBIT STAR™ + MIND COMPANY": {
+    "ko": "QUBIT STAR™ + 마인드 컴퍼니"
+  },
+  "IT-AI & SOVEREIGN SAAS ALLIANCES • SISTAR INTELLIGENCE": {
+    "ko": "IT-AI 및 소버린 SaaS 얼라이언스 • SISTAR INTELLIGENCE"
+  },
+  "Open IT-AI Partnership Desk ↗": {
+    "ko": "IT-AI 파트너십 데스크 바로가기 ↗"
+  },
+  "Proposals for Partnership — Official *SC B2B Deal Room": {
+    "ko": "파트너십 제안 — 공식 *SC B2B 딜룸"
+  },
+  "Review SISTAR Intelligence (intelligence.sistarcompany.com)—uniting 5 years of Biondi software engineering assets with *SC's 8-country trade infrastructure under ring-fenced corporate governance.": {
+    "ko": "SISTAR Intelligence(intelligence.sistarcompany.com) 검토 — 링펜스(Ring-fenced) 지배구조 하에서 5개년 Biondi 소프트웨어 엔지니어링 자산과 *SC의 8개국 글로벌 무역 인프라 통합."
+  },
+  "SOVEREIGN AI & SAAS OPERATING SUBSIDIARY": {
+    "ko": "소버린 AI & SaaS 운영 자회사"
+  },
+  "Inspect SISTAR Intelligence ↗": {
+    "ko": "SISTAR Intelligence 상세 검토 ↗"
+  },
+  "*SC Institutional IR Software-Grade Operating Leverage Anchored in 25+ Years of Physical Trade & Bio-Mfg.": {
+    "ko": "*SC 기관 IR: 25년 이상의 실물 무역 및 바이오 제조 역량에 기반한 소프트웨어급 영업 레버리지"
+  },
+  "Tailored Capital Entry Across Holding Equity, Pure-AI Spin-Offs, Country JVs & Trade Notes": {
+    "ko": "지주사 지분, Pure-AI 스핀오프, 국가별 JV 및 무역 채권(Trade Notes) 전반에 걸친 맞춤형 자본 유치 구조"
+  },
+  "Blending Auditable Physical Trade Cashflows with High-Margin Enterprise AI SaaS": {
+    "ko": "감사 가능한 실물 무역 현금흐름과 고마진 엔터프라이즈 AI SaaS의 결합"
+  },
+  "Explore Detailed IR Chapters & Financial Dossiers": {
+    "ko": "상세 IR 챕터 및 재무 도시에(Dossiers) 탐색"
+  },
+  "Model Blended Gross-Margin Profile as Enterprise SaaS & MCP Revenue Scales": {
+    "ko": "엔터프라이즈 SaaS 및 MCP 매출 확장에 따른 혼합 매출총이익(Blended Gross-Margin) 프로파일 모델링"
+  },
+  "Pure AI startups command high software multiples yet face steep churn when detached from regulated physical distribution; legacy trading and GMP companies generate durable cashflow yet scale linearly with headcount. *SC (SISTAR Company) offers Venture Capital, Private Equity, and strategic family offices a ring-fenced holding and spin-off architecture—compressing administrative SG&A via our 24/7 unmanned Intelligence-Core while compounding dual cashflows across Enterprise AI SaaS and licensed 8-hub healthcare/bio trade.": {
+    "ko": "순수 AI 스타트업은 높은 소프트웨어 밸류에이션 멀티플을 인정받으나 규제 기반의 실물 유통망과 단절될 경우 극심한 이탈률(churn)에 직면하며, 기존 레거시 무역 및 GMP 기업은 안정적인 현금흐름을 창출하나 인력 증가에 따라 선형적으로만 확장됩니다. *SC(SISTAR Company)는 벤처캐피털(VC), 사모펀드(PE), 전략적 패밀리 오피스에 링펜스 지주사 및 스핀오프 아키텍처를 제공합니다. 당사의 24/7 무인 Intelligence-Core를 통해 관리 판관비(SG&A)를 압축하는 동시에, 엔터프라이즈 AI SaaS와 라이선스 기반의 8개 거점 헬스케어/바이오 무역 전반에서 듀얼 현금흐름을 복리로 증식시킵니다."
+  },
+  "Unlike early-stage software concepts searching for product-market fit, *SC anchors immediate operating cashflow in regulated veterinary dermatology, rapid POCT diagnostics, and multi-container Korean pet nutrition—while layering recurring B2B SaaS (Qubit ERP, Private Company RAG, sisFarm Verify, and 24–72h portal cloning) atop the exact same autonomous backend.": {
+    "ko": "제품-시장 적합성(PMF)을 탐색하는 초기 단계 소프트웨어 컨셉과 달리, *SC는 규제 승인 기반의 수의 피부과, 신속 POCT 진단, 멀티 컨테이너 한국산 펫 뉴트리션을 통해 즉각적인 영업현금흐름을 확보합니다. 동시에 동일한 자율형 백엔드 상에 반복 청구형 B2B SaaS(Qubit ERP, 프라이빗 엔터프라이즈 RAG, sisFarm Verify 및 24-72시간 포털 클로닝)를 오버레이(layering)합니다."
+  },
+  "Terminology Note for Investment Committees: Within our diligence materials, Cosmo Seed™ (two words) refers to our universal quantum business-model blueprint, whereas CosmoSeed Inc. ↗ (one word with Inc.) is our standalone legal corporation dedicated to Smart Farming Agent & AI Farming Intelligence.": {
+    "ko": "투자심의위원회를 위한 용어 가이드: 당사 실사(DD) 자료에서 Cosmo Seed™(띄어쓰기 2단어)는 범용 퀀텀 비즈니스 모델 청사진을 의미하며, CosmoSeed Inc. ↗(Inc.가 포함된 한 단어)는 스마트 파밍 에이전트 및 AI 파밍 인텔리전스를 전담하는 독립 법인입니다."
+  },
+  "*Illustrative modeling tool based on target gross-margin bands (45%–65% physical trade/clinical; 75%–85% B2B software/cloning). Actual realized financial results vary by country entity, SKU mix, tariff regime, and audited accounting policies.": {
+    "ko": "*목표 매출총이익률 밴드(실물 무역/임상 45%–65%, B2B 소프트웨어/클로닝 75%–85%)에 기반한 예시적 모델링 툴입니다. 실제 실현 재무 성과는 국가별 법인, SKU 믹스, 관세 체계 및 감사 회계 정책에 따라 달라질 수 있습니다."
+  },
+  "*SC (SISTAR Company) Back Us: Institutional command hub, 20-track standardized B2B offer sheets, zero sunk-capex investment architecture, 3-year unit economics, and unmanned media broadcast engine.": {
+    "ko": "*SC(SISTAR Company) Back Us: 기관급 커맨드 허브, 20개 트랙 표준화 B2B 오퍼 시트, 매몰 매몰비용 제로(Zero Sunk-Capex) 투자 아키텍처, 3개년 유닛 이코노믹스 및 무인 미디어 브로드캐스트 엔진."
+  },
+  "Auditable Balance-Sheet Separation: Clean legal ring-fencing across parent AI IP, 4 direct operating corporations (KR Trade, KR/VN Bio-Mfg, ID 5-Hub MAH, VN 63-Prov.), and dedicated spin-offs.": {
+    "ko": "감사 가능한 대차대조표 분리: 모회사 AI IP, 4개 직영 사업법인(한국 무역, 한국/베트남 바이오 제조, 인도네시아 5개 거점 MAH, 베트남 63개 성 유통) 및 전담 스핀오프 간의 완벽한 법적 링펜싱(Ring-fencing)."
+  },
+  "Tangible Barriers to Entry: TÜV ISO 13485 & KVGMP manufacturing (SISTAR BH Korea ↗), asset-light export clearing (SISTAR Korea ↗), and 5-hub ASEAN cold-chain distribution (PT. SISTAR Indonesia ↗).": {
+    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea ↗), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Korea ↗), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia ↗)."
+  },
+  "Triple-ISO & KVGMP Asset Moat: Dual-shore Korean and Saigon Hi-Tech Park cleanrooms backing recurring consumable pull-through.": {
+    "ko": "Triple-ISO 및 KVGMP 자산 해자: 소모품의 반복적 풀스루(pull-through) 수요를 뒷받침하는 한국 및 사이공 하이테크 파크 듀얼 쇼어(Dual-shore) 클린룸 시설."
+  },
+  "Insured Trade Velocity: 50% advance deposits, RCEP/IK-CEPA tariff optimization, and K-SURE export credit protection.": {
+    "ko": "보험 연계형 무역 회전율: 50% 선수금 구조, RCEP/IK-CEPA 관세 최적화 및 K-SURE 무역보험공사 수출신용보증."
+  },
+  "Clean Multi-Jurisdiction Governance: Structuring parent equity, Singapore SPVs, and standalone AI spin-offs cleanly.": {
+    "ko": "투명한 다국적 거버넌스: 모회사 지분, 싱가포르 SPV 및 독립형 AI 스핀오프를 아우르는 정교한 구조화."
+  },
+  "Spin-Off IR: CosmoSeed Inc. ↗": {
+    "ko": "스핀오프 IR: CosmoSeed Inc. ↗"
+  },
+  "4 Co-Investment Vehicles &darr;": {
+    "ko": "4대 공동투자 비히클 &darr;"
+  },
+  "Dual-Track Margin Simulator &darr;": {
+    "ko": "듀얼 트랙 마진 시뮬레이터 &darr;"
+  },
+  "INFOGRAPHIC 01 // FOUR RING-FENCED INSTITUTIONAL PARTICIPATION VEHICLES": {
+    "ko": "인포그래픽 01 // 4대 링펜스형(Ring-fenced) 기관 참여 비히클"
+  },
+  "CLEAN LIABILITY & IP ISOLATION": {
+    "ko": "책임 리스크 절연 및 IP 격리"
   }
 };
