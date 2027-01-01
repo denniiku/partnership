@@ -130942,5 +130942,33 @@ window.SC_TRANSLATIONS = {
     "vi": "Phương thức mới trong kỹ thuật AI & thương mại SaaS xuyên biên giới.",
     "zh-CN": "连接韩国与全球的主权 IT-AI 工程研发与跨境 SaaS 国际贸易。",
     "ja": "韓国から世界へ繋ぐソブリンIT-AI技術開発とグローバルSaaS国際取引。"
+  },
+  "ai delights & media tech": {
+    "ko": "ai delights & media tech",
+    "id": "ai delights & media tech",
+    "vi": "ai delights & media tech",
+    "zh-CN": "ai delights & media tech",
+    "ja": "ai delights & media tech"
+  },
+  "Turning Content & UX Into Direct Global Conversion.": {
+    "ko": "콘텐츠와 UX 엔지니어링을 즉각적인 글로벌 상업 전환으로 연결합니다.",
+    "id": "Mengubah Konten & Rekayasa UX Menjadi Konversi Komersial Global Langsung.",
+    "vi": "Chuyển hóa nội dung & kỹ thuật UX thành doanh thu thương mại toàn cầu trực tiếp.",
+    "zh-CN": "将多语种内容与 UX 体验工程直接转化为全球商业成交。",
+    "ja": "コンテンツとUXエンジニアリングをダイレクトなグローバル商業転換へ。"
+  },
+  "Five Experience Modules Connecting Creative Media Directly to Revenue": {
+    "ko": "크리에이티브 미디어를 실제 매출로 직결하는 5대 경험·포지 모듈",
+    "id": "Lima Modul Pengalaman yang Menghubungkan Media Kreatif Langsung ke Pendapatan",
+    "vi": "Năm mô-đun trải nghiệm kết nối truyền thông sáng tạo trực tiếp với doanh thu",
+    "zh-CN": "将创意媒体直接转化为商业营收的五大体验与锻造模块",
+    "ja": "クリエイティブメディアを収益へ直結させる5大エクスペリエンス・モジュール"
+  },
+  "While this domain documents our 24/7 technical architecture, SISTAR Intelligence (intelligence.sistarcompany.com) is the dedicated operating corporation that builds Intelligence-Core, leads R&D, and executes sovereign international IT-AI trade.": {
+    "ko": "본 도메인이 24/7 무인 AI 기술 설계도를 다룬다면, 씨스타 인텔리전스(intelligence.sistarcompany.com)는 Intelligence-Core 원천기술을 직접 개발(R&D)하고 글로벌 소버린 IT-AI 국제교역을 실행하는 전담 사업법인입니다.",
+    "id": "Sementara domain ini mendokumentasikan arsitektur teknis 24/7 kami, SISTAR Intelligence (intelligence.sistarcompany.com) adalah perusahaan operasi khusus yang membangun Intelligence-Core, memimpin R&D, dan menjalankan perdagangan IT-AI internasional berdaulat.",
+    "vi": "Trong khi tên miền này trình bày kiến trúc kỹ thuật 24/7, SISTAR Intelligence (intelligence.sistarcompany.com) là pháp nhân vận hành chuyên trách phát triển Intelligence-Core, dẫn dắt R&D và thực thi thương mại IT-AI quốc tế chủ quyền.",
+    "zh-CN": "本域名详述 24/7 自主技术架构，而 SISTAR Intelligence (intelligence.sistarcompany.com) 则是直接研发 Intelligence-Core 核心技术并执行主权跨境 IT-AI 国际贸易的专职运营法人。",
+    "ja": "本ドメインが24時間自律技術アーキテクチャを解説するのに対し、SISTAR Intelligence（intelligence.sistarcompany.com）はIntelligence-Coreの研究開発を主導しソブリンIT-AI国際取引を実行する専任事業法人です。"
   }
 };
