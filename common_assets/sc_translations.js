@@ -130921,5 +130921,26 @@ window.SC_TRANSLATIONS = {
   },
   "Shopee & Tokopedia": {
     "ko": "Shopee 및 Tokopedia"
+  },
+  "sistar intelligence": {
+    "ko": "sistar intelligence",
+    "id": "sistar intelligence",
+    "vi": "sistar intelligence",
+    "zh-CN": "sistar intelligence",
+    "ja": "sistar intelligence"
+  },
+  "sistar intelligence: sovereign ai & delights": {
+    "ko": "sistar intelligence: 소버린 IT-AI 무역 & AI 딜라이트",
+    "id": "sistar intelligence: perdagangan IT-AI berdaulat & AI delights",
+    "vi": "sistar intelligence: thương mại IT-AI chủ quyền & AI delights",
+    "zh-CN": "sistar intelligence: 主权 IT-AI 跨境贸易与 AI 体验工坊",
+    "ja": "sistar intelligence: ソブリンIT-AI国際取引＆AIデライト"
+  },
+  "New Ways in AI Engineering & Global SaaS Trade.": {
+    "ko": "한국에서 세계로 연결하는 소버린 IT-AI 기술개발 및 글로벌 SaaS 국제교역.",
+    "id": "Cara Baru dalam Rekayasa AI & Perdagangan SaaS Global Berdaulat.",
+    "vi": "Phương thức mới trong kỹ thuật AI & thương mại SaaS xuyên biên giới.",
+    "zh-CN": "连接韩国与全球的主权 IT-AI 工程研发与跨境 SaaS 国际贸易。",
+    "ja": "韓国から世界へ繋ぐソブリンIT-AI技術開発とグローバルSaaS国際取引。"
   }
 };

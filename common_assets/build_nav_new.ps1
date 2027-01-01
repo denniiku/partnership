@@ -83,7 +83,7 @@ foreach ($d in $orderedDomains) {
     foreach ($l2 in $lvl2Folders) {
         if (-not (Test-Path (Join-Path $l2.FullName "index.html"))) { continue }
 
-        if (($repoName -eq "sc-sistarcompany" -and $l2.Name -eq "challengers") -or ($repoName -eq "biz-galaxy" -and $l2.Name -eq "12_biz-directory")) { $l2Title = Format-MenuTitle $l2.Name "" } else { $l2Title = Format-MenuTitle $l2.Name "\uD83D\uDD38" }
+        if (($repoName -eq "sc-sistarcompany" -and $l2.Name -eq "challengers") -or ($repoName -eq "biz-galaxy" -and $l2.Name -match "biz-directory")) { $l2Title = Format-MenuTitle $l2.Name "" } else { $l2Title = Format-MenuTitle $l2.Name "\uD83D\uDD38" }
         # SC_CORP_EXT_START
         if ($repoName -eq "sc-sistarcompany" -and $l2.Name -in @("sistar-korea", "sistar-bh-korea", "pt-sistar-indonesia", "sistar-vietnam")) {
             $corpEntry = @{

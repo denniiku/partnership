@@ -477,7 +477,7 @@
             '<a href="https://sistarcompany.com/challengers/">challengers</a>' +
             '<a href="https://partnership.sistarcompany.com/">partnership</a>' +
             '<a href="https://ir-pitchdeck.sistarcompany.com/">ir-pitchdeck</a>' +
-            '<a href="https://biz-galaxy.sistarcompany.com/12_biz-directory/">biz-directory</a>' +
+            '<a href="https://biz-galaxy.sistarcompany.com/13_biz-directory/">biz-directory</a>' +
             '<a href="https://media.sistarcompany.com/">media</a>' +
           '</div>' +
         '</div>' +

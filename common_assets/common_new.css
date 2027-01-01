@@ -1349,16 +1349,16 @@ body.sc-nav-folded .sc-nav-bottom-icons {
 
 /* 7) 2단계로 이동한 biz-directory(■) & challengers(◆):
       common_new.css 105행의 표준 2단계 글자 시작선(24px) 및 기존 🔸/▫️ 아이콘 중심축(9.5px)에 1:1 수직 정렬 */
-#sc-left-nav .sc-l2-item[data-l2="12_biz-directory"] > .sc-l2-link,
+#sc-left-nav .sc-l2-item[data-l2$="biz-directory"] > .sc-l2-link,
 #sc-left-nav .sc-l2-item[data-l2="challengers"] > .sc-l2-link {
   position: relative !important;
   padding-left: 24px !important;
 }
-#sc-left-nav .sc-l2-item[data-l2="12_biz-directory"] > .sc-l2-link::after,
+#sc-left-nav .sc-l2-item[data-l2$="biz-directory"] > .sc-l2-link::after,
 #sc-left-nav .sc-l2-item[data-l2="challengers"] > .sc-l2-link::after {
   left: 24px !important;
 }
-#sc-left-nav .sc-l2-item[data-l2="12_biz-directory"] > .sc-l2-link::before {
+#sc-left-nav .sc-l2-item[data-l2$="biz-directory"] > .sc-l2-link::before {
   content: "" !important;
   position: absolute !important;
   left: 6px !important;
@@ -1467,16 +1467,16 @@ body.sc-nav-folded .sc-nav-bottom-icons {
 
 /* === SC_L2_PIXEL_ALIGN_FIX_START === */
 /* 2단계 challengers(◆) & biz-directory(■)를 위 🔸/▫️ 이모지 중심축과 픽셀 단위로 1:1 정렬 */
-#sc-left-nav .sc-l2-item[data-l2="12_biz-directory"] > .sc-l2-link,
+#sc-left-nav .sc-l2-item[data-l2$="biz-directory"] > .sc-l2-link,
 #sc-left-nav .sc-l2-item[data-l2="challengers"] > .sc-l2-link {
   position: relative !important;
   padding-left: 24px !important;
 }
-#sc-left-nav .sc-l2-item[data-l2="12_biz-directory"] > .sc-l2-link::after,
+#sc-left-nav .sc-l2-item[data-l2$="biz-directory"] > .sc-l2-link::after,
 #sc-left-nav .sc-l2-item[data-l2="challengers"] > .sc-l2-link::after {
   left: 24px !important;
 }
-#sc-left-nav .sc-l2-item[data-l2="12_biz-directory"] > .sc-l2-link::before {
+#sc-left-nav .sc-l2-item[data-l2$="biz-directory"] > .sc-l2-link::before {
   content: "" !important;
   position: absolute !important;
   left: 8px !important;
