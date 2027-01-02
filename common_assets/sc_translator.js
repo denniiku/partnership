@@ -455,7 +455,7 @@
         '<div>' +
           '<div id="sc-gf-c1" class="sc-gf-col-title">' + t.col1 + '</div>' +
           '<div class="sc-gf-links">' +
-            '<a href="https://sistarcompany.com/sistar-korea/" target="_blank" rel="noopener">SISTAR Korea</a>' +
+            '<a href="https://sistarcompany.com/sistar-company-kr/" target="_blank" rel="noopener">SISTAR Company KR</a>' +
             '<a href="https://sistarcompany.com/sistar-bh-korea/" target="_blank" rel="noopener">SISTAR BH Korea</a>' +
             '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">PT. SISTAR Indonesia</a>' +
             '<a href="https://cosmoseed.sistarcompany.com/" target="_blank" rel="noopener">CosmoSeed Inc.</a>' +

@@ -110581,10 +110581,10 @@ window.SC_TRANSLATIONS = {
     "ko": "*SC 파운더 프로젝트"
   },
   "Official Korean corporate portals operate independently for SC Korea Ltd. (HQ & Trade) and SISTAR BH Korea Co., Ltd. (GMP Manufacturing).": {
-    "ko": "SC Korea Ltd. (본사 및 무역) 및 SISTAR BH Korea Co., Ltd. (GMP 제조)의 공식 한국 법인 포털은 독립적으로 운영됩니다."
+    "ko": "SISTAR Company KR (본사 및 무역) 및 SISTAR BH Korea Co., Ltd. (GMP 제조)의 공식 한국 법인 포털은 독립적으로 운영됩니다."
   },
   "Explore the official corporate websites of SC Korea Ltd. (AI & Global Trade HQ) and SISTAR BH Korea Co., Ltd. (IVD, Medical Device & Dual-Shore GMP Manufacturing).": {
-    "ko": "SC Korea Ltd. (AI 및 글로벌 무역 본부)와 SISTAR BH Korea Co., Ltd. (체외진단(IVD), 의료기기 및 듀얼 쇼어 GMP 제조)의 공식 기업 웹사이트를 확인하십시오."
+    "ko": "SISTAR Company KR (AI 및 글로벌 무역 본부)와 SISTAR BH Korea Co., Ltd. (체외진단(IVD), 의료기기 및 듀얼 쇼어 GMP 제조)의 공식 기업 웹사이트를 확인하십시오."
   },
   "OPERATING ENTITY": {
     "ko": "사업 운영 법인"
@@ -110635,7 +110635,7 @@ window.SC_TRANSLATIONS = {
     "ko": "한국 거점의 듀얼 엔진 시너지"
   },
   "SC Korea Ltd. is the Korean headquarters for AI engineering, Qubit Algorithm™ software architecture, K-SURE backed export trade finance origination, and premium Korean OEM/ODM sourcing across the *SC global network.": {
-    "ko": "SC Korea Ltd.는 *SC 글로벌 네트워크 전반에 걸쳐 AI 엔지니어링, Qubit Algorithm™ 소프트웨어 아키텍처, K-SURE 기반 수출 무역금융 오리지네이션, 프리미엄 한국 OEM/ODM 소싱을 총괄하는 한국 본부입니다."
+    "ko": "SISTAR Company KR는 *SC 글로벌 네트워크 전반에 걸쳐 AI 엔지니어링, Qubit Algorithm™ 소프트웨어 아키텍처, K-SURE 기반 수출 무역금융 오리지네이션, 프리미엄 한국 OEM/ODM 소싱을 총괄하는 한국 본부입니다."
   },
   "Central R&D anchor powering Scarlet-AI commerce engines, Qubit ERP, Company RAG, and 24/7 autonomous trade intelligence.": {
     "ko": "Scarlet-AI 커머스 엔진, Qubit ERP, Company RAG 및 24/7 자율 무역 인텔리전스를 구동하는 핵심 R&D 앵커입니다."
@@ -110692,7 +110692,7 @@ window.SC_TRANSLATIONS = {
     "ko": "▸ SISTAR MedIX"
   },
   "sc korea ltd.": {
-    "ko": "SC Korea Ltd."
+    "ko": "SISTAR Company KR"
   },
   "sistar bh korea co. ltd.": {
     "ko": "SISTAR BH Korea Co. Ltd."
@@ -110710,13 +110710,13 @@ window.SC_TRANSLATIONS = {
     "ko": "웹사이트: | 대표번호: +84 28 7109 8734"
   },
   "SC Korea Ltd. ↗": {
-    "ko": "SC Korea Ltd."
+    "ko": "SISTAR Company KR"
   },
   "SISTAR BH Korea Co., Ltd. ↗": {
     "ko": "SISTAR BH Korea Co. Ltd."
   },
   "SC KOREA LTD.": {
-    "ko": "SC Korea Ltd."
+    "ko": "SISTAR Company KR"
   },
   "CosmoSeed Inc. is a dedicated commercial entity and venture platform within the *SC Biz-Galaxy ecosystem, scaling Cosmo Seed™ business models, AI-native operational workflows, and cross-border value networks on a standalone domain.": {
     "ko": "CosmoSeed Inc.는 *SC 비즈-갤럭시(Biz-Galaxy) 생태계 산하의 독립 커머셜 법인이자 벤처 플랫폼으로서, 독립 도메인을 기반으로 Cosmo Seed™ 비즈니스 모델, AI 네이티브 운영 워크플로우, 그리고 크로스보더 밸류 네트워크의 스케일업을 주도합니다."
@@ -112088,7 +112088,7 @@ window.SC_TRANSLATIONS = {
     "ko": "시장 교란적 온라인 가격 덤핑을 원천 차단하기 위해 공개 포털에서는 도매 단가를 일절 노출하지 않습니다. 공식 인증 펫숍, 동물병원 및 지역 거점 서브 총판은 철저히 보호되는 권장소비자가격(SRP) 규율과 계층화된 도매 할인 체계 하에 운영됩니다."
   },
   "Coordinated between SISTAR Korea Co., Ltd. and PT. SISTAR Indonesia, partners can order dedicated 20ft/40ft containers directly from Korea or pool mixed pallets combining CA KOREA volume bags with DAZZLE soft/boutique lines under preferential 0%–5% FTA customs frameworks.": {
-    "ko": "SISTAR Korea Co., Ltd.와 PT. SISTAR Indonesia 간의 유기적 공조를 통해, 파트너사는 0%~5% 한-아세안/RCEP FTA 특혜 관세 프레임워크를 적용받아 한국 직발주 20ft/40ft 전용 컨테이너를 운용하거나 CA KOREA 벌크 백과 DAZZLE 소프트/부티크 라인을 결합한 믹스드 팔레트(Mixed Pallet) 풀링 주문을 실행할 수 있습니다."
+    "ko": "SISTAR Company KR와 PT. SISTAR Indonesia 간의 유기적 공조를 통해, 파트너사는 0%~5% 한-아세안/RCEP FTA 특혜 관세 프레임워크를 적용받아 한국 직발주 20ft/40ft 전용 컨테이너를 운용하거나 CA KOREA 벌크 백과 DAZZLE 소프트/부티크 라인을 결합한 믹스드 팔레트(Mixed Pallet) 풀링 주문을 실행할 수 있습니다."
   },
   "Eligible B2B partners gain access to Rolling Purchase Forecast (RPF) cashback rebates (5%–10%), territorial dealership priority, fresh-batch production scheduling, and integrated O2O promotion across sisPet.id, sisMarket.id, and mall.sisTV.": {
     "ko": "적격 B2B 파트너사에는 롤링 구매 예측(RPF) 기반 캐시백 리베이트(5%~10%), 독점 지역 딜러십 우선권, 신선 배치(Fresh-Batch) 생산 스케줄링 배정, 그리고 sisPet.id, sisMarket.id, mall.sisTV 전반을 아우르는 옴니채널 O2O 통합 프로모션 권한이 부여됩니다."
@@ -112656,7 +112656,7 @@ window.SC_TRANSLATIONS = {
     "ko": "파트너 농가는 수동적 센서 드리프트 정제 및 모바일 모닝 액션 브리핑을 시작으로, 원탭 코파일럿(Copilot) 승인을 거쳐, 엄격한 생물학적 안전 가드레일(guardrails) 내에서 제약적 오토파일럿(Autopilot)을 활성화하는 등 각자의 페이스에 맞춰 자동화를 단계적으로 도입합니다."
   },
   "CosmoSeed Inc. maintains high-margin software, AI agent, and origin-verification IP integrity, while physical crop export, RaaS hardware brokerage, and trade financing clear cleanly through scarlet.ai and SISTAR Korea Co., Ltd.": {
-    "ko": "CosmoSeed Inc.는 고마진 소프트웨어, AI 에이전트 및 원산지 검증 IP의 무결성을 유지하며, 실물 농산물 수출, RaaS 하드웨어 브로커리지 및 무역 금융 결제는 scarlet.ai 및 SISTAR Korea Co., Ltd.를 통해 투명하고 명확하게 정산·처리됩니다."
+    "ko": "CosmoSeed Inc.는 고마진 소프트웨어, AI 에이전트 및 원산지 검증 IP의 무결성을 유지하며, 실물 농산물 수출, RaaS 하드웨어 브로커리지 및 무역 금융 결제는 scarlet.ai 및 SISTAR Company KR를 통해 투명하고 명확하게 정산·처리됩니다."
   },
   "1. Farms & Idle Landowners (Space Bank)": {
     "ko": "1. 농가 및 유휴 부지 소유주 (Space Bank)"
@@ -113430,7 +113430,7 @@ window.SC_TRANSLATIONS = {
     "ko": "CosmoSeed가 오케스트레이션하는 농장에서 생산되는 4가지 실물 생산물 스트림은 Scarlet-AI의 도매 채널로 직결됩니다:"
   },
   "Physical commodity title, freight insurance, and customs brokerage reside inside Scarlet-AI and SISTAR Korea Co., Ltd. (backed by PT. SISTAR Indonesia onshore import licenses), keeping CosmoSeed Inc. pure software/R&D.": {
-    "ko": "실물 원자재 소유권, 화물 보험 및 통관 대행은 Scarlet-AI와 씨스타코리아(주)(PT. SISTAR Indonesia의 현지 수입 라이선스 지원) 내부에서 소화되며, 이를 통해 CosmoSeed Inc.는 순수 소프트웨어/R&D 법인 구조를 유지합니다."
+    "ko": "실물 원자재 소유권, 화물 보험 및 통관 대행은 Scarlet-AI와 씨스타컴퍼니 코리아(PT. SISTAR Indonesia의 현지 수입 라이선스 지원) 내부에서 소화되며, 이를 통해 CosmoSeed Inc.는 순수 소프트웨어/R&D 법인 구조를 유지합니다."
   },
   "Harvest & Trade Agent forecasts yield 2–4 weeks ahead of picking, allowing Ms. Scarlet to pre-allocate lots to vetted B2B buyers so produce moves directly from packing house to buyers without speculative storage.": {
     "ko": "Harvest & Trade Agent는 수확 2~4주 전 산출량을 선제적으로 예측하여, Ms. Scarlet이 검증된 B2B 바이어에게 물량을 사전 배정함으로써 농산물이 투기적 재고 보관 없이 패킹하우스에서 바이어에게 직송되도록 지원합니다."
@@ -113457,7 +113457,7 @@ window.SC_TRANSLATIONS = {
     "ko": "K-Beauty 포뮬레이터, 아유르베다/보태니컬 펫케어 제조사"
   },
   "Consolidated FCL export via SISTAR Korea Co., Ltd.": {
-    "ko": "SISTAR Korea Co., Ltd.를 통한 통합 FCL 수출"
+    "ko": "SISTAR Company KR를 통한 통합 FCL 수출"
   },
   "3. Alkaline Spirulina Biomass": {
     "ko": "3. 알칼리성 스피룰리나 바이오매스"
@@ -113781,7 +113781,7 @@ window.SC_TRANSLATIONS = {
     "ko": "해외 B2B 수입사 및 *SC 사내 펫/아쿠아 브랜드 라인업"
   },
   "B2B supply margin cleared via scarlet.ai & SISTAR Korea": {
-    "ko": "scarlet.ai 및 SISTAR Korea를 통해 청산·정산되는 B2B 공급 마진"
+    "ko": "scarlet.ai 및 SISTAR Company KR를 통해 청산·정산되는 B2B 공급 마진"
   },
   "Leverages *SC's 20+ yr trade licenses across 8 global bases": {
     "ko": "전 세계 8개 글로벌 거점에 구축된 *SC의 20년+ 무역 라이선스 인프라 레버리지"
@@ -114355,7 +114355,7 @@ window.SC_TRANSLATIONS = {
     "ko": "(AI 파밍 인텔리전스 법인) vs. (비즈니스 모델 청사진)"
   },
   "Explore the official corporate websites of SISTAR Korea Co., Ltd. (AI & Global Trade HQ) and SISTAR BH Korea Co., Ltd. (IVD, Medical Device & Dual-Shore GMP Manufacturing).": {
-    "ko": "SISTAR Korea Co., Ltd.(AI 및 글로벌 무역 본부) 및 SISTAR BH Korea Co., Ltd.(IVD, 의료기기 및 듀얼 쇼어 GMP 제조)의 공식 기업 웹사이트를 확인하십시오."
+    "ko": "SISTAR Company KR(AI 및 글로벌 무역 본부) 및 SISTAR BH Korea Co., Ltd.(IVD, 의료기기 및 듀얼 쇼어 GMP 제조)의 공식 기업 웹사이트를 확인하십시오."
   },
   "Licensed Operating Anchor via (Kementan / BPOM / NIE)": {
     "ko": "(Kementan / BPOM / NIE) 인허가 기반 운영 앵커"
@@ -115456,7 +115456,7 @@ window.SC_TRANSLATIONS = {
     "ko": "DOSSIER 04 • CDMO 및 IR"
   },
   "SISTAR Korea Co., Ltd. The AI-Driven Platform Coordinating Korean Export Trade from Factory Floor to Global Door.": {
-    "ko": "SISTAR Korea Co., Ltd. 제조 현장(Factory Floor)부터 글로벌 시장(Global Door)까지 한국의 수출 무역 전 과정을 총괄 조율하는 AI 기반 오케스트레이션 플랫폼."
+    "ko": "SISTAR Company KR 제조 현장(Factory Floor)부터 글로벌 시장(Global Door)까지 한국의 수출 무역 전 과정을 총괄 조율하는 AI 기반 오케스트레이션 플랫폼."
   },
   "Why Global Buyers & Korean Manufacturers Choose an AI Trade Operating System Over Traditional Export Brokers.": {
     "ko": "글로벌 바이어와 국내 제조사가 전통적 수출 중개인 대신 AI 무역 운영체제를 선택하는 전략적 이유."
@@ -115498,10 +115498,10 @@ window.SC_TRANSLATIONS = {
     "ko": "투자자 및 B2B 딜(Investors & B2B Deal)"
   },
   "Serving as the primary Korean international trading and AI commerce headquarters of *SC (sistarcompany.com — Signal Star Universe), SISTAR Korea Co., Ltd. unites SKU-level supply chain visibility, automated FTA customs compliance, multi-brand container consolidation, and K-SURE export trade finance on one autonomous operating system. Deliberately separated from heavy factory ownership, we scale category-leading Korean healthcare, pet nutrition, K-beauty, and ag-tech brands directly into our licensed onshore subsidiaries across 8 global hubs at t = 0.": {
-    "ko": "*SC(sistarcompany.com — Signal Star Universe)의 한국 글로벌 무역 및 AI 커머스 총괄 본부인 (주)씨스타코리아(SISTAR Korea Co., Ltd.)는 SKU 단위 공급망 가시성, 자동화된 FTA 통관 컴플라이언스, 멀티 브랜드 컨테이너 통합(Consolidation), 그리고 K-SURE 수출무역금융을 단일 자율 운영체제 상에 결합합니다. 자본 집약적인 공장 직접 소유를 전략적으로 배제(Asset-light)하여, 한국을 선도하는 헬스케어, 펫 뉴트리션, K-뷰티 및 애그테크 브랜드를 8대 글로벌 거점 내 기확보된 라이선스 기반 온쇼어(Onshore) 현지 법인으로 t = 0 시점에 즉각 스케일업합니다."
+    "ko": "*SC(sistarcompany.com — Signal Star Universe)의 한국 글로벌 무역 및 AI 커머스 총괄 본부인 씨스타컴퍼니 코리아(SISTAR Company KR)는 SKU 단위 공급망 가시성, 자동화된 FTA 통관 컴플라이언스, 멀티 브랜드 컨테이너 통합(Consolidation), 그리고 K-SURE 수출무역금융을 단일 자율 운영체제 상에 결합합니다. 자본 집약적인 공장 직접 소유를 전략적으로 배제(Asset-light)하여, 한국을 선도하는 헬스케어, 펫 뉴트리션, K-뷰티 및 애그테크 브랜드를 8대 글로벌 거점 내 기확보된 라이선스 기반 온쇼어(Onshore) 현지 법인으로 t = 0 시점에 즉각 스케일업합니다."
   },
   "Modeled on next-generation US technology-driven global trade platforms and fortified by *SC's own licensed onshore import corporations in Southeast Asia, SISTAR Korea Co., Ltd. eliminates fragmented freight forwarders, opaque sub-broker markups, and 90-day working-capital traps.": {
-    "ko": "미국 차세대 기술 기반 글로벌 무역 플랫폼 모델을 벤치마크하고 동남아시아 전역에 걸친 *SC 자체 인허가 온쇼어 수입 법인을 통해 견고히 뒷받침되는 (주)씨스타코리아는 파편화된 포워더, 불투명한 중개 수수료 마진, 90일 주기의 운전자본 고착 리스크를 원천적으로 제거합니다."
+    "ko": "미국 차세대 기술 기반 글로벌 무역 플랫폼 모델을 벤치마크하고 동남아시아 전역에 걸친 *SC 자체 인허가 온쇼어 수입 법인을 통해 견고히 뒷받침되는 씨스타컴퍼니 코리아는 파편화된 포워더, 불투명한 중개 수수료 마진, 90일 주기의 운전자본 고착 리스크를 원천적으로 제거합니다."
   },
   "24/7 multilingual B2B negotiation via Ms. Scarlet, SKU-level PO management, and container milestone telemetry.": {
     "ko": "Ms. Scarlet 기반의 24/7 다국어 B2B 협상, SKU 단위 발주서(PO) 관리 및 컨테이너 마일스톤 텔레메트리."
@@ -115519,7 +115519,7 @@ window.SC_TRANSLATIONS = {
     "ko": "자율 무역 및 75~85% 매출총이익률(GM)의 SaaS를 구동하는 Overnight Data Factory, Exo-Brain RAG 및 Qubit ERP 연동 체계."
   },
   "For B2B principals and institutional investors, SISTAR Korea Co., Ltd. is not a conceptual startup—it is the AI-upgraded Korean trading engine executing concrete container volume commitments, clinical hospital supply, and digital commerce clearing today:": {
-    "ko": "B2B 발주처 및 기관 투자자에게 (주)씨스타코리아는 개념 검증 단계의 스타트업이 아닙니다. 실물 컨테이너 볼륨 약정, 임상 병원 공급, 디지털 커머스 정산을 현재 실시간 집행 중인 AI 고도화 기반 한국형 무역 엔진입니다."
+    "ko": "B2B 발주처 및 기관 투자자에게 씨스타컴퍼니 코리아는 개념 검증 단계의 스타트업이 아닙니다. 실물 컨테이너 볼륨 약정, 임상 병원 공급, 디지털 커머스 정산을 현재 실시간 집행 중인 AI 고도화 기반 한국형 무역 엔진입니다."
   },
   "Structured multi-container direct manufacturer volume deals (SISPet / Dazzle 2nd-Gen 23%-moisture soft diets & Korean HACCP kibble) connecting Korean plants to Vietnam & Indonesia under zero-inventory pre-sold terms and RCEP preferential tariffs.": {
     "ko": "무재고 사전 완판(Pre-sold) 조건 및 RCEP 특혜관세를 적용해 한국 제조 공장과 베트남 및 인도네시아를 직결하는 구조화된 멀티 컨테이너 제조사 직거래 볼륨 딜(SISPet / Dazzle 2세대 23% 수분 소프트 다이어트 및 국내 HACCP 건식 사료)."
@@ -115588,7 +115588,7 @@ window.SC_TRANSLATIONS = {
     "ko": "기존 수출 에이전시 / 종합상사 모델"
   },
   "SISTAR Korea Co., Ltd. [SC.KR] Autonomous Platform": {
-    "ko": "SISTAR Korea Co., Ltd. [SC.KR] 자율형 플랫폼"
+    "ko": "SISTAR Company KR [SC.KR] 자율형 플랫폼"
   },
   "KOREA FLAGSHIP BASE • [SC.KR / SCK] • ASSET-LIGHT AI GLOBAL TRADE & ORIGINATION HQ": {
     "ko": "한국 플래그십 베이스 • [SC.KR / SCK] • 에셋라이트 AI 글로벌 무역 & 오리지네이션 본부"
@@ -115907,7 +115907,7 @@ window.SC_TRANSLATIONS = {
     "ko": "기관 투자 파트너 및 벤처캐피털(VC) 투자심의위원회는 투명한 법적·재무적 경계를 요구합니다. *SC 체제 내에서 소프트웨어 기반 글로벌 무역은 물리적 공장 설비의 감가상각으로부터 명확히 분리 격리되는 동시에, 양 부문은 상호 복리 효과를 창출하며 상업적 해자(Commercial Moat)를 강화합니다."
   },
   "In South Korea, SISTAR Korea Co., Ltd. operates as an asset-light AI international trading, third-party Korean brand origination, and K-SURE export BNPL headquarters. Alongside it, SISTAR BH Korea Co., Ltd. houses over 25 years of regulated IVD diagnostic, medical analyzer, USDA/AOAC food-safety, and KVGMP veterinary pharmaceutical manufacturing.": {
-    "ko": "한국에서 SISTAR Korea Co., Ltd.는 에셋 라이트(Asset-Light) AI 국제무역, 한국 서드파티 브랜드 오리지네이션(발굴), K-SURE 수출 BNPL 본부 역할을 수행합니다. 이와 병행하여 SISTAR BH Korea Co., Ltd.는 25년 이상의 업력을 바탕으로 규제 승인 체외진단(IVD), 의료 분석 장비, USDA/AOAC 식품 안전 및 KVGMP 동물용 의약품 제조 인프라를 보유하고 있습니다."
+    "ko": "한국에서 SISTAR Company KR는 에셋 라이트(Asset-Light) AI 국제무역, 한국 서드파티 브랜드 오리지네이션(발굴), K-SURE 수출 BNPL 본부 역할을 수행합니다. 이와 병행하여 SISTAR BH Korea Co., Ltd.는 25년 이상의 업력을 바탕으로 규제 승인 체외진단(IVD), 의료 분석 장비, USDA/AOAC 식품 안전 및 KVGMP 동물용 의약품 제조 인프라를 보유하고 있습니다."
   },
   "Downstream in Southeast Asia, our licensed onshore subsidiaries—PT. SISTAR Indonesia and SISTAR Vietnam Inc.—provide immediate regulatory MAH hosting and temperature-controlled last-mile fulfillment across 38 Indonesian and 63 Vietnamese provinces.": {
     "ko": "동남아시아 다운스트림 영역에서는 현지 인허가를 보유한 자회사인 PT. SISTAR Indonesia 및 SISTAR Vietnam Inc.가 인도네시아 38개 주 및 베트남 63개 성 전역에 즉각적인 인허가 품목보유자(MAH) 호스팅과 정밀 온도 관리 라스트마일 풀필먼트를 제공합니다."
@@ -116370,7 +116370,7 @@ window.SC_TRANSLATIONS = {
     "ko": "글로벌 B2B 커머스는 고질적인 구조적 단절을 겪고 있습니다. 순수 AI 스타트업은 뛰어난 코드를 구축하지만, 고성장 아시아 시장에서 필수적인 품목허가권(MAH), 콜드체인 거점, 임상적 신뢰 자산이 결여되어 있습니다. 반대로 전통 종합상사는 물리적 네트워크를 보유하고 있으나 신규 제품 라인이 추가될 때마다 관리 인건비 증가, 창고 재고 리스크, 90일 매출채권 지연이 수반되어 선형적으로만 확장됩니다."
   },
   "*SC unites both halves inside a cleanly partitioned holding structure. Our 24/7 unmanned Intelligence-Core (Overnight Data Factory, Company RAG, Qubit ERP, and SISTAR Studio) compresses repetitive back-office and marketing drag, while our established legal corporations—SISTAR Korea Co., Ltd., SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, and SISTAR Vietnam Inc.—convert digital demand signals into immediate, tariff-optimized physical deliveries.": {
-    "ko": "*SC는 명확히 분할된 지주 구조 내에서 이 두 축을 완벽히 결합합니다. 당사의 24/7 무인 Intelligence-Core(Overnight Data Factory, Company RAG, Qubit ERP, SISTAR Studio)는 반복적인 백오피스 및 마케팅 지연 요소를 압축하며, 이미 확립된 현지 법인 네트워크(SISTAR Korea Co., Ltd., SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, SISTAR Vietnam Inc.)는 디지털 수요 시그널을 관세 최적화가 적용된 즉각적인 물리적 납품으로 전환합니다."
+    "ko": "*SC는 명확히 분할된 지주 구조 내에서 이 두 축을 완벽히 결합합니다. 당사의 24/7 무인 Intelligence-Core(Overnight Data Factory, Company RAG, Qubit ERP, SISTAR Studio)는 반복적인 백오피스 및 마케팅 지연 요소를 압축하며, 이미 확립된 현지 법인 네트워크(SISTAR Company KR, SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, SISTAR Vietnam Inc.)는 디지털 수요 시그널을 관세 최적화가 적용된 즉각적인 물리적 납품으로 전환합니다."
   },
   "Rather than relying on speculative user-acquisition burn, *SC anchors growth in three tangible commercial moats: flexible institutional investment vehicles, pre-sold temperature-controlled supply corridors, and 25+ years of accredited diagnostic and veterinary formulation IP.": {
     "ko": "투기적인 고객 획득 비용(CAC) 소진에 의존하는 대신, *SC는 세 가지 실체적 상업 해자(Moat)에 성장의 닻을 내립니다: 유연한 기관 투자 비히클(Vehicle), 사전 매입 확약된 정온(콜드체인) 공급 회랑, 그리고 25년 이상 공인된 진단 및 수의학 포뮬레이션 IP."
@@ -116496,7 +116496,7 @@ window.SC_TRANSLATIONS = {
     "ko": "이원화된 국내 법인 구조 (Dual Korean Entities)"
   },
   "SISTAR Korea Co., Ltd. executes asset-light AI global trade & K-SURE BNPL; SISTAR BH Korea Co., Ltd. operates regulated ISO 13485 / KVGMP manufacturing.": {
-    "ko": "(주)시스타코리아(SISTAR Korea Co., Ltd.)는 에셋 라이트(Asset-Light) AI 글로벌 무역 및 K-SURE BNPL을 집행하며, (주)시스타비에이치코리아(SISTAR BH Korea Co., Ltd.)는 규제 기반 ISO 13485 / KVGMP 제조 설비를 총괄 운용함."
+    "ko": "(주)시스타코리아(SISTAR Company KR)는 에셋 라이트(Asset-Light) AI 글로벌 무역 및 K-SURE BNPL을 집행하며, (주)시스타비에이치코리아(SISTAR BH Korea Co., Ltd.)는 규제 기반 ISO 13485 / KVGMP 제조 설비를 총괄 운용함."
   },
   "ASEAN Onshore Anchor": {
     "ko": "아세안(ASEAN) 온쇼어 앵커"
@@ -116805,7 +116805,7 @@ window.SC_TRANSLATIONS = {
     "ko": "지주사 핵심 지식재산(IP)의 절대적 보호와 신속한 상업적 전문화를 동시에 달성하기 위해, *SC는 내부 행정 관리 시스템을 완벽히 격리한 상태에서 디지털 및 법적 거점을 3개의 상호보완적 계층으로 분할 운용합니다:"
   },
   "Tier A (The 12 Master Blueprint Domains) publishes our institutional strategy, mathematical models (including the universal Cosmo Seed™ business-model framework), and cross-domain knowledge base. Tier B (4 Direct Operating Corporations) houses audited, jurisdiction-specific B2B trade, ISO/KVGMP manufacturing, and ASEAN MAH cold-chain fulfillment—led by SISTAR Korea Co., Ltd., SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, and SISTAR Vietnam Inc.": {
-    "ko": "Tier A(12대 마스터 블루프린트 도메인)는 기관급 전략, 수학적 모델(범용 Cosmo Seed™ 비즈니스 모델 프레임워크 포함) 및 크로스 도메인 지식 베이스를 공표합니다. Tier B(4대 직영 법인)는 SISTAR Korea Co., Ltd., SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, SISTAR Vietnam Inc.를 필두로 감사 검증을 마친 관할권별 B2B 무역, ISO/KVGMP 인증 제조, 아세안(ASEAN) MAH 콜드체인 풀필먼트를 총괄·수행합니다."
+    "ko": "Tier A(12대 마스터 블루프린트 도메인)는 기관급 전략, 수학적 모델(범용 Cosmo Seed™ 비즈니스 모델 프레임워크 포함) 및 크로스 도메인 지식 베이스를 공표합니다. Tier B(4대 직영 법인)는 SISTAR Company KR, SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, SISTAR Vietnam Inc.를 필두로 감사 검증을 마친 관할권별 B2B 무역, ISO/KVGMP 인증 제조, 아세안(ASEAN) MAH 콜드체인 풀필먼트를 총괄·수행합니다."
   },
   "Tier C (Independent Commercial Brand & Spin-Off Subdomains) operates dedicated product catalogs and B2B RFQ workflows—including SISTAR MedIX, CHD Medics, sisPet (DAZZLE, CA KOREA, Scarlett the Cat, FOREVER-YOUNG Dog), Proposals, and CosmoSeed Inc. (cosmoseed.sistarcompany.com, our dedicated smart-farming AI corporation).": {
     "ko": "Tier C(독립 상업 브랜드 및 스핀오프 서브도메인)는 SISTAR MedIX, CHD Medics, SISPet(DAZZLE, CA KOREA, Scarlett the Cat, FOREVER-YOUNG Dog), Proposals, 그리고 스마트팜 AI 전담 법인인 CosmoSeed Inc.(cosmoseed.sistarcompany.com)를 포함하여 전용 제품 카탈로그 및 B2B RFQ 워크플로우를 가동합니다."
@@ -117630,7 +117630,7 @@ window.SC_TRANSLATIONS = {
     "ko": "동물의료 진단, 백신 및 약용 피부치료제 부문에서 고객 유지(Retention)의 핵심은 물리적 신뢰성에 있습니다. 즉, 제품은 엄격히 검증된 적정 온도 임계치 내에서 도착해야 하며, 클리닉 진열대의 재고가 소진되기 전에 선제적으로 보충되어야 합니다."
   },
   "SISTAR CRM links every B2B account—across SISTAR Korea Co., Ltd., PT. SISTAR Indonesia, and SISTAR Vietnam Inc.—to serialized batch numbers, 16-item COA certificates, and FEFO shelf-life timers. When a hospital's OPTIBIO™ diagnostic cartridge stock or SISTAR MedIX therapeutic inventory crosses its reorder threshold, the system prepares a one-tap restock draft complete with accumulated cashback credits.": {
-    "ko": "SISTAR CRM은 SISTAR Korea Co., Ltd., PT. SISTAR Indonesia, SISTAR Vietnam Inc. 전역의 모든 B2B 계정을 직렬화된 배치(Batch) 번호, 16개 항목 COA(시험성적서), FEFO(선유효기간 선출고) 유통기한 타이머와 연동합니다. 특정 병원의 OPTIBIO™ 진단 카트리지 또는 SISTAR MedIX 전문 치료제 재고가 재발주 임계치에 도달하면, 누적된 캐시백 크레딧이 완벽히 반영된 원탭(One-Tap) 재발주 초안을 즉각 생성합니다."
+    "ko": "SISTAR CRM은 SISTAR Company KR, PT. SISTAR Indonesia, SISTAR Vietnam Inc. 전역의 모든 B2B 계정을 직렬화된 배치(Batch) 번호, 16개 항목 COA(시험성적서), FEFO(선유효기간 선출고) 유통기한 타이머와 연동합니다. 특정 병원의 OPTIBIO™ 진단 카트리지 또는 SISTAR MedIX 전문 치료제 재고가 재발주 임계치에 도달하면, 누적된 캐시백 크레딧이 완벽히 반영된 원탭(One-Tap) 재발주 초안을 즉각 생성합니다."
   },
   "A common failure among healthcare distributors is allowing hospital-exclusive therapeutics to leak onto discount consumer marketplaces. SISTAR CRM enforces hard permissioning at the account-ID and SKU-catalog level:": {
     "ko": "헬스케어 유통 업계에서 흔히 발생하는 치명적 실패는 병원 전용 전문 치료제가 할인 소비자 오픈마켓으로 유출되는 현상입니다. SISTAR CRM은 계정 ID 및 SKU 카탈로그 레벨에서 강력한 하드 퍼미셔닝(Hard Permissioning)을 강제합니다:"
@@ -117846,7 +117846,7 @@ window.SC_TRANSLATIONS = {
     "ko": "*SC 통합 양자 AI 지주사"
   },
   "Launched *SC, SISTAR Korea Co., Ltd. (AI Trade/BNPL), Qubit Algorithm™, Intelligence-Core, MedIX, sisPet portals & CosmoSeed Inc.": {
-    "ko": "*SC, SISTAR Korea Co., Ltd. (AI 무역/BNPL), Qubit Algorithm™, Intelligence-Core, MedIX, sisPet 포털 및 CosmoSeed Inc. 출범."
+    "ko": "*SC, SISTAR Company KR (AI 무역/BNPL), Qubit Algorithm™, Intelligence-Core, MedIX, sisPet 포털 및 CosmoSeed Inc. 출범."
   },
   "01 // HARD-WON PHYSICAL INFRASTRUCTURE": {
     "ko": "01 // 실증적 축적으로 완성된 물리적 인프라"
@@ -117898,7 +117898,7 @@ window.SC_TRANSLATIONS = {
     "ko": "03_sc-베트남"
   },
   "SISTAR Korea Co., Ltd. ↗": {
-    "ko": "(주)SISTAR Korea"
+    "ko": "(주)SISTAR Company KR"
   },
   "FP-03 Agent Builder & Ms. Scarlet": {
     "ko": "FP-03 에이전트 빌더 & Ms. Scarlet"
@@ -117907,7 +117907,7 @@ window.SC_TRANSLATIONS = {
     "ko": "FP-08 Scarlet 수의 임상의사결정지원시스템(Vet CDSS)"
   },
   "SISTAR Korea (AI Trade/BNPL) & SISTAR BH Korea (IVD/GMP)": {
-    "ko": "SISTAR Korea (AI 무역/BNPL) 및 SISTAR BH Korea (체외진단/GMP)"
+    "ko": "SISTAR Company KR (AI 무역/BNPL) 및 SISTAR BH Korea (체외진단/GMP)"
   },
   "Agent Builder & Ms. Scarlet": {
     "ko": "에이전트 빌더 & Ms. Scarlet"
@@ -117928,7 +117928,7 @@ window.SC_TRANSLATIONS = {
     "ko": "국내 클린룸 및 파트너 공장에서 사전 금융 기반 글로벌 FCL 디스패치까지"
   },
   "South Korea serves as the technological, clinical R&D, and export-finance origination engine of *SC. To maintain institutional balance-sheet clarity, SC Korea operates through two ring-fenced legal corporations: SISTAR Korea Co., Ltd. (our asset-light AI international trading, multi-brand FCL consolidation, and K-SURE BNPL headquarters) and SISTAR BH Korea Co., Ltd. (our 25+ year ISO 13485 diagnostic and KVGMP veterinary pharmaceutical manufacturer).": {
-    "ko": "대한민국은 *SC의 기술, 임상 R&D 및 수출 금융 오리지네이션 엔진 역할을 수행합니다. 기관 차원의 대차대조표 투명성을 유지하기 위해, SC Korea는 리스크가 차단된(ring-fenced) 두 독립 법인을 통해 운영됩니다. 에셋 라이트(Asset-Light) AI 국제 무역, 멀티 브랜드 FCL 콘솔리데이션 및 K-SURE BNPL 본부인 SISTAR Korea Co., Ltd., 그리고 25년 이상의 업력을 보유한 ISO 13485 체외진단 및 KVGMP 동물용 의약품 제조사인 SISTAR BH Korea Co., Ltd.입니다."
+    "ko": "대한민국은 *SC의 기술, 임상 R&D 및 수출 금융 오리지네이션 엔진 역할을 수행합니다. 기관 차원의 대차대조표 투명성을 유지하기 위해, SC Korea는 리스크가 차단된(ring-fenced) 두 독립 법인을 통해 운영됩니다. 에셋 라이트(Asset-Light) AI 국제 무역, 멀티 브랜드 FCL 콘솔리데이션 및 K-SURE BNPL 본부인 SISTAR Company KR, 그리고 25년 이상의 업력을 보유한 ISO 13485 체외진단 및 KVGMP 동물용 의약품 제조사인 SISTAR BH Korea Co., Ltd.입니다."
   },
   "Inspect dedicated 5-page institutional portals for both Korean legal entities—covering AI trade finance, 19 POCT & OPTIBIO™ specs, 16-item HPLC COA release, and OEM/CDMO terms.": {
     "ko": "AI 무역 금융, 19종의 POCT 및 OPTIBIO™ 규격, 16개 항목 HPLC COA 출하 승인, OEM/CDMO 계약 조건을 포괄하는 두 한국 법인의 전용 5페이지 기관 포털을 확인하십시오."
@@ -117973,13 +117973,13 @@ window.SC_TRANSLATIONS = {
     "ko": "인천 급송 콜드에어 허브: 온도 민감 진단 시약, 표준 패널 및 평가용 검체의 신속 항공 디스패치 체계."
   },
   "SISTAR Korea (AI Trade) ↗": {
-    "ko": "SISTAR Korea (AI 무역)"
+    "ko": "SISTAR Company KR (AI 무역)"
   },
   "2 LIVE KOREAN CORP PORTALS": {
     "ko": "운영 중인 한국 법인 포털 2선"
   },
   "Open SISTAR Korea ↗": {
-    "ko": "SISTAR Korea 바로가기"
+    "ko": "SISTAR Company KR 바로가기"
   },
   "Open SISTAR BH Korea ↗": {
     "ko": "SISTAR BH Korea 바로가기"
@@ -118366,7 +118366,7 @@ window.SC_TRANSLATIONS = {
     "ko": "SC Korea (듀얼 HQ)"
   },
   "AI Trade & K-SURE BNPL HQ (SISTAR Korea) + 25-Yr IVD & KVGMP Mfg (SISTAR BH Korea).": {
-    "ko": "AI 무역 & K-SURE BNPL 본부 (SISTAR Korea) + 25년 업력의 IVD 및 KVGMP 제조 거점 (SISTAR BH Korea)."
+    "ko": "AI 무역 & K-SURE BNPL 본부 (SISTAR Company KR) + 25년 업력의 IVD 및 KVGMP 제조 거점 (SISTAR BH Korea)."
   },
   "Open Node →": {
     "ko": "노드 열람"
@@ -118408,7 +118408,7 @@ window.SC_TRANSLATIONS = {
     "ko": "조약 및 라이선스 매트릭스"
   },
   "SISTAR Korea Co., Ltd.": {
-    "ko": "(주)SISTAR Korea"
+    "ko": "(주)SISTAR Company KR"
   },
   "SISTAR MedIX • sisPet • DFU": {
     "ko": "SISTAR MedIX • SISPet • DFU"
@@ -120107,7 +120107,7 @@ window.SC_TRANSLATIONS = {
     "ko": "50% 바이어 선수금 + K-SURE 신용 인수(언더라이팅) + 70/30 PG 수수료 재주문 리베이트 웹훅."
   },
   "SISTAR Korea FCL exports & hospital/dealer restock wallets.": {
-    "ko": "SISTAR Korea FCL 수출 및 병원/딜러 재고 보충(Restock) 월렛."
+    "ko": "SISTAR Company KR FCL 수출 및 병원/딜러 재고 보충(Restock) 월렛."
   },
   "3. Smart Logistics & Space-Share": {
     "ko": "3. 스마트 물류 및 공간 공유(Space-Share)"
@@ -120502,7 +120502,7 @@ window.SC_TRANSLATIONS = {
     "ko": "단순 디지털 B2B 디렉토리는 국제 무역의 가장 핵심적인 진입장벽인 도착국 법적 수입 인허가(MAH), Lartas(수출입 제한 규제) 및 검역 통관, 크로스보더 신용 거래 보증 문제를 해결하지 못한 채 바이어와 생산 공장을 위험에 노출시킵니다."
   },
   "Operated physically by SISTAR Korea Co., Ltd. in coordination with PT. SISTAR Indonesia, SISTAR Vietnam Inc., and our 8-country alliance network, AI Global Trade couples algorithmic dynamic pricing with 20+ years of verified customs execution—proven across 10-container zero-inventory Korean petfood volume deals, dual-shore ISO 13485 medical/IVD exports, and CosmoSeed Inc. sisFarm Verify specialty bio-commodity off-take.": {
-    "ko": "SISTAR Korea Co., Ltd.가 PT. SISTAR Indonesia, SISTAR Vietnam Inc. 및 당사의 8개국 얼라이언스 네트워크와의 공조 하에 실물 운영하는 AI Global Trade는, 알고리즘 기반의 동적 가격 책정(Dynamic Pricing)과 20년 이상 검증된 통관 집행 역량을 결합합니다. 이는 10개 컨테이너 규모의 무재고(zero-inventory) 한국산 펫푸드 대량 거래, 양국 간(dual-shore) ISO 13485 의료/IVD 수출, 그리고 CosmoSeed Inc. sisFarm Verify 특화 바이오 원자재 오프테이크(off-take) 실적으로 입증되었습니다."
+    "ko": "SISTAR Company KR가 PT. SISTAR Indonesia, SISTAR Vietnam Inc. 및 당사의 8개국 얼라이언스 네트워크와의 공조 하에 실물 운영하는 AI Global Trade는, 알고리즘 기반의 동적 가격 책정(Dynamic Pricing)과 20년 이상 검증된 통관 집행 역량을 결합합니다. 이는 10개 컨테이너 규모의 무재고(zero-inventory) 한국산 펫푸드 대량 거래, 양국 간(dual-shore) ISO 13485 의료/IVD 수출, 그리고 CosmoSeed Inc. sisFarm Verify 특화 바이오 원자재 오프테이크(off-take) 실적으로 입증되었습니다."
   },
   "*Comparison reflects typical cross-border healthcare/FMCG workflows; actual duty rates, credit terms, and transit lead times vary by HS classification, buyer underwriting, and destination port.": {
     "ko": "*본 비교는 전형적인 크로스보더 헬스케어/FMCG 워크플로우를 반영한 것이며, 실제 관세율, 여신 조건 및 운송 리드타임은 HS 코드 분류, 바이어 언더라이팅 및 도착지 항만에 따라 상이할 수 있습니다."
@@ -120583,7 +120583,7 @@ window.SC_TRANSLATIONS = {
     "ko": "로트 시리얼화 기반 수출 QA: 선적 전 바코드, COA 및 Yield-Lock QR 검증을 통한 그레이마켓(비공식 유통) 유출 차단"
   },
   "Korea Trade HQ: SISTAR Korea ↗": {
-    "ko": "한국 무역 본부: SISTAR Korea"
+    "ko": "한국 무역 본부: SISTAR Company KR"
   },
   "Next: AI Marketplaces →": {
     "ko": "다음: AI 마켓플레이스"
@@ -120913,7 +120913,7 @@ window.SC_TRANSLATIONS = {
     "ko": "5개 CDOB 인증 콜드체인 거점 허브 (인도네시아 38개 주 전역), 6대 QRIS 쇼핑몰 및 SISTAR Fair 3-Card 결제 딜"
   },
   "PT. SISTAR Indonesia MAH + SISTAR Korea BNPL": {
-    "ko": "PT. SISTAR Indonesia 품목허가권(MAH) + SISTAR Korea BNPL 파이낸싱"
+    "ko": "PT. SISTAR Indonesia 품목허가권(MAH) + SISTAR Company KR BNPL 파이낸싱"
   },
   "Flagship SKUs & Technical Scope": {
     "ko": "핵심 플래그십 SKU 및 기술 명세(Technical Scope)"
@@ -121686,7 +121686,7 @@ window.SC_TRANSLATIONS = {
     "ko": "SAP나 Oracle과 같은 기존 엔터프라이즈 ERP는 중견기업에 수십만 달러 규모의 구축 컨설팅 비용을 요구하면서도, 인보이스, 세관 신고서, 재고 실사 데이터를 실무진이 수작업으로 키인(Key-in)해야 하는 비효율을 여전히 내포하고 있습니다."
   },
   "Proven daily across SISTAR Korea Co., Ltd., SISTAR BH Korea, and PT. SISTAR Indonesia, Qubit ERP and Knowledge Networks deploy natively over Google Workspace and tenant-isolated Supabase/local edge servers—giving SMEs and multi-country trading groups automated multi-jurisdiction accounting, permanent corporate memory, and modular monthly SaaS pricing.": {
-    "ko": "SISTAR Korea Co., Ltd., SISTAR BH Korea 및 PT. SISTAR Indonesia 전반에서 매일 그 실효성이 검증된 Qubit ERP와 지식 네트워크(Knowledge Networks)는 Google Workspace 및 테넌트 격리형 Supabase/로컬 엣지 서버 환경에 네이티브로 배포되어, SME 및 다국적 무역 그룹에 자동화된 복합 관할권 회계, 영구적 기업 메모리, 모듈형 월간 SaaS 요금 체계를 제공합니다."
+    "ko": "SISTAR Company KR, SISTAR BH Korea 및 PT. SISTAR Indonesia 전반에서 매일 그 실효성이 검증된 Qubit ERP와 지식 네트워크(Knowledge Networks)는 Google Workspace 및 테넌트 격리형 Supabase/로컬 엣지 서버 환경에 네이티브로 배포되어, SME 및 다국적 무역 그룹에 자동화된 복합 관할권 회계, 영구적 기업 메모리, 모듈형 월간 SaaS 요금 체계를 제공합니다."
   },
   "*Comparison reflects typical SME/mid-market multi-entity workflows; onboarding timelines and monthly SaaS tiers scale with entity count, document volume, and custom webhook connectors.": {
     "ko": "*본 비교 분석은 전형적인 SME/중견 다중 법인 워크플로우를 반영하며, 온보딩 소요 기간과 월간 SaaS 티어는 법인 수, 문서 트랜잭션 볼륨 및 커스텀 웹훅 커넥터 구성에 따라 유동적으로 확장됩니다."
@@ -122715,7 +122715,7 @@ window.SC_TRANSLATIONS = {
     "ko": "기관 CFO 및 법률 자문단이 규제되지 않은 크립토 토큰이나 미인가 수신 구조를 배격하는 것은 지극히 타당합니다. Quantum FinTech & Value Banks는 확립된 상거래법 체계 내에서만 엄격히 운용됩니다. 모든 거래는 폐쇄형 B2B 상업 공급, 장비 리스, 창고 슬롯 또는 소프트웨어 서비스 계약으로 정교하게 구조화됩니다."
   },
   "When cash trade finance is required alongside asset offsetting, our Korean trade desk (SISTAR Korea Co., Ltd.) pairs K-SURE state-backed export credit insurance with regional B2B BNPL underwriters—supporting prompt B/L supplier liquidity while granting vetted overseas distributors in PT. SISTAR Indonesia, Vietnam, and global hubs 30-to-60-day working-capital breathing room.": {
-    "ko": "자산 상계와 병행하여 현금성 무역금융이 요구되는 경우, 한국 무역 데스크(SISTAR Korea Co., Ltd.)는 K-SURE의 정부 공인 수출신용보험과 권역별 B2B BNPL 언더라이터를 결합합니다. 이를 통해 선적서류(B/L) 기반의 신속한 공급업체 유동성을 지원하는 동시에 PT. SISTAR Indonesia, 베트남 및 글로벌 거점의 검증된 해외 유통 파트너사에 30~60일의 운전자본 유예 기간을 제공합니다."
+    "ko": "자산 상계와 병행하여 현금성 무역금융이 요구되는 경우, 한국 무역 데스크(SISTAR Company KR)는 K-SURE의 정부 공인 수출신용보험과 권역별 B2B BNPL 언더라이터를 결합합니다. 이를 통해 선적서류(B/L) 기반의 신속한 공급업체 유동성을 지원하는 동시에 PT. SISTAR Indonesia, 베트남 및 글로벌 거점의 검증된 해외 유통 파트너사에 30~60일의 운전자본 유예 기간을 제공합니다."
   },
   "Select any Tier-3 module below to inspect its asset-deposit audit protocol, idle farmland Space Bank contract structure, or 4-Way offsetting ledger mechanics:": {
     "ko": "아래 Tier-3 모듈을 선택하여 자산 예치 감사 프로토콜, 유휴 농경지 Space Bank 계약 구조, 또는 4원 상계 원장(Ledger) 메커니즘을 확인하십시오:"
@@ -123006,7 +123006,7 @@ window.SC_TRANSLATIONS = {
     "ko": "한국산 원산지 경쟁우위"
   },
   "Qualifies for RCEP & IK-CEPA preferential tariff routing via SISTAR Korea": {
-    "ko": "SISTAR Korea를 통한 RCEP 및 한-인도네시아 CEPA(IK-CEPA) 특혜 관세 라우팅 적격성 확보"
+    "ko": "SISTAR Company KR를 통한 RCEP 및 한-인도네시아 CEPA(IK-CEPA) 특혜 관세 라우팅 적격성 확보"
   },
   "01 // FOUR SUB-BRANDS ENGINEERED FOR ZERO CHANNEL OVERLAP": {
     "ko": "01 // 채널 간 간섭(Zero Channel Overlap)을 원천 배제하도록 설계된 4대 서브 브랜드"
@@ -124197,7 +124197,7 @@ window.SC_TRANSLATIONS = {
     "ko": "건조한 온대성 겨울 기후에 초점을 맞춰 개발된 고영양 K-스킨케어 텍스처는 고온다습한 동남아시아 환경에서 무거운 잔여감을 남기거나 빠르게 산화되는 한계를 지니며, 35달러 상당의 본품 유리 용기는 대중 시장의 시험 구매(Trial) 진입장벽을 형성합니다. Sismii는 당사의 제약학적 에멀전 엔지니어링 규율을 클린 K-더마 코스메틱에 적용합니다. 다층 라멜라(Multi-lamellar) 세라마이드, 병풀(Centella) 엑소좀 및 펩타이드, 진정 파이토제닉 성분을 에어리스 클리니컬 펌프 용기와 산화 방지 1회용 마이크로 사셰(foil micro-sachet)에 정밀 패키징하여, 부담 없는 데일리 트라이얼 및 휴대성을 극대화합니다."
   },
   "Independent K-Beauty exporters frequently lose margin to expensive paid-influencer campaigns, LCL air-shipping costs, and 12-month destination cosmetic registration waits. Cleared through SISTAR Korea Co., Ltd. and Scarlet-AI, Sismii (and partner Korean CGMP ODM lines) rides our existing mixed-container corridors, BPOM/MOH registration templates, and daily shoppable video engine:": {
-    "ko": "독립 K-뷰티 수출 기업들은 고비용 인플루언서 마케팅, 소화물(LCL) 항공 운송비, 12개월에 달하는 현지 화장품 등록 대기 시간으로 인해 지속적인 마진 잠식을 겪고 있습니다. SISTAR Korea Co., Ltd. 및 Scarlet-AI를 통해 클리어링되는 Sismii(및 파트너 한국 CGMP ODM 라인)는 기구축된 혼적 컨테이너 물류 회랑, BPOM/MOH 인허가 등록 템플릿, 그리고 데일리 쇼퍼블 비디오 엔진 인프라를 전격 활용합니다:"
+    "ko": "독립 K-뷰티 수출 기업들은 고비용 인플루언서 마케팅, 소화물(LCL) 항공 운송비, 12개월에 달하는 현지 화장품 등록 대기 시간으로 인해 지속적인 마진 잠식을 겪고 있습니다. SISTAR Company KR 및 Scarlet-AI를 통해 클리어링되는 Sismii(및 파트너 한국 CGMP ODM 라인)는 기구축된 혼적 컨테이너 물류 회랑, BPOM/MOH 인허가 등록 템플릿, 그리고 데일리 쇼퍼블 비디오 엔진 인프라를 전격 활용합니다:"
   },
   "Sis Proteins within SISMii Beauty: Recombinant bio-active oligopeptides, biomimetic collagen matrix, and sub-micron lipid nanocarrier delivery for advanced clinical dermatological repair.": {
     "ko": "SISMii Beauty 내 Sis Proteins: 첨단 임상 피부과적 재생을 위한 재조합 생체 활성 올리고펩타이드, 생체 모사 콜라겐 매트릭스 및 서브마이크론 지질 나노캐리어 딜리버리 시스템."
@@ -124218,7 +124218,7 @@ window.SC_TRANSLATIONS = {
     "ko": "추적 가능한 그린-바이오 활성 성분: 한국산 병풀(Centella) 및 펩타이드와 Yield-Lock 검증 식물성 추출물의 결합."
   },
   "K-Beauty Export Desk: SISTAR Korea ↗": {
-    "ko": "K-뷰티 수출 데스크: SISTAR Korea"
+    "ko": "K-뷰티 수출 데스크: SISTAR Company KR"
   },
   "INFOGRAPHIC 01 // K-DERMA FORMULATION & GTM ARCHITECTURE": {
     "ko": "인포그래픽 01 // K-더마 포뮬레이션 및 GTM(시장진입) 아키텍처"
@@ -124446,7 +124446,7 @@ window.SC_TRANSLATIONS = {
     "ko": "cosmoseed.sistarcompany.com에서 인터랙티브 5대 에이전트 사양 탭, 4단계 가드레일 자율성 래더, sisFarm Verify Yield-Lock QR 파일럿, 5티어 3D 디스플레이 매트릭스 및 스핀오프 IR 덱을 확인하십시오."
   },
   "Agricultural startups often suffer valuation compression when physical crop inventory and heavy equipment manufacturing weigh down their software balance sheet. CosmoSeed Inc. enforces a clean two-track split: the corporation retains software IP, multi-agent orchestration, sisFarm Verify SaaS/QR fees, and hardware-certification presets, while physical specialty produce exports (such as Yeongyang red pepper and Cheongdo crops) and Works with sisFarm RaaS/display brokerage clear through Scarlet-AI and SISTAR Korea Co., Ltd.": {
-    "ko": "농업 스타트업은 물리적 농작물 재고와 중장비 제조 부가가치가 소프트웨어 대차대조표를 압박할 때 밸류에이션 하락을 겪곤 합니다. CosmoSeed Inc.는 엄격한 투트랙 분리를 실행합니다. 본 법인은 소프트웨어 IP, 멀티 에이전트 오케스트레이션, sisFarm Verify SaaS/QR 수수료, 하드웨어 인증 프리셋을 온전히 보유하며, 영양 고추 및 청도 특산물 등 물리적 고부가가치 농산물 수출과 Works with sisFarm RaaS/디스플레이 중개 정산은 Scarlet-AI 및 SISTAR Korea Co., Ltd.를 통해 전담 처리됩니다."
+    "ko": "농업 스타트업은 물리적 농작물 재고와 중장비 제조 부가가치가 소프트웨어 대차대조표를 압박할 때 밸류에이션 하락을 겪곤 합니다. CosmoSeed Inc.는 엄격한 투트랙 분리를 실행합니다. 본 법인은 소프트웨어 IP, 멀티 에이전트 오케스트레이션, sisFarm Verify SaaS/QR 수수료, 하드웨어 인증 프리셋을 온전히 보유하며, 영양 고추 및 청도 특산물 등 물리적 고부가가치 농산물 수출과 Works with sisFarm RaaS/디스플레이 중개 정산은 Scarlet-AI 및 SISTAR Company KR를 통해 전담 처리됩니다."
   },
   "Living Bio-Field Intelligence: Uniting commodity sensor drift calibration, mass-locked sisFarm Verify QR origin stations, and indoor alkaline Spirulina carbon bio-fixation.": {
     "ko": "리빙 바이오 필드 인텔리전스: 범용 센서 드리프트 보정, 질량 연동형 sisFarm Verify QR 원산지 스테이션, 실내 알칼리성 스피룰리나 탄소 바이오 고정 기술의 통합."
@@ -124759,7 +124759,7 @@ window.SC_TRANSLATIONS = {
     "ko": "현지 유지보수(A/S) 거점 부재로 인한 파편화된 해외 딜러 대상 콜드 아웃리치(Cold Outreach)의 한계."
   },
   "8-Hub Export Representation: Showcased via SISTAR Korea, PT. SISTAR Indonesia, Vietnam & global Challengers.": {
-    "ko": "8대 거점 글로벌 수출 대행: SISTAR Korea, PT. SISTAR Indonesia, 베트남 및 글로벌 Challengers 네트워크를 통해 제품 전개 및 쇼케이스 진행."
+    "ko": "8대 거점 글로벌 수출 대행: SISTAR Company KR, PT. SISTAR Indonesia, 베트남 및 글로벌 Challengers 네트워크를 통해 제품 전개 및 쇼케이스 진행."
   },
   "Commercialization Stage": {
     "ko": "상용화 단계 (Commercialization Stage)"
@@ -125314,7 +125314,7 @@ window.SC_TRANSLATIONS = {
     "ko": "법정 품목허가권자(MAH) 등록 호스팅, 38개 주 및 6대 QRIS B2B 몰 전역을 포괄하는 +2°C~8°C 콜드체인 풀필먼트."
   },
   "05. SISTAR Korea Export & K-SURE BNPL Multi-Brand Buyer Consolidation": {
-    "ko": "05. SISTAR Korea 수출 및 K-SURE BNPL 멀티 브랜드 바이어 콘솔리데이션"
+    "ko": "05. SISTAR Company KR 수출 및 K-SURE BNPL 멀티 브랜드 바이어 콘솔리데이션"
   },
   "Asset-light Korean brand sourcing, preferential FTA origin routing & insured 30–60d B2B credit underwriting.": {
     "ko": "에셋라이트(Asset-light) 한국 브랜드 소싱, 특혜 FTA 원산지 라우팅 및 보증 연계 30~60일 B2B 신용 인수(언더라이팅)."
@@ -125664,7 +125664,7 @@ window.SC_TRANSLATIONS = {
     "ko": "문의부터 실시간 크로스보더(Cross-Border) 실행까지의 4대 마일스톤"
   },
   "Cross-border expansion should not require two years of solo regulatory waiting, speculative single-SKU container bets, or six-figure software integration bills. *SC Partnership provides structured commercial onboarding across six partner archetypes—connecting your capabilities directly to SISTAR Korea Co., Ltd. (K-SURE BNPL & FCL consolidation), SISTAR BH Korea (ISO 13485 / KVGMP CDMO), PT. SISTAR Indonesia (5 CDOB cold hubs & MAH), SISTAR Vietnam, and CosmoSeed Inc.": {
-    "ko": "국경 간 확장은 2년간의 규제 인허가 대기, 단일 SKU 컨테이너에 대한 투기적 베팅, 막대한 소프트웨어 통합 비용을 수반해서는 안 됩니다. *SC 파트너십은 6대 파트너 아키타입에 최적화된 체계적 상업 온보딩을 제공하여, 귀사의 핵심 역량을 SISTAR Korea Co., Ltd.(K-SURE BNPL 및 FCL 통합 선적), SISTAR BH Korea(ISO 13485 / KVGMP CDMO), PT. SISTAR Indonesia(5대 CDOB 콜드체인 허브 및 MAH), SISTAR Vietnam, CosmoSeed Inc.와 직접 결합합니다."
+    "ko": "국경 간 확장은 2년간의 규제 인허가 대기, 단일 SKU 컨테이너에 대한 투기적 베팅, 막대한 소프트웨어 통합 비용을 수반해서는 안 됩니다. *SC 파트너십은 6대 파트너 아키타입에 최적화된 체계적 상업 온보딩을 제공하여, 귀사의 핵심 역량을 SISTAR Company KR(K-SURE BNPL 및 FCL 통합 선적), SISTAR BH Korea(ISO 13485 / KVGMP CDMO), PT. SISTAR Indonesia(5대 CDOB 콜드체인 허브 및 MAH), SISTAR Vietnam, CosmoSeed Inc.와 직접 결합합니다."
   },
   "Inspect commercial terms for the SISTAR Fair 3-Card Promotion, Multi-Brand Container Consolidation, Onshore ASEAN MAH Hosting, and Private-Label ODM on proposal.sistarcompany.com.": {
     "ko": "proposal.sistarcompany.com에서 SISTAR Fair 3-Card 프로모션, 멀티브랜드 컨테이너 통합 선적, 역내 아세안(ASEAN) MAH 호스팅 및 프라이빗 라벨(PB) ODM에 대한 상업적 조건을 확인하십시오."
@@ -127080,7 +127080,7 @@ window.SC_TRANSLATIONS = {
     "ko": "*SC (SISTAR Company — Success In Shared Talent, AI-Driven Relationships)는 물리적 통관 현장과 단절된 단순 디지털 스타트업도, 수작업 중심의 관료주의에 갇힌 레거시 무역상사도 아닙니다. 20년 이상 축적된 글로벌 사업 개발 실무와 TÜV ISO 13485 및 KVGMP 인증 제조 시설, 8대 전략 거점의 공인 온쇼어(onshore) 콜드체인 허브를 토대로 구축된 *SC는 실물 경제 실행력과 독자적인 Qubit Algorithm™ 및 24/7 인텔리전스 코어를 정밀하게 결합합니다."
   },
   "We anchor digital agility in hard regulatory and manufacturing assets: 25+ years of Korean IVD/KVGMP manufacturing (SISTAR BH Korea & DFU Vietnam), 13+ years of Indonesian statutory MAH and 5-hub cold-chain operations (PT. SISTAR Indonesia), and asset-light Korean brand export consolidation (SISTAR Korea).": {
-    "ko": "당사는 디지털 민첩성을 엄격한 규제 준수 및 제조 자산과 연계하여 실물 가치로 전환합니다: 25년 이상의 한국 체외진단(IVD)/KVGMP 제조 역량(SISTAR BH Korea 및 베트남 DFU), 13년 이상의 인도네시아 법정 품목허가권자(MAH) 지위 및 5개 거점 콜드체인 운영 실적(PT. SISTAR Indonesia), 그리고 에셋 라이트(asset-light) 구조의 한국 브랜드 수출 통합 물류(SISTAR Korea)가 그 견고한 토대입니다."
+    "ko": "당사는 디지털 민첩성을 엄격한 규제 준수 및 제조 자산과 연계하여 실물 가치로 전환합니다: 25년 이상의 한국 체외진단(IVD)/KVGMP 제조 역량(SISTAR BH Korea 및 베트남 DFU), 13년 이상의 인도네시아 법정 품목허가권자(MAH) 지위 및 5개 거점 콜드체인 운영 실적(PT. SISTAR Indonesia), 그리고 에셋 라이트(asset-light) 구조의 한국 브랜드 수출 통합 물류(SISTAR Company KR)가 그 견고한 토대입니다."
   },
   "A concise executive insight (One Spark via c.a.n.) triggers our nocturnal Data Factory (22:00–08:00), citation-grounded Company RAG, Workspace-native Qubit ERP, and SISTAR Studio—compressing routine administrative drag across 15+ active ventures.": {
     "ko": "경영진의 간결한 통찰(c.a.n. 기반의 One Spark)은 야간 Data Factory(22:00–08:00), 출처 검증형 Company RAG, 워크스페이스 네이티브 Qubit ERP, SISTAR Studio를 즉각 구동하여 15개 이상의 활성 벤처 전반에서 발생하는 관행적 행정 지연을 획기적으로 압축·제거합니다."
@@ -129387,7 +129387,7 @@ window.SC_TRANSLATIONS = {
     "ko": "*SC(SISTAR Company — Signal Star) 비즈니스 생태계에 오신 것을 환영합니다. 국내외 비즈니스 파트너 총괄 대표나 벤처캐피털(VC) 투자심의위원회가 당사의 *SC 마스터 브로슈어, 15대 핵심 창업 프로젝트, 12대 도메인 비즈니스 갤럭시를 처음 접할 때, 그들은 필연적으로 날카롭고 근본적인 한 가지 질문을 던집니다. “단일 기업이 어떻게 이 모든 버티컬을 동시에 운영할 수 있는가?”"
   },
   "Serving as the primary Korean international trading and AI commerce headquarters of *SC (sistarcompany.com — Signal Star), SISTAR Korea Co., Ltd. unites SKU-level supply chain visibility, automated FTA customs compliance, multi-brand container consolidation, and K-SURE export trade finance on one autonomous operating system. Deliberately separated from heavy factory ownership, we scale category-leading Korean healthcare, pet nutrition, K-beauty, and ag-tech brands directly into our licensed onshore subsidiaries across 8 global hubs at t = 0.": {
-    "ko": "*SC(sistarcompany.com — Signal Star)의 한국 글로벌 무역 및 AI 커머스 총괄 본부인 (주)씨스타코리아(SISTAR Korea Co., Ltd.)는 SKU 단위 공급망 가시성, 자동화된 FTA 통관 컴플라이언스, 멀티 브랜드 컨테이너 통합(Consolidation), 그리고 K-SURE 수출무역금융을 단일 자율 운영체제 상에 결합합니다. 자본 집약적인 공장 직접 소유를 전략적으로 배제(Asset-light)하여, 한국을 선도하는 헬스케어, 펫 뉴트리션, K-뷰티 및 애그테크 브랜드를 8대 글로벌 거점 내 기확보된 라이선스 기반 온쇼어(Onshore) 현지 법인으로 t = 0 시점에 즉각 스케일업합니다."
+    "ko": "*SC(sistarcompany.com — Signal Star)의 한국 글로벌 무역 및 AI 커머스 총괄 본부인 씨스타컴퍼니 코리아(SISTAR Company KR)는 SKU 단위 공급망 가시성, 자동화된 FTA 통관 컴플라이언스, 멀티 브랜드 컨테이너 통합(Consolidation), 그리고 K-SURE 수출무역금융을 단일 자율 운영체제 상에 결합합니다. 자본 집약적인 공장 직접 소유를 전략적으로 배제(Asset-light)하여, 한국을 선도하는 헬스케어, 펫 뉴트리션, K-뷰티 및 애그테크 브랜드를 8대 글로벌 거점 내 기확보된 라이선스 기반 온쇼어(Onshore) 현지 법인으로 t = 0 시점에 즉각 스케일업합니다."
   },
   "Master corporate slogans, constitutional nomenclature, and visual/operational signatures across the Signal Star.": {
     "ko": "Signal Star 전반의 마스터 기업 슬로건, 헌법적 명명 체계 및 시각적·운영적 시그니처."
@@ -130265,7 +130265,7 @@ window.SC_TRANSLATIONS = {
     "ko": "클리닉 및 리테일 수출 파이프라인"
   },
   "Consolidates seamlessly alongside Sismii and healthcare SKUs via SISTAR Korea": {
-    "ko": "SISTAR Korea 인프라를 통해 Sismii 및 전략 헬스케어 SKU와 매끄럽게 통합 선적(Consolidation) 실현"
+    "ko": "SISTAR Company KR 인프라를 통해 Sismii 및 전략 헬스케어 SKU와 매끄럽게 통합 선적(Consolidation) 실현"
   },
   "Jave Nature Premium — Traceable Botanical Clean K-Beauty & Daily Calm.": {
     "ko": "Jave Nature Premium — 공급망 추적 가능한 보태니컬 클린 K-뷰티 & 데일리 캄"
@@ -131033,11 +131033,11 @@ window.SC_TRANSLATIONS = {
     "ja": "SISTAR Intelligenceと共に創るバーティカルAIアプリ＆グローバルベンチャー。"
   },
   "South Korea anchors three specialized *SC corporations: SISTAR Korea (Physical Trade & K-SURE Finance), SISTAR BH Korea (25+ Yr ISO/KVGMP Manufacturing), and SISTAR Intelligence (Sovereign IT-AI R&D & Global SaaS Trade).": {
-    "ko": "대한민국 본사 거점([SC.KR])은 실물 무역·무역금융 전담 씨스타코리아(SISTAR Korea), 25년+ ISO/KVGMP 바이오 제조 전담 씨스타비에이치코리아(SISTAR BH Korea), 소버린 IT-AI 원천개발·글로벌 SaaS 국제교역 전담 씨스타 인텔리전스(SISTAR Intelligence)의 3대 전문 법인으로 운영됩니다.",
-    "id": "Korea Selatan menjadi jangkar bagi tiga korporasi spesialis *SC: SISTAR Korea (Perdagangan Fisik & Pembiayaan K-SURE), SISTAR BH Korea (Manufaktur ISO/KVGMP 25+ Tahun), dan SISTAR Intelligence (R&D IT-AI Berdaulat & Perdagangan SaaS Global).",
-    "vi": "Trụ sở Hàn Quốc vận hành ba pháp nhân chuyên biệt của *SC: SISTAR Korea (Thương mại hàng hóa & Tài trợ K-SURE), SISTAR BH Korea (Sản xuất ISO/KVGMP 25+ năm) và SISTAR Intelligence (R&D IT-AI chủ quyền & Thương mại SaaS toàn cầu).",
-    "zh-CN": "韩国总部基地由三大专职法人协同运作：SISTAR Korea（实体跨境贸易与 K-SURE 金融）、SISTAR BH Korea（25 年+ ISO/KVGMP 生物诊断制造）以及 SISTAR Intelligence（主权 IT-AI 研发与全球 SaaS 贸易）。",
-    "ja": "韓国本社拠点は、実物貿易・K-SURE金融のSISTAR Korea、25年超ISO/KVGMP製造のSISTAR BH Korea、ソブリンIT-AI研究開発・SaaS国際取引のSISTAR Intelligenceの3大専門法人で構成されています。"
+    "ko": "대한민국 본사 거점([SC.KR])은 실물 무역·무역금융 전담 씨스타컴퍼니 코리아(SISTAR Company KR), 25년+ ISO/KVGMP 바이오 제조 전담 씨스타비에이치코리아(SISTAR BH Korea), 소버린 IT-AI 원천개발·글로벌 SaaS 국제교역 전담 씨스타 인텔리전스(SISTAR Intelligence)의 3대 전문 법인으로 운영됩니다.",
+    "id": "Korea Selatan menjadi jangkar bagi tiga korporasi spesialis *SC: SISTAR Company KR (Perdagangan Fisik & Pembiayaan K-SURE), SISTAR BH Korea (Manufaktur ISO/KVGMP 25+ Tahun), dan SISTAR Intelligence (R&D IT-AI Berdaulat & Perdagangan SaaS Global).",
+    "vi": "Trụ sở Hàn Quốc vận hành ba pháp nhân chuyên biệt của *SC: SISTAR Company KR (Thương mại hàng hóa & Tài trợ K-SURE), SISTAR BH Korea (Sản xuất ISO/KVGMP 25+ năm) và SISTAR Intelligence (R&D IT-AI chủ quyền & Thương mại SaaS toàn cầu).",
+    "zh-CN": "韩国总部基地由三大专职法人协同运作：SISTAR Company KR（实体跨境贸易与 K-SURE 金融）、SISTAR BH Korea（25 年+ ISO/KVGMP 生物诊断制造）以及 SISTAR Intelligence（主权 IT-AI 研发与全球 SaaS 贸易）。",
+    "ja": "韓国本社拠点は、実物貿易・K-SURE金融のSISTAR Company KR、25年超ISO/KVGMP製造のSISTAR BH Korea、ソブリンIT-AI研究開発・SaaS国際取引のSISTAR Intelligenceの3大専門法人で構成されています。"
   },
   "Looking for Cross-Border SaaS Publishing, Country JVs, Enterprise Qubit ERP transplantation, or Co-R&D AI Venture Studio partnerships? Configure your proposal on SISTAR Intelligence.": {
     "ko": "해외 진출 AI·SaaS 로컬 퍼블리싱, 국가별 로컬 JV, 기업용 Dual RAG·Qubit ERP 도입, 또는 공동 R&D 벤처 스튜디오 제휴를 원하신다면 씨스타 인텔리전스 파트너십 데스크에서 제안서를 구성하십시오.",
@@ -132184,7 +132184,7 @@ window.SC_TRANSLATIONS = {
     "ko": "감사 가능한 대차대조표 분리: 모회사 AI IP, 4개 직영 사업법인(한국 무역, 한국/베트남 바이오 제조, 인도네시아 5개 거점 MAH, 베트남 63개 성 유통) 및 전담 스핀오프 간의 완벽한 법적 링펜싱(Ring-fencing)."
   },
   "Tangible Barriers to Entry: TÜV ISO 13485 & KVGMP manufacturing (SISTAR BH Korea ↗), asset-light export clearing (SISTAR Korea ↗), and 5-hub ASEAN cold-chain distribution (PT. SISTAR Indonesia ↗).": {
-    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Korea), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia)."
+    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Company KR), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia)."
   },
   "Triple-ISO & KVGMP Asset Moat: Dual-shore Korean and Saigon Hi-Tech Park cleanrooms backing recurring consumable pull-through.": {
     "ko": "Triple-ISO 및 KVGMP 자산 해자: 소모품의 반복적 풀스루(pull-through) 수요를 뒷받침하는 한국 및 사이공 하이테크 파크 듀얼 쇼어(Dual-shore) 클린룸 시설."
@@ -132485,7 +132485,7 @@ window.SC_TRANSLATIONS = {
     "ko": "공식 사이트: terranode.sistarcompany.com"
   },
   "SC Korea Ltd.": {
-    "ko": "SC Korea Ltd."
+    "ko": "SISTAR Company KR"
   },
   "Visit chd-medics.sistarcompany.com": {
     "ko": "chd-medics.sistarcompany.com 방문하기"
@@ -132833,10 +132833,10 @@ window.SC_TRANSLATIONS = {
     "ko": "SISTAR BH Korea 포털"
   },
   "SISTAR Korea (AI Trade)": {
-    "ko": "SISTAR Korea (AI 무역)"
+    "ko": "SISTAR Company KR (AI 무역)"
   },
   "Open SISTAR Korea": {
-    "ko": "SISTAR Korea 바로가기"
+    "ko": "SISTAR Company KR 바로가기"
   },
   "Open SISTAR BH Korea": {
     "ko": "SISTAR BH Korea 바로가기"
@@ -132967,7 +132967,7 @@ window.SC_TRANSLATIONS = {
     "ko": "cosmoseed.sistarcompany.com/solutions.html 바로가기"
   },
   "Korea Trade HQ: SISTAR Korea": {
-    "ko": "한국 무역 본부: SISTAR Korea"
+    "ko": "한국 무역 본부: SISTAR Company KR"
   },
   "Next: AI Marketplaces": {
     "ko": "다음: AI 마켓플레이스"
@@ -133226,7 +133226,7 @@ window.SC_TRANSLATIONS = {
     "ko": "STEM 스마트팜 키트"
   },
   "K-Beauty Export Desk: SISTAR Korea": {
-    "ko": "K-뷰티 수출 데스크: SISTAR Korea"
+    "ko": "K-뷰티 수출 데스크: SISTAR Company KR"
   },
   "Pre-Order & O2O: Scarlet-AI": {
     "ko": "선주문(Pre-Order) 및 O2O: Scarlet-AI"
@@ -133668,9 +133668,180 @@ window.SC_TRANSLATIONS = {
     "ko": "투자심의위원회를 위한 용어 가이드: 당사 실사(DD) 자료에서 Cosmo Seed™(띄어쓰기 2단어)는 범용 퀀텀 비즈니스 모델 청사진을 의미하며, CosmoSeed Inc.(Inc.가 포함된 한 단어)는 스마트 파밍 에이전트 및 AI 파밍 인텔리전스를 전담하는 독립 법인입니다."
   },
   "Tangible Barriers to Entry: TÜV ISO 13485 & KVGMP manufacturing (SISTAR BH Korea), asset-light export clearing (SISTAR Korea), and 5-hub ASEAN cold-chain distribution (PT. SISTAR Indonesia).": {
-    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Korea), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia)."
+    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Company KR), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia)."
   },
   "Spin-Off IR: CosmoSeed Inc.": {
     "ko": "스핀오프 IR: CosmoSeed Inc."
+  },
+  "Official Korean corporate portals operate independently for SISTAR Company KR (HQ & Trade) and SISTAR BH Korea Co., Ltd. (GMP Manufacturing).": {
+    "ko": "SISTAR Company KR (본사 및 무역) 및 SISTAR BH Korea Co., Ltd. (GMP 제조)의 공식 한국 법인 포털은 독립적으로 운영됩니다."
+  },
+  "Explore the official corporate websites of SISTAR Company KR (AI & Global Trade HQ) and SISTAR BH Korea Co., Ltd. (IVD, Medical Device & Dual-Shore GMP Manufacturing).": {
+    "ko": "SISTAR Company KR(AI 및 글로벌 무역 본부) 및 SISTAR BH Korea Co., Ltd.(IVD, 의료기기 및 듀얼 쇼어 GMP 제조)의 공식 기업 웹사이트를 확인하십시오."
+  },
+  "SISTAR Company KR is the Korean headquarters for AI engineering, Qubit Algorithm™ software architecture, K-SURE backed export trade finance origination, and premium Korean OEM/ODM sourcing across the *SC global network.": {
+    "ko": "SISTAR Company KR는 *SC 글로벌 네트워크 전반에 걸쳐 AI 엔지니어링, Qubit Algorithm™ 소프트웨어 아키텍처, K-SURE 기반 수출 무역금융 오리지네이션, 프리미엄 한국 OEM/ODM 소싱을 총괄하는 한국 본부입니다."
+  },
+  "SISTAR Company KR ↗": {
+    "ko": "(주)SISTAR Company KR"
+  },
+  "Coordinated between SISTAR Company KR and PT. SISTAR Indonesia, partners can order dedicated 20ft/40ft containers directly from Korea or pool mixed pallets combining CA KOREA volume bags with DAZZLE soft/boutique lines under preferential 0%–5% FTA customs frameworks.": {
+    "ko": "SISTAR Company KR와 PT. SISTAR Indonesia 간의 유기적 공조를 통해, 파트너사는 0%~5% 한-아세안/RCEP FTA 특혜 관세 프레임워크를 적용받아 한국 직발주 20ft/40ft 전용 컨테이너를 운용하거나 CA KOREA 벌크 백과 DAZZLE 소프트/부티크 라인을 결합한 믹스드 팔레트(Mixed Pallet) 풀링 주문을 실행할 수 있습니다."
+  },
+  "CosmoSeed Inc. maintains high-margin software, AI agent, and origin-verification IP integrity, while physical crop export, RaaS hardware brokerage, and trade financing clear cleanly through scarlet.ai and SISTAR Company KR": {
+    "ko": "CosmoSeed Inc.는 고마진 소프트웨어, AI 에이전트 및 원산지 검증 IP의 무결성을 유지하며, 실물 농산물 수출, RaaS 하드웨어 브로커리지 및 무역 금융 결제는 scarlet.ai 및 SISTAR Company KR를 통해 투명하고 명확하게 정산·처리됩니다."
+  },
+  "Physical commodity title, freight insurance, and customs brokerage reside inside Scarlet-AI and SISTAR Company KR (backed by PT. SISTAR Indonesia onshore import licenses), keeping CosmoSeed Inc. pure software/R&D.": {
+    "ko": "실물 원자재 소유권, 화물 보험 및 통관 대행은 Scarlet-AI와 씨스타컴퍼니 코리아(PT. SISTAR Indonesia의 현지 수입 라이선스 지원) 내부에서 소화되며, 이를 통해 CosmoSeed Inc.는 순수 소프트웨어/R&D 법인 구조를 유지합니다."
+  },
+  "Consolidated FCL export via SISTAR Company KR": {
+    "ko": "SISTAR Company KR를 통한 통합 FCL 수출"
+  },
+  "02. Cross-Border Export Channel via SISTAR Company KR & ASEAN Hubs": {
+    "ko": "02. SISTAR 한국 본사 및 아세안(ASEAN) 거점을 통한 크로스보더 수출 채널 구축"
+  },
+  "B2B supply margin cleared via scarlet.ai & SISTAR Company KR": {
+    "ko": "scarlet.ai 및 SISTAR Company KR를 통해 청산·정산되는 B2B 공급 마진"
+  },
+  "Open SISTAR Company KR Trade Portal ->": {
+    "ko": "SISTAR 한국 무역 포털 바로가기 ->"
+  },
+  "SISTAR Company KR The AI-Driven Platform Coordinating Korean Export Trade from Factory Floor to Global Door.": {
+    "ko": "SISTAR Company KR 제조 현장(Factory Floor)부터 글로벌 시장(Global Door)까지 한국의 수출 무역 전 과정을 총괄 조율하는 AI 기반 오케스트레이션 플랫폼."
+  },
+  "Serving as the primary Korean international trading and AI commerce headquarters of *SC (sistarcompany.com — Signal Star Universe), SISTAR Company KR unites SKU-level supply chain visibility, automated FTA customs compliance, multi-brand container consolidation, and K-SURE export trade finance on one autonomous operating system. Deliberately separated from heavy factory ownership, we scale category-leading Korean healthcare, pet nutrition, K-beauty, and ag-tech brands directly into our licensed onshore subsidiaries across 8 global hubs at t = 0.": {
+    "ko": "*SC(sistarcompany.com — Signal Star Universe)의 한국 글로벌 무역 및 AI 커머스 총괄 본부인 씨스타컴퍼니 코리아(SISTAR Company KR)는 SKU 단위 공급망 가시성, 자동화된 FTA 통관 컴플라이언스, 멀티 브랜드 컨테이너 통합(Consolidation), 그리고 K-SURE 수출무역금융을 단일 자율 운영체제 상에 결합합니다. 자본 집약적인 공장 직접 소유를 전략적으로 배제(Asset-light)하여, 한국을 선도하는 헬스케어, 펫 뉴트리션, K-뷰티 및 애그테크 브랜드를 8대 글로벌 거점 내 기확보된 라이선스 기반 온쇼어(Onshore) 현지 법인으로 t = 0 시점에 즉각 스케일업합니다."
+  },
+  "Modeled on next-generation US technology-driven global trade platforms and fortified by *SC's own licensed onshore import corporations in Southeast Asia, SISTAR Company KR eliminates fragmented freight forwarders, opaque sub-broker markups, and 90-day working-capital traps.": {
+    "ko": "미국 차세대 기술 기반 글로벌 무역 플랫폼 모델을 벤치마크하고 동남아시아 전역에 걸친 *SC 자체 인허가 온쇼어 수입 법인을 통해 견고히 뒷받침되는 씨스타컴퍼니 코리아는 파편화된 포워더, 불투명한 중개 수수료 마진, 90일 주기의 운전자본 고착 리스크를 원천적으로 제거합니다."
+  },
+  "For B2B principals and institutional investors, SISTAR Company KR is not a conceptual startup—it is the AI-upgraded Korean trading engine executing concrete container volume commitments, clinical hospital supply, and digital commerce clearing today:": {
+    "ko": "B2B 발주처 및 기관 투자자에게 씨스타컴퍼니 코리아는 개념 검증 단계의 스타트업이 아닙니다. 실물 컨테이너 볼륨 약정, 임상 병원 공급, 디지털 커머스 정산을 현재 실시간 집행 중인 AI 고도화 기반 한국형 무역 엔진입니다."
+  },
+  "SISTAR Company KR [SC.KR] Autonomous Platform": {
+    "ko": "SISTAR Company KR [SC.KR] 자율형 플랫폼"
+  },
+  "In South Korea, SISTAR Company KR operates as an asset-light AI international trading, third-party Korean brand origination, and K-SURE export BNPL headquarters. Alongside it, SISTAR BH Korea Co., Ltd. houses over 25 years of regulated IVD diagnostic, medical analyzer, USDA/AOAC food-safety, and KVGMP veterinary pharmaceutical manufacturing.": {
+    "ko": "한국에서 SISTAR Company KR는 에셋 라이트(Asset-Light) AI 국제무역, 한국 서드파티 브랜드 오리지네이션(발굴), K-SURE 수출 BNPL 본부 역할을 수행합니다. 이와 병행하여 SISTAR BH Korea Co., Ltd.는 25년 이상의 업력을 바탕으로 규제 승인 체외진단(IVD), 의료 분석 장비, USDA/AOAC 식품 안전 및 KVGMP 동물용 의약품 제조 인프라를 보유하고 있습니다."
+  },
+  "*SC unites both halves inside a cleanly partitioned holding structure. Our 24/7 unmanned Intelligence-Core (Overnight Data Factory, Company RAG, Qubit ERP, and SISTAR Studio) compresses repetitive back-office and marketing drag, while our established legal corporations—SISTAR Company KR, SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, and SISTAR Vietnam Inc.—convert digital demand signals into immediate, tariff-optimized physical deliveries.": {
+    "ko": "*SC는 명확히 분할된 지주 구조 내에서 이 두 축을 완벽히 결합합니다. 당사의 24/7 무인 Intelligence-Core(Overnight Data Factory, Company RAG, Qubit ERP, SISTAR Studio)는 반복적인 백오피스 및 마케팅 지연 요소를 압축하며, 이미 확립된 현지 법인 네트워크(SISTAR Company KR, SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, SISTAR Vietnam Inc.)는 디지털 수요 시그널을 관세 최적화가 적용된 즉각적인 물리적 납품으로 전환합니다."
+  },
+  "SISTAR Company KR executes asset-light AI global trade & K-SURE BNPL; SISTAR BH Korea Co., Ltd. operates regulated ISO 13485 / KVGMP manufacturing.": {
+    "ko": "(주)시스타코리아(SISTAR Company KR)는 에셋 라이트(Asset-Light) AI 글로벌 무역 및 K-SURE BNPL을 집행하며, (주)시스타비에이치코리아(SISTAR BH Korea Co., Ltd.)는 규제 기반 ISO 13485 / KVGMP 제조 설비를 총괄 운용함."
+  },
+  "Tier A (The 12 Master Blueprint Domains) publishes our institutional strategy, mathematical models (including the universal Cosmo Seed™ business-model framework), and cross-domain knowledge base. Tier B (4 Direct Operating Corporations) houses audited, jurisdiction-specific B2B trade, ISO/KVGMP manufacturing, and ASEAN MAH cold-chain fulfillment—led by SISTAR Company KR, SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, and SISTAR Vietnam Inc.": {
+    "ko": "Tier A(12대 마스터 블루프린트 도메인)는 기관급 전략, 수학적 모델(범용 Cosmo Seed™ 비즈니스 모델 프레임워크 포함) 및 크로스 도메인 지식 베이스를 공표합니다. Tier B(4대 직영 법인)는 SISTAR Company KR, SISTAR BH Korea Co., Ltd., PT. SISTAR Indonesia, SISTAR Vietnam Inc.를 필두로 감사 검증을 마친 관할권별 B2B 무역, ISO/KVGMP 인증 제조, 아세안(ASEAN) MAH 콜드체인 풀필먼트를 총괄·수행합니다."
+  },
+  "SISTAR CRM links every B2B account—across SISTAR Company KR, PT. SISTAR Indonesia, and SISTAR Vietnam Inc.—to serialized batch numbers, 16-item COA certificates, and FEFO shelf-life timers. When a hospital's OPTIBIO™ diagnostic cartridge stock or SISTAR MedIX therapeutic inventory crosses its reorder threshold, the system prepares a one-tap restock draft complete with accumulated cashback credits.": {
+    "ko": "SISTAR CRM은 SISTAR Company KR, PT. SISTAR Indonesia, SISTAR Vietnam Inc. 전역의 모든 B2B 계정을 직렬화된 배치(Batch) 번호, 16개 항목 COA(시험성적서), FEFO(선유효기간 선출고) 유통기한 타이머와 연동합니다. 특정 병원의 OPTIBIO™ 진단 카트리지 또는 SISTAR MedIX 전문 치료제 재고가 재발주 임계치에 도달하면, 누적된 캐시백 크레딧이 완벽히 반영된 원탭(One-Tap) 재발주 초안을 즉각 생성합니다."
+  },
+  "Launched *SC, SISTAR Company KR (AI Trade/BNPL), Qubit Algorithm™, Intelligence-Core, MedIX, sisPet portals & CosmoSeed Inc.": {
+    "ko": "*SC, SISTAR Company KR (AI 무역/BNPL), Qubit Algorithm™, Intelligence-Core, MedIX, sisPet 포털 및 CosmoSeed Inc. 출범."
+  },
+  "SISTAR Company KR (AI Trade/BNPL) & SISTAR BH Korea (IVD/GMP)": {
+    "ko": "SISTAR Company KR (AI 무역/BNPL) 및 SISTAR BH Korea (체외진단/GMP)"
+  },
+  "South Korea serves as the technological, clinical R&D, and export-finance origination engine of *SC. To maintain institutional balance-sheet clarity, SC Korea operates through two ring-fenced legal corporations: SISTAR Company KR (our asset-light AI international trading, multi-brand FCL consolidation, and K-SURE BNPL headquarters) and SISTAR BH Korea Co., Ltd. (our 25+ year ISO 13485 diagnostic and KVGMP veterinary pharmaceutical manufacturer).": {
+    "ko": "대한민국은 *SC의 기술, 임상 R&D 및 수출 금융 오리지네이션 엔진 역할을 수행합니다. 기관 차원의 대차대조표 투명성을 유지하기 위해, SC Korea는 리스크가 차단된(ring-fenced) 두 독립 법인을 통해 운영됩니다. 에셋 라이트(Asset-Light) AI 국제 무역, 멀티 브랜드 FCL 콘솔리데이션 및 K-SURE BNPL 본부인 SISTAR Company KR, 그리고 25년 이상의 업력을 보유한 ISO 13485 체외진단 및 KVGMP 동물용 의약품 제조사인 SISTAR BH Korea Co., Ltd.입니다."
+  },
+  "SISTAR Company KR (AI Trade) ↗": {
+    "ko": "SISTAR Company KR (AI 무역)"
+  },
+  "Open SISTAR Company KR ↗": {
+    "ko": "SISTAR Company KR 바로가기"
+  },
+  "AI Trade & K-SURE BNPL HQ (SISTAR Company KR) + 25-Yr IVD & KVGMP Mfg (SISTAR BH Korea).": {
+    "ko": "AI 무역 & K-SURE BNPL 본부 (SISTAR Company KR) + 25년 업력의 IVD 및 KVGMP 제조 거점 (SISTAR BH Korea)."
+  },
+  "SISTAR Company KR": {
+    "ko": "SISTAR Company KR"
+  },
+  "SISTAR Company KR FCL exports & hospital/dealer restock wallets.": {
+    "ko": "SISTAR Company KR FCL 수출 및 병원/딜러 재고 보충(Restock) 월렛."
+  },
+  "Operated physically by SISTAR Company KR in coordination with PT. SISTAR Indonesia, SISTAR Vietnam Inc., and our 8-country alliance network, AI Global Trade couples algorithmic dynamic pricing with 20+ years of verified customs execution—proven across 10-container zero-inventory Korean petfood volume deals, dual-shore ISO 13485 medical/IVD exports, and CosmoSeed Inc. sisFarm Verify specialty bio-commodity off-take.": {
+    "ko": "SISTAR Company KR가 PT. SISTAR Indonesia, SISTAR Vietnam Inc. 및 당사의 8개국 얼라이언스 네트워크와의 공조 하에 실물 운영하는 AI Global Trade는, 알고리즘 기반의 동적 가격 책정(Dynamic Pricing)과 20년 이상 검증된 통관 집행 역량을 결합합니다. 이는 10개 컨테이너 규모의 무재고(zero-inventory) 한국산 펫푸드 대량 거래, 양국 간(dual-shore) ISO 13485 의료/IVD 수출, 그리고 CosmoSeed Inc. sisFarm Verify 특화 바이오 원자재 오프테이크(off-take) 실적으로 입증되었습니다."
+  },
+  "Korea Trade HQ: SISTAR Company KR ↗": {
+    "ko": "한국 무역 본부: SISTAR Company KR"
+  },
+  "PT. SISTAR Indonesia MAH + SISTAR Company KR BNPL": {
+    "ko": "PT. SISTAR Indonesia 품목허가권(MAH) + SISTAR Company KR BNPL 파이낸싱"
+  },
+  "Proven daily across SISTAR Company KR, SISTAR BH Korea, and PT. SISTAR Indonesia, Qubit ERP and Knowledge Networks deploy natively over Google Workspace and tenant-isolated Supabase/local edge servers—giving SMEs and multi-country trading groups automated multi-jurisdiction accounting, permanent corporate memory, and modular monthly SaaS pricing.": {
+    "ko": "SISTAR Company KR, SISTAR BH Korea 및 PT. SISTAR Indonesia 전반에서 매일 그 실효성이 검증된 Qubit ERP와 지식 네트워크(Knowledge Networks)는 Google Workspace 및 테넌트 격리형 Supabase/로컬 엣지 서버 환경에 네이티브로 배포되어, SME 및 다국적 무역 그룹에 자동화된 복합 관할권 회계, 영구적 기업 메모리, 모듈형 월간 SaaS 요금 체계를 제공합니다."
+  },
+  "When cash trade finance is required alongside asset offsetting, our Korean trade desk (SISTAR Company KR) pairs K-SURE state-backed export credit insurance with regional B2B BNPL underwriters—supporting prompt B/L supplier liquidity while granting vetted overseas distributors in PT. SISTAR Indonesia, Vietnam, and global hubs 30-to-60-day working-capital breathing room.": {
+    "ko": "자산 상계와 병행하여 현금성 무역금융이 요구되는 경우, 한국 무역 데스크(SISTAR Company KR)는 K-SURE의 정부 공인 수출신용보험과 권역별 B2B BNPL 언더라이터를 결합합니다. 이를 통해 선적서류(B/L) 기반의 신속한 공급업체 유동성을 지원하는 동시에 PT. SISTAR Indonesia, 베트남 및 글로벌 거점의 검증된 해외 유통 파트너사에 30~60일의 운전자본 유예 기간을 제공합니다."
+  },
+  "Qualifies for RCEP & IK-CEPA preferential tariff routing via SISTAR Company KR": {
+    "ko": "SISTAR Company KR를 통한 RCEP 및 한-인도네시아 CEPA(IK-CEPA) 특혜 관세 라우팅 적격성 확보"
+  },
+  "Independent K-Beauty exporters frequently lose margin to expensive paid-influencer campaigns, LCL air-shipping costs, and 12-month destination cosmetic registration waits. Cleared through SISTAR Company KR and Scarlet-AI, Sismii (and partner Korean CGMP ODM lines) rides our existing mixed-container corridors, BPOM/MOH registration templates, and daily shoppable video engine:": {
+    "ko": "독립 K-뷰티 수출 기업들은 고비용 인플루언서 마케팅, 소화물(LCL) 항공 운송비, 12개월에 달하는 현지 화장품 등록 대기 시간으로 인해 지속적인 마진 잠식을 겪고 있습니다. SISTAR Company KR 및 Scarlet-AI를 통해 클리어링되는 Sismii(및 파트너 한국 CGMP ODM 라인)는 기구축된 혼적 컨테이너 물류 회랑, BPOM/MOH 인허가 등록 템플릿, 그리고 데일리 쇼퍼블 비디오 엔진 인프라를 전격 활용합니다:"
+  },
+  "K-Beauty Export Desk: SISTAR Company KR ↗": {
+    "ko": "K-뷰티 수출 데스크: SISTAR Company KR"
+  },
+  "Agricultural startups often suffer valuation compression when physical crop inventory and heavy equipment manufacturing weigh down their software balance sheet. CosmoSeed Inc. enforces a clean two-track split: the corporation retains software IP, multi-agent orchestration, sisFarm Verify SaaS/QR fees, and hardware-certification presets, while physical specialty produce exports (such as Yeongyang red pepper and Cheongdo crops) and Works with sisFarm RaaS/display brokerage clear through Scarlet-AI and SISTAR Company KR": {
+    "ko": "농업 스타트업은 물리적 농작물 재고와 중장비 제조 부가가치가 소프트웨어 대차대조표를 압박할 때 밸류에이션 하락을 겪곤 합니다. CosmoSeed Inc.는 엄격한 투트랙 분리를 실행합니다. 본 법인은 소프트웨어 IP, 멀티 에이전트 오케스트레이션, sisFarm Verify SaaS/QR 수수료, 하드웨어 인증 프리셋을 온전히 보유하며, 영양 고추 및 청도 특산물 등 물리적 고부가가치 농산물 수출과 Works with sisFarm RaaS/디스플레이 중개 정산은 Scarlet-AI 및 SISTAR Company KR를 통해 전담 처리됩니다."
+  },
+  "8-Hub Export Representation: Showcased via SISTAR Company KR, PT. SISTAR Indonesia, Vietnam & global Challengers.": {
+    "ko": "8대 거점 글로벌 수출 대행: SISTAR Company KR, PT. SISTAR Indonesia, 베트남 및 글로벌 Challengers 네트워크를 통해 제품 전개 및 쇼케이스 진행."
+  },
+  "05. SISTAR Company KR Export & K-SURE BNPL Multi-Brand Buyer Consolidation": {
+    "ko": "05. SISTAR Company KR 수출 및 K-SURE BNPL 멀티 브랜드 바이어 콘솔리데이션"
+  },
+  "Cross-border expansion should not require two years of solo regulatory waiting, speculative single-SKU container bets, or six-figure software integration bills. *SC Partnership provides structured commercial onboarding across six partner archetypes—connecting your capabilities directly to SISTAR Company KR (K-SURE BNPL & FCL consolidation), SISTAR BH Korea (ISO 13485 / KVGMP CDMO), PT. SISTAR Indonesia (5 CDOB cold hubs & MAH), SISTAR Vietnam, and CosmoSeed Inc.": {
+    "ko": "국경 간 확장은 2년간의 규제 인허가 대기, 단일 SKU 컨테이너에 대한 투기적 베팅, 막대한 소프트웨어 통합 비용을 수반해서는 안 됩니다. *SC 파트너십은 6대 파트너 아키타입에 최적화된 체계적 상업 온보딩을 제공하여, 귀사의 핵심 역량을 SISTAR Company KR(K-SURE BNPL 및 FCL 통합 선적), SISTAR BH Korea(ISO 13485 / KVGMP CDMO), PT. SISTAR Indonesia(5대 CDOB 콜드체인 허브 및 MAH), SISTAR Vietnam, CosmoSeed Inc.와 직접 결합합니다."
+  },
+  "We anchor digital agility in hard regulatory and manufacturing assets: 25+ years of Korean IVD/KVGMP manufacturing (SISTAR BH Korea & DFU Vietnam), 13+ years of Indonesian statutory MAH and 5-hub cold-chain operations (PT. SISTAR Indonesia), and asset-light Korean brand export consolidation (SISTAR Company KR).": {
+    "ko": "당사는 디지털 민첩성을 엄격한 규제 준수 및 제조 자산과 연계하여 실물 가치로 전환합니다: 25년 이상의 한국 체외진단(IVD)/KVGMP 제조 역량(SISTAR BH Korea 및 베트남 DFU), 13년 이상의 인도네시아 법정 품목허가권자(MAH) 지위 및 5개 거점 콜드체인 운영 실적(PT. SISTAR Indonesia), 그리고 에셋 라이트(asset-light) 구조의 한국 브랜드 수출 통합 물류(SISTAR Company KR)가 그 견고한 토대입니다."
+  },
+  "Serving as the primary Korean international trading and AI commerce headquarters of *SC (sistarcompany.com — Signal Star), SISTAR Company KR unites SKU-level supply chain visibility, automated FTA customs compliance, multi-brand container consolidation, and K-SURE export trade finance on one autonomous operating system. Deliberately separated from heavy factory ownership, we scale category-leading Korean healthcare, pet nutrition, K-beauty, and ag-tech brands directly into our licensed onshore subsidiaries across 8 global hubs at t = 0.": {
+    "ko": "*SC(sistarcompany.com — Signal Star)의 한국 글로벌 무역 및 AI 커머스 총괄 본부인 씨스타컴퍼니 코리아(SISTAR Company KR)는 SKU 단위 공급망 가시성, 자동화된 FTA 통관 컴플라이언스, 멀티 브랜드 컨테이너 통합(Consolidation), 그리고 K-SURE 수출무역금융을 단일 자율 운영체제 상에 결합합니다. 자본 집약적인 공장 직접 소유를 전략적으로 배제(Asset-light)하여, 한국을 선도하는 헬스케어, 펫 뉴트리션, K-뷰티 및 애그테크 브랜드를 8대 글로벌 거점 내 기확보된 라이선스 기반 온쇼어(Onshore) 현지 법인으로 t = 0 시점에 즉각 스케일업합니다."
+  },
+  "Consolidates seamlessly alongside Sismii and healthcare SKUs via SISTAR Company KR": {
+    "ko": "SISTAR Company KR 인프라를 통해 Sismii 및 전략 헬스케어 SKU와 매끄럽게 통합 선적(Consolidation) 실현"
+  },
+  "South Korea anchors three specialized *SC corporations: SISTAR Company KR (Physical Trade & K-SURE Finance), SISTAR BH Korea (25+ Yr ISO/KVGMP Manufacturing), and SISTAR Intelligence (Sovereign IT-AI R&D & Global SaaS Trade).": {
+    "ko": "대한민국 본사 거점([SC.KR])은 실물 무역·무역금융 전담 씨스타컴퍼니 코리아(SISTAR Company KR), 25년+ ISO/KVGMP 바이오 제조 전담 씨스타비에이치코리아(SISTAR BH Korea), 소버린 IT-AI 원천개발·글로벌 SaaS 국제교역 전담 씨스타 인텔리전스(SISTAR Intelligence)의 3대 전문 법인으로 운영됩니다.",
+    "id": "Korea Selatan menjadi jangkar bagi tiga korporasi spesialis *SC: SISTAR Company KR (Perdagangan Fisik & Pembiayaan K-SURE), SISTAR BH Korea (Manufaktur ISO/KVGMP 25+ Tahun), dan SISTAR Intelligence (R&D IT-AI Berdaulat & Perdagangan SaaS Global).",
+    "vi": "Trụ sở Hàn Quốc vận hành ba pháp nhân chuyên biệt của *SC: SISTAR Company KR (Thương mại hàng hóa & Tài trợ K-SURE), SISTAR BH Korea (Sản xuất ISO/KVGMP 25+ năm) và SISTAR Intelligence (R&D IT-AI chủ quyền & Thương mại SaaS toàn cầu).",
+    "zh-CN": "韩国总部基地由三大专职法人协同运作：SISTAR Company KR（实体跨境贸易与 K-SURE 金融）、SISTAR BH Korea（25 年+ ISO/KVGMP 生物诊断制造）以及 SISTAR Intelligence（主权 IT-AI 研发与全球 SaaS 贸易）。",
+    "ja": "韓国本社拠点は、実物貿易・K-SURE金融のSISTAR Company KR、25年超ISO/KVGMP製造のSISTAR BH Korea、ソブリンIT-AI研究開発・SaaS国際取引のSISTAR Intelligenceの3大専門法人で構成されています。"
+  },
+  "Tangible Barriers to Entry: TÜV ISO 13485 & KVGMP manufacturing (SISTAR BH Korea ↗), asset-light export clearing (SISTAR Company KR ↗), and 5-hub ASEAN cold-chain distribution (PT. SISTAR Indonesia ↗).": {
+    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Company KR), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia)."
+  },
+  "SISTAR Company KR (AI Trade)": {
+    "ko": "SISTAR Company KR (AI 무역)"
+  },
+  "Open SISTAR Company KR": {
+    "ko": "SISTAR Company KR 바로가기"
+  },
+  "Korea Trade HQ: SISTAR Company KR": {
+    "ko": "한국 무역 본부: SISTAR Company KR"
+  },
+  "K-Beauty Export Desk: SISTAR Company KR": {
+    "ko": "K-뷰티 수출 데스크: SISTAR Company KR"
+  },
+  "Tangible Barriers to Entry: TÜV ISO 13485 & KVGMP manufacturing (SISTAR BH Korea), asset-light export clearing (SISTAR Company KR), and 5-hub ASEAN cold-chain distribution (PT. SISTAR Indonesia).": {
+    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Company KR), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia)."
+  },
+  "*sc - sistar company": {
+    "ko": "*sc - sistar company",
+    "id": "*sc - sistar company",
+    "vi": "*sc - sistar company",
+    "zh-CN": "*sc - sistar company",
+    "ja": "*sc - sistar company"
+  },
+  "sistar company kr": {
+    "ko": "sistar company kr",
+    "id": "sistar company kr",
+    "vi": "sistar company kr",
+    "zh-CN": "sistar company kr",
+    "ja": "sistar company kr"
   }
 };

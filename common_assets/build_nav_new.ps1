@@ -28,7 +28,7 @@ function Format-MenuTitle($folderName, $prefixIcon) {
     if ($clean -eq "biz directory") { $clean = "biz-directory" }
     if ($clean -eq "sc") { $clean = "*sc" }
     # SC_CORP_LABELS_START
-    elseif ($clean -eq "sistar korea") { $clean = "sistar korea co. ltd." }
+    elseif ($clean -eq "sistar company kr") { $clean = "sistar company kr" }
     elseif ($clean -eq "sistar bh korea") { $clean = "sistar bh korea co. ltd." }
     elseif ($clean -eq "pt sistar indonesia") { $clean = "pt. sistar indonesia" }
     elseif ($clean -eq "sistar vietnam") { $clean = "sistar vietnam inc." }
@@ -64,7 +64,7 @@ foreach ($d in $orderedDomains) {
                 "01_sc"               { return "010" }
                 "02_sistar-intl"      { return "020" }
                 "03_intl-alliance"    { return "030" }
-                "sistar-korea"        { return "810" }
+                "sistar-company-kr"        { return "810" }
                 "sistar-bh-korea"     { return "820" }
                 "pt-sistar-indonesia" { return "830" }
                 "sistar-vietnam"      { return "840" }
@@ -85,7 +85,7 @@ foreach ($d in $orderedDomains) {
 
         if (($repoName -eq "sc-sistarcompany" -and $l2.Name -eq "challengers") -or ($repoName -eq "biz-galaxy" -and $l2.Name -match "biz-directory")) { $l2Title = Format-MenuTitle $l2.Name "" } else { $l2Title = Format-MenuTitle $l2.Name "\uD83D\uDD38" }
         # SC_CORP_EXT_START
-        if ($repoName -eq "sc-sistarcompany" -and $l2.Name -in @("sistar-korea", "sistar-bh-korea", "pt-sistar-indonesia", "sistar-vietnam")) {
+        if ($repoName -eq "sc-sistarcompany" -and $l2.Name -in @("sistar-company-kr", "sistar-bh-korea", "pt-sistar-indonesia", "sistar-vietnam")) {
             $corpEntry = @{
                 title = (Format-MenuTitle $l2.Name "\u25AB\uFE0F")
                 path  = $l2.Name

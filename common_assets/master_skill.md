@@ -44,11 +44,11 @@
 - Never generate or reuse repetitive concepts (e.g., repeating the same handshake, same generic server rack, or same port crane angle across pages).
 - Maintain `C:\projects\sc_web\_backups\tools\image_concept_registry.json` recording each image's SHA-256 hash, target page, and distinct visual subject so every page across the 20-stage upgrade owns unique visual storytelling.
 
-### 2.3 Watermark Pill-Badge Stamping (`*sc- sistar company`)
+### 2.3 Watermark Pill-Badge Stamping (`*sc - sistar company`)
 - Workflow for generated images:
   1. Generate realistic photographs -> User saves images into `Downloads`.
   2. Run `C:\projects\sc_web\_backups\tools\stamp_sc_watermark.ps1` to move/process images into the target page's `./storage/` folder.
-  3. The script automatically places a **dark slate-navy pill badge (`#0F172A`, rounded capsule) with crisp white `*sc- sistar company` text** directly over the bottom-right Gemini diamond watermark area, turning every generated asset into a clean official corporate press photograph.
+  3. The script automatically places a **dark slate-navy pill badge (`#0F172A`, rounded capsule) with crisp white `*sc - sistar company` text** directly over the bottom-right Gemini diamond watermark area, turning every generated asset into a clean official corporate press photograph.
 
 ---
 
@@ -123,6 +123,6 @@ After creating, renaming, or updating any folders/HTMLs across `sc_web`:
 ### 8.3 Authentic Brand Vault Priority, Watermark Pill Badge & Zero-Duplicate SHA-256 Rule
 1. **Official Brand Vault Priority:** When illustrating `biz-galaxy`, `scarlet-ai`, or `biz-hub` pages featuring *SC brands, always pull authentic product/package/field photography first from `C:\projects\sispet`, `C:\projects\sistar-medix`, `C:\projects\cosmoseed`, and standalone corporate portals before using general documentary imagery.
 2. **Anti-AI-Slop Documentary Standard:** All photographs must be bright, natural-daylight documentary, laboratory, manufacturing, clinical, or architectural photography (`>=28KB`, `>=600px` wide, landscape/studio aspect). Never use glowing AI brains, neon purple/cyan sci-fi graphics, or generic boardroom handshake stock photos.
-3. **Mandatory Watermark & Zero Duplicate Hashes:** Stamp every newly added local image in `./storage/` with the bottom-right navy pill badge (`*sc- sistar company` via `_backups\tools\stamp_sc_watermark.ps1`) and verify **0 duplicate SHA-256 image hashes** across all 12 public domains before pushing to GitHub.
+3. **Mandatory Watermark & Zero Duplicate Hashes:** Stamp every newly added local image in `./storage/` with the bottom-right navy pill badge (`*sc - sistar company` via `_backups\tools\stamp_sc_watermark.ps1`) and verify **0 duplicate SHA-256 image hashes** across all 12 public domains before pushing to GitHub.
 <!-- SC_SKILL_V7_VISUAL_QA_END -->
 - **Entity vs. Architecture Disambiguation (`SISTAR Intelligence` vs. `Intelligence-Core`):** Always distinguish **`SISTAR Intelligence`** (`https://intelligence.sistarcompany.com/`, Korean: `씨스타 인텔리전스`—always spelled `씨스타`, never `시스타`; the operating IT-AI & Sovereign SaaS Trade corporation evolved from Biondi's 5-year software heritage) from **`Intelligence-Core`** (`https://intelligence-core.sistarcompany.com/`; the Tier-A 24/7 autonomous engine room and technical architecture specification domain).
