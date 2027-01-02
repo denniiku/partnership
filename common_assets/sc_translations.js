@@ -14064,10 +14064,10 @@ window.SC_TRANSLATIONS = {
   },
   "For granular architectural specifications, market dislocation analysis, quantum entanglement triggers, and monetization models for each of our 15 Phase-I initiatives, please review the companion dossier: *SC Founder Projects (01–15) Investment Dossier →": {
     "ko": "15대 1단계(Phase-I) 이니셔티브 각각에 대한 상세 아키텍처 사양, 시장 괴리(market dislocation) 분석, 양자 얽힘 트리거 및 수익화 모델은 자매 문서인 [*SC Founder Projects (01–15) Investment Dossier →]를 참조하십시오.",
-    "id": "Untuk spesifikasi arsitektur yang mendalam, analisis dislokasi pasar, pemicu keterikatan kuantum (quantum entanglement triggers), dan model monetisasi bagi masing-masing dari 15 inisiatif Tahap-I kami, silakan pelajari dokumen pendamping: *SC Founder Projects (01–15) Investment Dossier →",
-    "vi": "Để xem thông số kỹ thuật kiến trúc chi tiết, phân tích biến động thị trường, cơ chế kích hoạt liên kết lượng tử và các mô hình thương mại hóa cho từng sáng kiến trong 15 sáng kiến Giai đoạn I (Phase-I), vui lòng xem tài liệu đính kèm: *SC Founder Projects (01–15) Investment Dossier →",
-    "zh-CN": "如需查阅我们 15 个一期（Phase-I）先导项目详尽的系统架构规范、市场错配（market dislocation）分析、量子纠缠触发机制及商业变现模型，请参阅配套文件：*SC Founder Projects (01–15) Investment Dossier →",
-    "ja": "フェーズ1（Phase-I）における15のイニシアチブそれぞれの詳細なアーキテクチャ仕様、市場ディスロケーション分析、量子もつれトリガー、および収益化モデルについては、付属ドキュメントをご覧ください：*SC Founder Projects (01–15) Investment Dossier →"
+    "id": "Untuk spesifikasi arsitektur yang mendalam, analisis dislokasi pasar, pemicu keterikatan kuantum (quantum entanglement triggers), dan model monetisasi bagi masing-masing dari 15 inisiatif Tahap-I kami, silakan pelajari dokumen pendamping: *SC Founder Projects (01–15) Investment Dossier",
+    "vi": "Để xem thông số kỹ thuật kiến trúc chi tiết, phân tích biến động thị trường, cơ chế kích hoạt liên kết lượng tử và các mô hình thương mại hóa cho từng sáng kiến trong 15 sáng kiến Giai đoạn I (Phase-I), vui lòng xem tài liệu đính kèm: *SC Founder Projects (01–15) Investment Dossier",
+    "zh-CN": "如需查阅我们 15 个一期（Phase-I）先导项目详尽的系统架构规范、市场错配（market dislocation）分析、量子纠缠触发机制及商业变现模型，请参阅配套文件：*SC Founder Projects (01–15) Investment Dossier",
+    "ja": "フェーズ1（Phase-I）における15のイニシアチブそれぞれの詳細なアーキテクチャ仕様、市場ディスロケーション分析、量子もつれトリガー、および収益化モデルについては、付属ドキュメントをご覧ください：*SC Founder Projects (01–15) Investment Dossier"
   },
   "Projects Engineered with *SC Identity Signatures. Powered by *SC AI Centers International. This document serves both as a standalone institutional investment dossier and as the official technical annex to the *SC Master Corporate Brochure . It details the fifteen foundational initiatives launched at *SC’s inception to construct our permanent AI, data, bio-veterinary, and cross-border trading infrastructure.": {
     "ko": "*SC 고유 아이덴티티 시그니처로 설계됨. *SC AI Centers International 기술 지원. 본 문서는 독립적인 기관 투자 유치 서류이자 *SC Master Corporate Brochure 의 공식 기술 부록 역할을 동시에 수행합니다. *SC 출범과 함께 영구적인 AI, 데이터, 동물 바이오, 크로스보더 무역 인프라를 구축하기 위해 착수된 15대 기반 이니셔티브를 상세히 기술합니다.",
@@ -20902,11 +20902,11 @@ window.SC_TRANSLATIONS = {
     "ja": "企業名"
   },
   "PARTNER PORTAL URL biz-galaxy.sistarcompany.com →": {
-    "ko": "파트너 포털 URL biz-galaxy.sistarcompany.com →",
-    "id": "URL PORTAL MITRA biz-galaxy.sistarcompany.com →",
-    "vi": "URL CỔNG THÔNG TIN ĐỐI TÁC biz-galaxy.sistarcompany.com →",
-    "zh-CN": "合作伙伴门户网站 URL biz-galaxy.sistarcompany.com →",
-    "ja": "パートナーポータルURL biz-galaxy.sistarcompany.com →"
+    "ko": "파트너 포털 URL biz-galaxy.sistarcompany.com",
+    "id": "URL PORTAL MITRA biz-galaxy.sistarcompany.com",
+    "vi": "URL CỔNG THÔNG TIN ĐỐI TÁC biz-galaxy.sistarcompany.com",
+    "zh-CN": "合作伙伴门户网站 URL biz-galaxy.sistarcompany.com",
+    "ja": "パートナーポータルURL biz-galaxy.sistarcompany.com"
   },
   "AI Intelligence Brief": {
     "ko": "AI 인텔리전스 브리핑",
@@ -23982,11 +23982,11 @@ window.SC_TRANSLATIONS = {
     "ja": "20年以上の国際事業開発（BD）経験 ＋ 独自ベクトルRAG"
   },
   "Open Companion Annex: 15 Founder Projects →": {
-    "ko": "부속 별첨 열기: 15개 파운더 프로젝트 →",
-    "id": "Buka Lampiran Pendamping: 15 Proyek Founder →",
-    "vi": "Mở Phụ lục Đồng hành: 15 Dự án Nhà sáng lập →",
-    "zh-CN": "打开随附附录：15 个创始人项目 →",
-    "ja": "付随別添資料を開く：15のファウンダー・プロジェクト →"
+    "ko": "부속 별첨 열기: 15개 파운더 프로젝트",
+    "id": "Buka Lampiran Pendamping: 15 Proyek Founder",
+    "vi": "Mở Phụ lục Đồng hành: 15 Dự án Nhà sáng lập",
+    "zh-CN": "打开随附附录：15 个创始人项目",
+    "ja": "付随別添資料を開く：15のファウンダー・プロジェクト"
   },
   "Annex: *SC 15 Founder Projects Dossier": {
     "ko": "별첨: *SC 15개 파운더 프로젝트 도시에(Dossier)",
@@ -23996,11 +23996,11 @@ window.SC_TRANSLATIONS = {
     "ja": "別添資料：*SC 15 ファウンダー・プロジェクト・ドシエ"
   },
   "*SC Founder Projects (01–15) Investment Dossier →": {
-    "ko": "*SC 파운더 프로젝트 (01–15) 투자 도시에 →",
-    "id": "Berkas Investasi Proyek Founder *SC (01–15) →",
-    "vi": "Hồ sơ Đầu tư Dự án Nhà sáng lập *SC (01–15) →",
-    "zh-CN": "*SC 创始人项目 (01–15) 投资档案 →",
-    "ja": "*SC ファウンダー・プロジェクト (01–15) 投資ドシエ →"
+    "ko": "*SC 파운더 프로젝트 (01–15) 투자 도시에",
+    "id": "Berkas Investasi Proyek Founder *SC (01–15)",
+    "vi": "Hồ sơ Đầu tư Dự án Nhà sáng lập *SC (01–15)",
+    "zh-CN": "*SC 创始人项目 (01–15) 投资档案",
+    "ja": "*SC ファウンダー・プロジェクト (01–15) 投資ドシエ"
   },
   "Print / Export 12-Page PDF": {
     "ko": "12페이지 PDF 인쇄 / 내보내기",
@@ -24402,11 +24402,11 @@ window.SC_TRANSLATIONS = {
     "ja": "FP-13 • AI 貿易国際"
   },
   "← View Master Corporate Brochure": {
-    "ko": "← 마스터 기업 브로슈어 보기",
-    "id": "← Lihat Brosur Korporat Utama",
-    "vi": "← Xem Tài liệu Giới thiệu Doanh nghiệp Tổng thể",
-    "zh-CN": "← 查看集团主册企业介绍",
-    "ja": "← マスター企業案内を閲覧"
+    "ko": "마스터 기업 브로슈어 보기",
+    "id": "Lihat Brosur Korporat Utama",
+    "vi": "Xem Tài liệu Giới thiệu Doanh nghiệp Tổng thể",
+    "zh-CN": "查看集团主册企业介绍",
+    "ja": "マスター企業案内を閲覧"
   },
   "Print / Export Dossier PDF": {
     "ko": "도시에(Dossier) PDF 인쇄 / 내보내기",
@@ -76647,10 +76647,10 @@ window.SC_TRANSLATIONS = {
     "ja": "Sakurai, J. J., & Napolitano, J. (2020). Modern Quantum Mechanics (3rd ed.). Cambridge University Press. （量子重ね合わせ、エンタングルメント、およびWKBトンネル効果形式への適用）."
   },
   "← Back to one spark infinite galaxifying Paper 01: Biz Quantum Mechanics Print / Save PDF": {
-    "ko": "← One Spark, Infinite Galaxifying 논문 01: 비즈니스 양자역학(Biz Quantum Mechanics)으로 돌아가기 인쇄 / PDF 저장"
+    "ko": "One Spark, Infinite Galaxifying 논문 01: 비즈니스 양자역학(Biz Quantum Mechanics)으로 돌아가기 인쇄 / PDF 저장"
   },
   "← Back to one spark infinite galaxifying": {
-    "ko": "← One Spark, Infinite Galaxifying으로 돌아가기"
+    "ko": "One Spark, Infinite Galaxifying으로 돌아가기"
   },
   "Paper 01: Biz Quantum Mechanics": {
     "ko": "논문 01: 비즈니스 양자역학(Biz Quantum Mechanics)",
@@ -77050,7 +77050,7 @@ window.SC_TRANSLATIONS = {
     "ja": "参考文献および書誌情報"
   },
   "← Back to one spark infinite galaxifying Paper 01: Biz Quantum Mechanics Paper 02: Qubit Deep Learning Mechanism Print / Save PDF": {
-    "ko": "← One Spark, Infinite Galaxifying으로 돌아가기 논문 01: 비즈니스 양자역학 논문 02: 큐비트 딥러닝 메커니즘 인쇄 / PDF 저장"
+    "ko": "One Spark, Infinite Galaxifying으로 돌아가기 논문 01: 비즈니스 양자역학 논문 02: 큐비트 딥러닝 메커니즘 인쇄 / PDF 저장"
   },
   "Paper 02: Qubit Deep Learning Mechanism": {
     "ko": "논문 02: 큐비트 딥러닝 메커니즘"
@@ -77277,11 +77277,11 @@ window.SC_TRANSLATIONS = {
     "ja": "Qubit Algorithm™は、量子力学の微視的物理法則をマクロレベルの企業プロジェクト管理およびグローバルコマースのワークフローへと昇華させた、世界初の運用型エンタープライズAIオペレーティングシステムです。線形な時間的遅延を t = 0 の同時決済へと置換し、データ駆動型の需要トンネリングによって資本障壁を突破、さらに分断された部門タスクをプロジェクト間のエンタングルメントシナジーへと統合することで、現代企業が直面する成長の停滞とコスト構造の限界を根本から打破します。"
   },
   "← Back to One Spark Infinite Galaxifying 03. Dual Engines Paper Print / Save PDF": {
-    "ko": "← One Spark Infinite Galaxifying 03. Dual Engines Paper로 돌아가기 (인쇄 / PDF 저장)"
+    "ko": "One Spark Infinite Galaxifying 03. Dual Engines Paper로 돌아가기 (인쇄 / PDF 저장)"
   },
   "← Back to One Spark Infinite Galaxifying": {
-    "ko": "← One Spark Infinite Galaxifying으로 돌아가기",
-    "ja": "← One Spark, Infinite Galaxifying へ戻る"
+    "ko": "One Spark Infinite Galaxifying으로 돌아가기",
+    "ja": "One Spark, Infinite Galaxifying へ戻る"
   },
   "PART I • QUBIT ALGORITHM™ MULTI-DIMENSIONAL FEATURES & ENTERPRISE BENEFITS": {
     "ko": "PART I • QUBIT ALGORITHM™ 다차원 핵심 기능 및 엔터프라이즈 효용",
@@ -77362,7 +77362,7 @@ window.SC_TRANSLATIONS = {
     "ja": "本研究では、機械学習、深層学習、ファインチューニング技術の完全なタクソノミーを確立し、Qubit Algorithm™ を商用エンタープライズ・ソフトウェア・アプリケーションとして具現化するために不可欠な5段階の統合メカニズムを形式化した。アーキテクチャ上の責務を厳格に分離し――変動性の高いファクトをHybrid RAGへルーティングし、動的重みおよび相関学習をMTL（GradNorm + TAG）およびML（QUBO/DSM）に委譲し、LoRA Fine-Tuningを決定的JSONスキーマロッキングとローカルエッジ蒸留に特化させることで――エンジニアリングチームはハルシネーション（幻覚）や知識の陳腐化を排除し、相互にもつれ合う（entangled）数十件のプロジェクトをリアルタイムに統律する本番運用アプリケーションのデプロイを可能にする。"
   },
   "← Back to One Spark Infinite Galaxifying 04. Multi-Project Value Realization 06. QubitOS Core Engine → Print / Save PDF": {
-    "ko": "← One Spark Infinite Galaxifying으로 돌아가기 04. 다중 프로젝트 가치 실현 06. QubitOS Core Engine → 인쇄 / PDF 저장"
+    "ko": "One Spark Infinite Galaxifying으로 돌아가기 04. 다중 프로젝트 가치 실현 06. QubitOS Core Engine → 인쇄 / PDF 저장"
   },
   "04. Multi-Project Value Realization": {
     "ko": "04. 다중 프로젝트 가치 실현",
@@ -77626,14 +77626,14 @@ window.SC_TRANSLATIONS = {
     "ja": "Executive Quantum Dashboardは、稼働中の全プロジェクトに対するC-level（経営陣向け）の可視性を提供し、タスクパラメータ重み（%）、プロジェクト間相関（%）、およびSpark Amplification Leverageをリアルタイムで追跡します："
   },
   "← Back to cosmo seed biz models Open Paper: Qubit Deep Learning Mechanism → Print / Save PDF": {
-    "ko": "← cosmo seed 비즈니스 모델로 돌아가기 | 논문 열람: Qubit Deep Learning Mechanism → | 인쇄 / PDF 저장"
+    "ko": "cosmo seed 비즈니스 모델로 돌아가기 | 논문 열람: Qubit Deep Learning Mechanism → | 인쇄 / PDF 저장"
   },
   "← Back to cosmo seed biz models": {
-    "ko": "← cosmo seed 비즈니스 모델로 돌아가기",
-    "ja": "← cosmo seed biz models へ戻る"
+    "ko": "cosmo seed 비즈니스 모델로 돌아가기",
+    "ja": "cosmo seed biz models へ戻る"
   },
   "Open Paper: Qubit Deep Learning Mechanism →": {
-    "ko": "논문 열람: Qubit Deep Learning Mechanism →"
+    "ko": "논문 열람: Qubit Deep Learning Mechanism"
   },
   "CHAPTER 1 • COSMO SEED™ BUSINESS MODEL GENERATION & GOVERNANCE": {
     "ko": "제1장 • COSMO SEED™ 비즈니스 모델 생성 및 거버넌스",
@@ -78125,15 +78125,15 @@ window.SC_TRANSLATIONS = {
     "ja": "外部SaaS/MCPのレベニューシェアを拡大し、CAC回収期間 < 0.5ヶ月を実証、デフォルト率0%の元帳を梃子に機関投資家向けシリーズ調達バリュエーションを確定・ロック。"
   },
   "← Back to cosmo seed biz models 01. Cross-Projects Management Open Paper: Qubit Algorithm Dual Engines → Print / Save PDF": {
-    "ko": "← cosmo seed biz models 01로 돌아가기. 크로스 프로젝트 매니지먼트 논문 열람: Qubit Algorithm Dual Engines → 인쇄 / PDF 저장"
+    "ko": "cosmo seed biz models 01로 돌아가기. 크로스 프로젝트 매니지먼트 논문 열람: Qubit Algorithm Dual Engines → 인쇄 / PDF 저장"
   },
   "01. Cross-Projects Management": {
     "ko": "01. 크로스 프로젝트 매니지먼트",
     "ja": "01. クロスプロジェクト・マネジメント"
   },
   "Open Paper: Qubit Algorithm Dual Engines →": {
-    "ko": "논문 열람: Qubit Algorithm Dual Engines →",
-    "ja": "公開論文：Qubit Algorithm デュアルエンジン →"
+    "ko": "논문 열람: Qubit Algorithm Dual Engines",
+    "ja": "公開論文：Qubit Algorithm デュアルエンジン"
   },
   "EXECUTIVE BUSINESS REPORT • COSMO SEED™ & QUBIT ALGORITHM™ MASTER DOSSIER": {
     "ko": "경영진 비즈니스 리포트 • COSMO SEED™ & QUBIT ALGORITHM™ 마스터 도시에",
@@ -78919,7 +78919,7 @@ window.SC_TRANSLATIONS = {
     "ja": "COSMO SEED™ Biz Modelsは、Qubit Algorithm™の数理的エネルギーを現実世界のトップラインおよびボトムライン利益へと転換する完全統合型コマーシャルアーキテクチャである。5つの自律エンジンの「無限シナジーループ（Infinite Synergetic Loop）」と、24時間365日稼働のローカル・クラウドハイブリッドAIスタック（AMD Ryzen 9 64GB RAM + Ollama + Gemini + Firebase）により、企業は「在庫」「先行投下資本」「固定人件費」という3つの足枷から脱却し、「ワンマン・ユニコーン（One-Man Unicorn）」の次世代オペレーション標準を具現化する。"
   },
   "← Back to Cosmo Seed Biz Models 03. Ideal Project Composing Print / Save PDF": {
-    "ko": "← Cosmo Seed 비즈니스 모델로 돌아가기 03. 이상적 프로젝트 구성 인쇄 / PDF 저장"
+    "ko": "Cosmo Seed 비즈니스 모델로 돌아가기 03. 이상적 프로젝트 구성 인쇄 / PDF 저장"
   },
   "03. Ideal Project Composing": {
     "ko": "03. 이상적 프로젝트 구성"
@@ -79292,7 +79292,7 @@ window.SC_TRANSLATIONS = {
     "ja": "純手数料マージン（Net Fee Margin）"
   },
   "← View Master Corporate Brochure Print / Export Dossier PDF": {
-    "ko": "← 마스터 기업 브로슈어 보기 인쇄 / 도시에(Dossier) PDF 내보내기"
+    "ko": "마스터 기업 브로슈어 보기 인쇄 / 도시에(Dossier) PDF 내보내기"
   },
   "EXPONENTIAL GALAXIFYING VELOCITY: 1 NEW TURNKEY VIP PARTNER VENTURE DEPLOYED EVERY 24 HOURS WITH BUILT-IN AI MEDIA": {
     "ko": "지수함수적 은하화 속도: AI 미디어가 내장된 신규 턴키 VIP 파트너 벤처를 24시간마다 1건씩 실전 배포",
@@ -80136,7 +80136,7 @@ window.SC_TRANSLATIONS = {
     "ko": "*SC Challengers 생태계의 전문화된 서브 포털을 확인하십시오. 각 모듈에는 전용 온보딩 체크리스트, 팀 프로필, 운영 태스크 정의 및 조직 문화 헌장이 수록되어 있습니다."
   },
   "Explore On-Boarding Protocol →": {
-    "ko": "온보딩 프로토콜 살펴보기 →"
+    "ko": "온보딩 프로토콜 살펴보기"
   },
   "CHAPTER 06 • GOVERNANCE & SYNERGY INTEGRATION IN THE SIGNAL STAR UNIVERSE": {
     "ko": "제06장 • SIGNAL STAR 유니버스 거버넌스 및 시너지 통합"
@@ -82395,7 +82395,7 @@ window.SC_TRANSLATIONS = {
     "ko": "글로벌 배포: 8대 거점"
   },
   "Download PDF Open Web Brochure →": {
-    "ko": "PDF 브로슈어 다운로드 웹 브로슈어 열기 →"
+    "ko": "PDF 브로슈어 다운로드 웹 브로슈어 열기"
   },
   "+ add to biz-directory": {
     "ko": "+ 비즈니스 디렉터리 추가",
@@ -94819,8 +94819,8 @@ window.SC_TRANSLATIONS = {
     "ja": "要旨"
   },
   "← Back to Cosmo Seed Biz Models": {
-    "ko": "← cosmo seed 비즈니스 모델로 돌아가기",
-    "ja": "← Cosmo Seed™事業モデルへ戻る"
+    "ko": "cosmo seed 비즈니스 모델로 돌아가기",
+    "ja": "Cosmo Seed™事業モデルへ戻る"
   },
   "ENGINE 01 • QUBIT FACTORY™": {
     "ko": "엔진 01: Qubit Factory™",
@@ -94878,7 +94878,7 @@ window.SC_TRANSLATIONS = {
     "ko": "03. 아이디어뱅크"
   },
   "Explore On-Boarding Protocol": {
-    "ko": "온보딩 프로토콜 살펴보기 →",
+    "ko": "온보딩 프로토콜 살펴보기",
     "ja": "オンボーディング・プロトコルの精査"
   },
   "Where CosineSim computes the high-dimensional cosine proximity in Supabase pgvector (≥ 0.88 threshold), CitationMatch verifies strict substring attribution against verified source files, and TemporalWeight penalizes market data older than 24 hours (&alpha;=0.45, &beta;=0.40, &gamma;=0.15).": {
@@ -94933,8 +94933,8 @@ window.SC_TRANSLATIONS = {
     "ja": "モノグラフシリーズ 07"
   },
   "07. AI Learning Pipeline →": {
-    "ko": "07. AI 학습 파이프라인 →",
-    "ja": "07. AI学習パイプライン →"
+    "ko": "07. AI 학습 파이프라인",
+    "ja": "07. AI学習パイプライン"
   },
   "Open Paper 07: AI Learning Pipeline ->": {
     "ko": "논문 07 열기: AI 학습 파이프라인 ->"
@@ -95207,8 +95207,8 @@ window.SC_TRANSLATIONS = {
     "ja": "ペーパー05を開く: 業務手順AI（Work Procedures AI） ->"
   },
   "← Back to COSMO SEED Biz Models": {
-    "ko": "← COSMO SEED 비즈니스 모델로 돌아가기",
-    "ja": "← COSMO SEED Biz Modelsへ戻る"
+    "ko": "COSMO SEED 비즈니스 모델로 돌아가기",
+    "ja": "COSMO SEED Biz Modelsへ戻る"
   },
   "Work Procedures AI: End-to-End Algorithmic Flow & Live Multi-Project Execution Simulation": {
     "ko": "AI 업무 실행 절차 (Work Procedures AI): Qubit Algorithm™ 엔드투엔드 알고리즘 작동 흐름도 및 단계별 실시간 시뮬레이션",
@@ -95424,7 +95424,7 @@ window.SC_TRANSLATIONS = {
   },
   "▪ web builder →": {
     "ko": "웹 빌더",
-    "ja": "▪ Webビルダー →"
+    "ja": "▪ Webビルダー"
   },
   "FRICTION 01 • TEMPORAL LAG": {
     "ko": "마찰 요인 01 • 시간적 지연",
@@ -95659,7 +95659,7 @@ window.SC_TRANSLATIONS = {
     "ja": "AIパラダイム"
   },
   "06. QubitOS Core Engine →": {
-    "ko": "06. QubitOS 코어 엔진 →"
+    "ko": "06. QubitOS 코어 엔진"
   },
   "ML 1 & ML 2 • SUPERVISED & UNSUPERVISED LEARNING": {
     "ko": "ML 1 & ML 2 • 지도학습 및 비지도학습",
@@ -95682,8 +95682,8 @@ window.SC_TRANSLATIONS = {
     "ja": "確定的エンタープライズ実行を実現する4大コアファインチューニング技術"
   },
   "← 05. Tri-Layer AI Architecture": {
-    "ko": "← 05. 3계층 AI 아키텍처",
-    "ja": "← 05. 3層AIアーキテクチャ"
+    "ko": "05. 3계층 AI 아키텍처",
+    "ja": "05. 3層AIアーキテクチャ"
   },
   "ACADEMIC SOFTWARE SPECIFICATION • QUBITOS CORE ENGINE": {
     "ko": "학술 소프트웨어 명세서 • QubitOS 코어 엔진",
@@ -95742,8 +95742,8 @@ window.SC_TRANSLATIONS = {
     "ja": "05. 3層AIアーキテクチャ"
   },
   "← 06. QubitOS Core Engine": {
-    "ko": "← 06. QubitOS 코어 엔진",
-    "ja": "← 06. QubitOSコアエンジン"
+    "ko": "06. QubitOS 코어 엔진",
+    "ja": "06. QubitOSコアエンジン"
   },
   "SECTION 01 / 03": {
     "ko": "섹션 01 / 03",
@@ -95807,7 +95807,7 @@ window.SC_TRANSLATIONS = {
     "ko": "5. AI 리스크 관리 센터"
   },
   "Open Paper: deep learning mechanism →": {
-    "ko": "논문 열람: 딥러닝 메커니즘 →"
+    "ko": "논문 열람: 딥러닝 메커니즘"
   },
   "STAGE 1 & 2 • SEED QUANTIFICATION & MODULE BINDING": {
     "ko": "STAGE 1 & 2 • 시드 정량화 및 모듈 바인딩",
@@ -96283,8 +96283,8 @@ window.SC_TRANSLATIONS = {
     "ja": "*SC Intelligence-Core 自律型アーキテクチャ"
   },
   "← Back to Intelligence-Core": {
-    "ko": "← Intelligence-Core로 돌아가기",
-    "ja": "← Intelligence-Coreへ戻る"
+    "ko": "Intelligence-Core로 돌아가기",
+    "ja": "Intelligence-Coreへ戻る"
   },
   "01 • WHAT IT IS (CORE DEFINITION)": {
     "ko": "01 • WHAT IT IS (핵심 정의)",
@@ -96479,12 +96479,12 @@ window.SC_TRANSLATIONS = {
     "ja": "ロールベースのアクセス制御（RBAC）を備えた、厳格なプライベート・ベクター・ヴォールト隔離（Supabase pgvector / プライベートクラウド）。"
   },
   "← Pillar 01: Data Intelligence": {
-    "ko": "← Pillar 01: 데이터 인텔리전스",
-    "ja": "← ピラー 01: データ・インテリジェンス"
+    "ko": "Pillar 01: 데이터 인텔리전스",
+    "ja": "ピラー 01: データ・インテリジェンス"
   },
   "Pillar 03: Biz Intelligence →": {
-    "ko": "Pillar 03: 비즈니스 인텔리전스 →",
-    "ja": "ピラー 03: ビジネス・インテリジェンス →"
+    "ko": "Pillar 03: 비즈니스 인텔리전스",
+    "ja": "ピラー 03: ビジネス・インテリジェンス"
   },
   "PILLAR 02 • COGNITIVE CORE & ENTERPRISE MEMORY": {
     "ko": "PILLAR 02 • 인지 코어 & 엔터프라이즈 메모리",
@@ -96819,8 +96819,8 @@ window.SC_TRANSLATIONS = {
     "ja": "確定論的タスクモジュール追跡と、毎月25日に自動執行される月次決済・精算。"
   },
   "Pillar 04: Commerce & Trade Engine →": {
-    "ko": "Pillar 04: 커머스 & 트레이드 엔진 →",
-    "ja": "ピラー 04：コマース＆トレードエンジン →"
+    "ko": "Pillar 04: 커머스 & 트레이드 엔진",
+    "ja": "ピラー 04：コマース＆トレードエンジン"
   },
   "PILLAR 03 • AUTONOMOUS BACK-OFFICE & GOVERNANCE": {
     "ko": "PILLAR 03 • 자율 백오피스 및 거버넌스",
@@ -97388,8 +97388,8 @@ window.SC_TRANSLATIONS = {
     "ja": "インタラクティブなAI Delights、ゲーミフィケーション型リバースオークション、ショッパブル動画ストリーミング、そして24時間365日稼働の自律型セールスクローザー。"
   },
   "← Pillar 04: Commerce & Trade Engine": {
-    "ko": "← Pillar 04: 커머스 & 무역 엔진",
-    "ja": "← Pillar 04: コマース＆トレードエンジン"
+    "ko": "Pillar 04: 커머스 & 무역 엔진",
+    "ja": "Pillar 04: コマース＆トレードエンジン"
   },
   "PILLAR 05 • AUTONOMOUS BUILDER & VIBE WORKING FORGE": {
     "ko": "PILLAR 05 • 자율 빌더 & 바이브 워킹 포지(VIBE WORKING FORGE)",
@@ -97754,13 +97754,13 @@ window.SC_TRANSLATIONS = {
     "ja": "運用の実証と戦略的インパクト"
   },
   "← Layer 2: Qubit Algorithm™": {
-    "ko": "← 레이어 2: Qubit Algorithm™"
+    "ko": "레이어 2: Qubit Algorithm™"
   },
   "Layer 4A: Scarlet-AI →": {
-    "ko": "레이어 4A: Scarlet-AI →"
+    "ko": "레이어 4A: Scarlet-AI"
   },
   "Layer 4B: Qubit-Biz →": {
-    "ko": "레이어 4B: Qubit-Biz →"
+    "ko": "레이어 4B: Qubit-Biz"
   },
   "ENTERPRISE BRAIN & AUTONOMOUS OS • *SC INTELLIGENCE-CORE": {
     "ko": "엔터프라이즈 브레인 및 자율형 OS • *SC INTELLIGENCE-CORE",
@@ -97831,52 +97831,52 @@ window.SC_TRANSLATIONS = {
     "ja": "インテリジェンス・コアエンジンモジュールへのダイレクトアクセス（L2仕様）"
   },
   "▪ biz intelligence →": {
-    "ko": "▪ 비즈니스 인텔리전스 →",
-    "ja": "▪ ビジネスインテリジェンス →"
+    "ko": "▪ 비즈니스 인텔리전스",
+    "ja": "▪ ビジネスインテリジェンス"
   },
   "▪ ai commerce →": {
-    "ko": "▪ AI 커머스 →",
-    "ja": "▪ AIコマース →"
+    "ko": "▪ AI 커머스",
+    "ja": "▪ AIコマース"
   },
   "▪ ai trade intl →": {
-    "ko": "▪ AI 글로벌 무역 →",
-    "ja": "▪ AI国際貿易 →"
+    "ko": "▪ AI 글로벌 무역",
+    "ja": "▪ AI国際貿易"
   },
   "▪ physical ai robotics →": {
-    "ko": "▪ 피지컬 AI 로보틱스 →",
-    "ja": "▪ フィジカルAIロボティクス →"
+    "ko": "▪ 피지컬 AI 로보틱스",
+    "ja": "▪ フィジカルAIロボティクス"
   },
   "▪ agent builder →": {
-    "ko": "▪ 에이전트 빌더 →",
-    "ja": "▪ エージェントビルダー →"
+    "ko": "▪ 에이전트 빌더",
+    "ja": "▪ エージェントビルダー"
   },
   "▪ work automation →": {
-    "ko": "▪ 업무 자동화 →",
-    "ja": "▪ 業務自動化（ワークオートメーション） →"
+    "ko": "▪ 업무 자동화",
+    "ja": "▪ 業務自動化（ワークオートメーション）"
   },
   "▪ exo brain →": {
-    "ko": "▪ 엑소 브레인(Exo Brain) →",
-    "ja": "▪ Exo-Brain →"
+    "ko": "▪ 엑소 브레인(Exo Brain)",
+    "ja": "▪ Exo-Brain"
   },
   "▪ data factory →": {
-    "ko": "▪ 데이터 팩토리 →",
-    "ja": "▪ データファクトリー →"
+    "ko": "▪ 데이터 팩토리",
+    "ja": "▪ データファクトリー"
   },
   "▪ money making designs →": {
-    "ko": "▪ 수익 창출형 디자인 →",
-    "ja": "▪ 収益創出型デザイン（マネタイゼーションデザイン） →"
+    "ko": "▪ 수익 창출형 디자인",
+    "ja": "▪ 収益創出型デザイン（マネタイゼーションデザイン）"
   },
   "▪ brand new online delights →": {
-    "ko": "▪ 혁신적 온라인 고객 경험(Online Delights) →",
-    "ja": "▪ 次世代オンライン体験（デライト） →"
+    "ko": "▪ 혁신적 온라인 고객 경험(Online Delights)",
+    "ja": "▪ 次世代オンライン体験（デライト）"
   },
   "▪ brand new ai delights →": {
-    "ko": "▪ 차세대 AI 고객 경험(AI Delights) →",
-    "ja": "▪ 次世代AI体験（デライト） →"
+    "ko": "▪ 차세대 AI 고객 경험(AI Delights)",
+    "ja": "▪ 次世代AI体験（デライト）"
   },
   "▪ browser works →": {
-    "ko": "▪ 브라우저 웍스(Browser Works) →",
-    "ja": "▪ ブラウザワークス（自律ブラウザ実行） →"
+    "ko": "▪ 브라우저 웍스(Browser Works)",
+    "ja": "▪ ブラウザワークス（自律ブラウザ実行）"
   },
   "SECTION 04 • DOGFOODING PROOF OF EXECUTION & DUAL REVENUE MODEL": {
     "ko": "SECTION 04 • 도그푸딩(Dogfooding) 실행 검증 및 듀얼 수익 모델",
@@ -97895,7 +97895,7 @@ window.SC_TRANSLATIONS = {
     "ja": "トラック 02 • 外部向けB2B SaaSおよびAPI通行料モデル（QUBIT-BIZソリューション・トラック）"
   },
   "← Pillar 03: Biz Intelligence": {
-    "ko": "Pillar 03: 비즈니스 인텔리전스 →"
+    "ko": "Pillar 03: 비즈니스 인텔리전스"
   },
   "ENGINE A: NOTEBOOKLM": {
     "ko": "엔진 A • NOTEBOOKLM"
@@ -98566,7 +98566,7 @@ window.SC_TRANSLATIONS = {
     "ja": "Shopee（ID / VN / SG）"
   },
   "Pillar 02: Exo-Brain & RAG →": {
-    "ko": "필라 02: 엑소-브레인 및 RAG →"
+    "ko": "필라 02: 엑소-브레인 및 RAG"
   },
   "PILLAR 01 • SENSE & MARKET RADAR": {
     "ko": "필라 01 • 센스 및 마켓 레이더"
@@ -98587,8 +98587,8 @@ window.SC_TRANSLATIONS = {
     "ja": "部門マトリクス 05-08"
   },
   "← Pillar 02: Exo-Brain & RAG": {
-    "ko": "← 필러 02: 엑소-브레인(Exo-Brain) & RAG",
-    "ja": "← ピラー 02：Exo-Brain & RAG"
+    "ko": "필러 02: 엑소-브레인(Exo-Brain) & RAG",
+    "ja": "ピラー 02：Exo-Brain & RAG"
   },
   "PILLAR 03 / 05": {
     "ko": "필러 03 / 05",
@@ -98610,7 +98610,7 @@ window.SC_TRANSLATIONS = {
     "ko": "\\mathcal{D}(t) = \\mathcal{D}_0 \\cdot e^{-\\lambda \\cdot N_{\\text{pos}}(t)} \\quad \\text{여기서} \\quad \\lambda = \\frac{\\gamma_{\\text{split}} \\cdot \\text{AOV}}{\\text{COGS}_{\\text{batch}}}"
   },
   "Pillar 05: Agent & Creation Forge →": {
-    "ko": "필러 05: 에이전트 & 크리에이션 포지(Creation Forge) →"
+    "ko": "필러 05: 에이전트 & 크리에이션 포지(Creation Forge)"
   },
   "PILLAR 04 / 05": {
     "ko": "필러 04 / 05"
@@ -100968,8 +100968,8 @@ window.SC_TRANSLATIONS = {
     "ja": "PDFダウンロード"
   },
   "Open Web Brochure →": {
-    "ko": "웹 브로슈어 열람 →",
-    "ja": "Webブローシャーを開く →"
+    "ko": "웹 브로슈어 열람",
+    "ja": "Webブローシャーを開く"
   },
   "▫️ sc master brochure _ver03 ▫️ sc founder projects": {
     "ko": "▫️ SC 마스터 브로슈어 _ver03 ▫️ SC 파운더 프로젝트"
@@ -104929,14 +104929,14 @@ window.SC_TRANSLATIONS = {
     "ja": "マージンを毀損するネガティブ・トランスファー（TAG ≤ 0）や、規制・決済基準に抵触する取引は、実行前にAIリスクマネジメントセンターにより自動的にゼロへと対消滅され、デフォルト率0％の安定成長を担保する。"
   },
   "Explore Qubit Engine Architecture →": {
-    "ko": "Qubit 엔진 아키텍처 살펴보기 →",
-    "kr": "Qubit 엔진 아키텍처 살펴보기 →",
-    "ja": "Qubit Engineアーキテクチャを探索する →"
+    "ko": "Qubit 엔진 아키텍처 살펴보기",
+    "kr": "Qubit 엔진 아키텍처 살펴보기",
+    "ja": "Qubit Engineアーキテクチャを探索する"
   },
   "Launch Your Spark with *SC →": {
-    "ko": "*SC와 함께 당신의 스파크를 점화하세요 →",
-    "kr": "*SC와 함께 당신의 스파크를 점화하세요 →",
-    "ja": "*SCとともにSparkを起動する →"
+    "ko": "*SC와 함께 당신의 스파크를 점화하세요",
+    "kr": "*SC와 함께 당신의 스파크를 점화하세요",
+    "ja": "*SCとともにSparkを起動する"
   },
   "QUBIT ALGORITHM™ > ONE SPARK, INFINITE GALAXIFYING > COMMERCIAL QUBITOS™": {
     "ko": "QUBIT ALGORITHM™ > ONE SPARK, INFINITE GALAXIFYING > COMMERCIAL QUBITOS™",
@@ -105318,12 +105318,12 @@ window.SC_TRANSLATIONS = {
     "ja": "3. Qubit Algorithm™：量子インスパイアード・ビジネスアーキテクチャによる摩擦の極小化・排除"
   },
   "← Prev: AI Learning Pipeline": {
-    "ko": "← 이전: AI 학습 파이프라인",
-    "ja": "← 前へ：AIラーニング・パイプライン"
+    "ko": "이전: AI 학습 파이프라인",
+    "ja": "前へ：AIラーニング・パイプライン"
   },
   "Next: Commercial QubitOS →": {
-    "ko": "다음: 상용 QubitOS →",
-    "ja": "次へ：コマーシャル QubitOS →"
+    "ko": "다음: 상용 QubitOS",
+    "ja": "次へ：コマーシャル QubitOS"
   },
   "CHAPTER 08 • SOLVE CHALLENGES": {
     "ko": "CHAPTER 08 • 도전 과제의 해결",
@@ -105390,8 +105390,8 @@ window.SC_TRANSLATIONS = {
     "ja": "ワンマンユニコーンを統括するコマンドセンター"
   },
   "← Prev: Solve Challenges": {
-    "ko": "← 이전: 과제 해결",
-    "ja": "← 前へ：課題解決へのアプローチ"
+    "ko": "이전: 과제 해결",
+    "ja": "前へ：課題解決へのアプローチ"
   },
   "CHAPTER 09 • COMMERCIAL QUBITOS™": {
     "ko": "챕터 09 • 상용 QUBITOS™"
@@ -105529,12 +105529,12 @@ window.SC_TRANSLATIONS = {
     "ja": "除外事項：データベーススキーマ操作（DATA_CENTER）およびビジュアルワークフロー構築（AUTO_CENTER）は対象外。"
   },
   "← Back to SISTAR AI Centers": {
-    "ko": "← SISTAR AI Centers로 돌아가기",
-    "ja": "← SISTAR AI Centersへ戻る"
+    "ko": "SISTAR AI Centers로 돌아가기",
+    "ja": "SISTAR AI Centersへ戻る"
   },
   "Next Center →": {
-    "ko": "다음 센터로 이동 →",
-    "ja": "次のCenterへ →"
+    "ko": "다음 센터로 이동",
+    "ja": "次のCenterへ"
   },
   "LEVEL 3 • CMD_CENTER & TEAM AI": {
     "ko": "LEVEL 3 • CMD_CENTER 및 TEAM AI"
@@ -105612,8 +105612,8 @@ window.SC_TRANSLATIONS = {
     "ja": "分析における絶対的な整合性を維持するため、Analysis Centerは厳格にコンパートメント化（区分化）されています。当センターは未加工の企業データの蓄積・クレンジング・保守を行いません（これらはDATA_CENTER専管）。また、日常的な会計帳簿の管理、日々のキャッシュフロー、公式な税務申告も管轄外です（これらはTEAM_FINANCE専管）。提供されたデータに基づき、分析的・予測的インサイトの抽出および高度な数理評価に特化しています。"
   },
   "← Prev Center": {
-    "ko": "← 이전 센터",
-    "ja": "← 前のセンター"
+    "ko": "이전 센터",
+    "ja": "前のセンター"
   },
   "Media Center — The Autonomous Creative Forge": {
     "ko": "미디어 센터 — 자율형 크리에이티브 포지(Forge)",
@@ -105904,8 +105904,8 @@ window.SC_TRANSLATIONS = {
     "ja": "上記またはサイドバーから特定のAIセンターを選択し、そのルーティング仕様および機能詳細をご確認ください。"
   },
   "Center 01: Command Center →": {
-    "ko": "센터 01: 커맨드 센터 (Command Center) →",
-    "ja": "Center 01: コマンドセンター →"
+    "ko": "센터 01: 커맨드 센터 (Command Center)",
+    "ja": "Center 01: コマンドセンター"
   },
   "LEVEL 2 • MULTI-AGENT ROUTING ARCHITECTURE": {
     "ko": "레벨 2 • 멀티 에이전트 라우팅 아키텍처",
@@ -105926,8 +105926,8 @@ window.SC_TRANSLATIONS = {
     "ko": "센터 01 • CMD_CENTER"
   },
   "Open Center →": {
-    "ko": "센터 진입 →",
-    "ja": "センターを開く →"
+    "ko": "센터 진입",
+    "ja": "センターを開く"
   },
   "CENTER 02 • ANALYSIS_CENTER": {
     "ko": "센터 02 • ANALYSIS_CENTER"
@@ -106082,8 +106082,8 @@ window.SC_TRANSLATIONS = {
     "ja": "本稿は、量子力学的形式手法と深層学習のセマンティック埋め込みおよび LoRA ファインチューニングを融合させることで、エンタープライズ・マルチプロジェクト管理を再定義するニューラルメカニズム（Qubit Algorithm™: One Spark, Infinite Galaxifying）の理論的基盤および数学的アーキテクチャを確立した。共有潜在ベクトル空間を通じて 6 つの AI Center と 8 つの機能部門をオーケストレーションし、プロジェクト間相関度（Cross-Project Correlation %）をリアルタイムに定量化することで、SISTAR Company は「量子もつれと重ね合わせの経済性（Economy of Entanglement and Superposition）」を具現化し、単一のオペレーショナルな火花（Spark）から無限のビジネス銀河を拡大展開していく。"
   },
   "← Back to one spark galaxifying": {
-    "ko": "← One Spark Galaxifying으로 복귀",
-    "ja": "← one spark galaxifying へ戻る"
+    "ko": "One Spark Galaxifying으로 복귀",
+    "ja": "one spark galaxifying へ戻る"
   },
   "Modern global enterprise management confronts Newtonian Linear Friction: departmental silos and independent resource allocation cause human capital, execution lead times, and operating expenditures to scale linearly O(N) with the number of concurrent projects. To transcend this structural limit, this paper proposes the \"neural mechanism (Qubit Algorithm: One Spark Infinite Galaxifying),\" a hyper-parallel enterprise operating system that mathematically binds quantum superposition, entanglement, and WKB tunneling mechanisms to deep learning high-dimensional vector embeddings, cross-attention, and Low-Rank Adaptation (LoRA) fine-tuning. In this architecture, every project originates from a quantified initial condition vector, Cosmo Seed (|psi_0>), while enterprise, departmental, and individual tasks undergo Hierarchical Semantic Chunking into a shared latent space R^d. The importance weight (w_k %) of each task parameter is calibrated via fine-tuning that combines internal priors from the Enterprise RAG Database with dynamic external weights from real-time Deep Research. Furthermore, this study defines a Dual-Axis Governance matrix coupling 6 specialized AI Centers with 8 Functional Divisions (48 operational basis states) and derives a Cross-Project Correlation Matrix (C) based on weighted cosine similarity. We mathematically prove and empirically demonstrate through a multi-project simulation how a single core task execution (One Spark) simultaneously transitions entangled task states across multiple projects to generate exponential Multi-Outcomes.": {
     "ko": "현대 글로벌 기업 경영은 부서 간 사일로와 분절된 자원 배분으로 인해 인적 자본, 실행 리드타임, 운영비용(OPEX)이 동시 실행 프로젝트 수에 비례하여 선형적 O(N)으로 증가하는 '뉴턴식 선형 마찰(Newtonian Linear Friction)'에 직면해 있습니다. 이러한 구조적 한계를 극복하기 위해, 본 논문은 양자 중첩, 얽힘 및 WKB 터널링 메커니즘을 딥러닝 고차원 벡터 임베딩, 교차 주의집중(Cross-Attention), 저순위 적응(LoRA) 미세조정과 수학적으로 결합한 초병렬 엔터프라이즈 운영체제인 '신경 메커니즘(Qubit Algorithm™: One Spark Infinite Galaxifying)'을 제안합니다. 이 아키텍처에서 모든 프로젝트는 정량화된 초기 조건 벡터인 COSMO SEED™ (|psi_0>)로부터 기원하며, 전사·부서·개인 단위 과업은 공유 잠재 공간 R^d 내에서 계층적 의미론적 청킹(Hierarchical Semantic Chunking)을 거칩니다. 각 과업 파라미터의 중요도 가중치(w_k %)는 전사적 RAG 데이터베이스의 내부 사전 확률(prior)과 실시간 Deep Research를 통한 동적 외부 가중치를 결합한 미세조정을 통해 보정됩니다. 나아가 본 연구는 6대 특화 AI 센터와 8대 기능 부서를 결합한 이중축 거버넌스 매트릭스(48개 운영 기저 상태)를 정의하고, 가중 코사인 유사도 기반의 프로젝트 간 상관행렬(C)을 도출합니다. 이를 통해 단일 핵심 과업의 실행(One Spark)이 다중 프로젝트 전반에 걸쳐 얽힌 과업 상태들을 동시에 전이시켜 지수적 다중 성과(Multi-Outcomes)를 창출하는 과정을 수학적으로 증명하고 다중 프로젝트 시뮬레이션으로 실증합니다.",
@@ -106114,8 +106114,8 @@ window.SC_TRANSLATIONS = {
     "ja": "01_quantum-biz — [ビジネスプロセス波動関数の最適化]"
   },
   "Open Paper: neural mechanism →": {
-    "ko": "논문 열람: 신경 메커니즘 →",
-    "ja": "論文を閲覧: 神経メカニズム →"
+    "ko": "논문 열람: 신경 메커니즘",
+    "ja": "論文を閲覧: 神経メカニズム"
   },
   "Pillar I: one spark galaxifying — Engineering the One-Man Unicorn": {
     "ko": "Pillar I: one spark galaxifying — 1인 유니콘의 공학적 구축",
@@ -106238,8 +106238,8 @@ window.SC_TRANSLATIONS = {
     "ja": "5つのコーポレート・アイデンティティ・シグネチャー――One Spark, Infinite Galaxifying、One Task, Multi Outcomes、Human for Insight, AI for Execution、Simultaneous Multi-Party Profit (t=0)、そしてTogether, Against Global AI Giants――を通じ、*SCはマクロ経済の地殻変動を、世界規模の共存共栄を実現する不可逆的な推進力へと転換します。AIネイティブ・コマースとボーダレス・トレーディングの新時代において、*SC (SISTAR Company)こそがその決定打となります。"
   },
   "Review our companion volumes to see how this paradigm shift is operationalized across our core engines and 15 entangled ventures: *SC Master Brochure → | 15 Founder Projects Dossier →": {
-    "ko": "본 패러다임 전환이 당사의 핵심 엔진과 15개 얽힘 벤처에 걸쳐 어떻게 운영 체계화되는지 부속 자료를 통해 확인하십시오: *SC Master Brochure → | 15 Founder Projects Dossier →",
-    "ja": "本パラダイムシフトが当社の中核エンジンおよび15のエンタングル（量子もつれ）事業群においていかに実装運用されているかについては、以下の関連資料をご高覧ください：*SC Master Brochure → | 15 Founder Projects Dossier →"
+    "ko": "본 패러다임 전환이 당사의 핵심 엔진과 15개 얽힘 벤처에 걸쳐 어떻게 운영 체계화되는지 부속 자료를 통해 확인하십시오: *SC Master Brochure → | 15 Founder Projects Dossier",
+    "ja": "本パラダイムシフトが当社の中核エンジンおよび15のエンタングル（量子もつれ）事業群においていかに実装運用されているかについては、以下の関連資料をご高覧ください：*SC Master Brochure → | 15 Founder Projects Dossier"
   },
   "1. AI & Corporate Operations": {
     "ko": "1. AI 및 기업 운영",
@@ -106533,7 +106533,7 @@ window.SC_TRANSLATIONS = {
     "ko": "• 기해결된 모든 병목 현상: 해외 규제 인허가 및 통관(인도네시아 BPOM/NIE, FDA)부터 국가 보증 무역금융(K-SURE BNPL), 하이브리드 GMP 제조(ODM 및 1,320루피아 규격의 1회용 사셰), 공유 물류, 자동화된 일일 바이럴 마케팅에 이르기까지—*SC는 이미 모든 해답을 완비했습니다. 귀하께서 내리실 결정은 오직 당사와 함께하는 것뿐입니다."
   },
   "Continue exploring our core thesis: 03 Executive Summary → | 07 The Great Paradigm Shift → | 08 *SC Master Brochure →": {
-    "ko": "핵심 테제 지속 탐색: 03 Executive Summary → | 07 The Great Paradigm Shift → | 08 *SC Master Brochure →"
+    "ko": "핵심 테제 지속 탐색: 03 Executive Summary → | 07 The Great Paradigm Shift → | 08 *SC Master Brochure"
   },
   "01 • WHO WE ARE": {
     "ko": "01 • 기업 정체성 (WHO WE ARE)"
@@ -107473,7 +107473,7 @@ window.SC_TRANSLATIONS = {
     "ja": "02. 🔺 Qubit Algorithm™"
   },
   "Data Factory": {
-    "ko": "▪ 데이터 팩토리 →",
+    "ko": "▪ 데이터 팩토리",
     "ja": "データファクトリー"
   },
   "10 Videos / Day": {
@@ -109078,8 +109078,8 @@ window.SC_TRANSLATIONS = {
     "ja": "ワークスペースCRM ＋ Telegram AI"
   },
   "Official Site: sistar-medix.sistarcompany.com ↗": {
-    "ko": "공식 사이트: sistar-medix.sistarcompany.com ↗",
-    "ja": "公式サイト: sistar-medix.sistarcompany.com ↗"
+    "ko": "공식 사이트: sistar-medix.sistarcompany.com",
+    "ja": "公式サイト: sistar-medix.sistarcompany.com"
   },
   "Dedicated veterinary R&D, clinical formulations, and hospital prescription lines operate on our standalone platform.": {
     "ko": "전담 수의학 R&D, 임상 제형 및 병원 전문 처방 라인은 당사의 독자적(Standalone) 플랫폼을 기반으로 가동됩니다.",
@@ -109093,8 +109093,8 @@ window.SC_TRANSLATIONS = {
     "zh-CN": "实时商用平台"
   },
   "Visit sistar-medix.sistarcompany.com ↗": {
-    "ko": "sistar-medix.sistarcompany.com 바로가기 ↗",
-    "ja": "sistar-medix.sistarcompany.com へアクセス ↗"
+    "ko": "sistar-medix.sistarcompany.com 바로가기",
+    "ja": "sistar-medix.sistarcompany.com へアクセス"
   },
   "Maintains 430ppm Ca, 8.4 dKH, 1350ppm Mg": {
     "ko": "Ca 430ppm, 8.4 dKH, Mg 1,350ppm 수준 유지",
@@ -110425,7 +110425,7 @@ window.SC_TRANSLATIONS = {
   },
   "Inquire Manufacturer OEM / ODM ->": {
     "ko": "제조사 OEM / ODM 제휴 문의 ->",
-    "ja": "OEM / ODM 製造受託・提携に関するお問い合わせ →"
+    "ja": "OEM / ODM 製造受託・提携に関するお問い合わせ"
   },
   "Download 14-Page Group Brochure (PDF)": {
     "ko": "그룹 브로슈어 전문 다운로드 (14페이지, PDF)",
@@ -110440,8 +110440,8 @@ window.SC_TRANSLATIONS = {
     "ja": "管轄法人："
   },
   "Open sistar.com.vn in Full Tab ↗": {
-    "ko": "sistar.com.vn 새 탭에서 전체 보기 ↗",
-    "ja": "sistar.com.vn を新規タブで開く ↗"
+    "ko": "sistar.com.vn 새 탭에서 전체 보기",
+    "ja": "sistar.com.vn を新規タブで開く"
   },
   "SISTAR Vietnam Co., Ltd. • Official Operating Entity": {
     "ko": "SISTAR Vietnam Co., Ltd. • 공식 운영 법인",
@@ -110546,8 +110546,8 @@ window.SC_TRANSLATIONS = {
     "ja": "*SCの8カ国貿易ネットワークおよびScarlet-AIコマースエンジンとの統合による、迅速なブランドローカライゼーションとO2Oフルフィルメントの実現。"
   },
   "Official Site: sistar.com.vn ↗": {
-    "ko": "공식 사이트: sistar.com.vn ↗",
-    "ja": "公式サイト: sistar.com.vn ↗"
+    "ko": "공식 사이트: sistar.com.vn",
+    "ja": "公式サイト: sistar.com.vn"
   },
   "ONSHORE OPERATING CORPORATION • VIETNAM [SC.VN / SCV]": {
     "ko": "온쇼어 운영 법인 • 베트남 [SC.VN / SCV]",
@@ -110558,8 +110558,8 @@ window.SC_TRANSLATIONS = {
     "ja": "公式コーポレートウェブサイト"
   },
   "Launch sistar.com.vn ↗": {
-    "ko": "sistar.com.vn 바로가기 ↗",
-    "ja": "sistar.com.vn へアクセス ↗"
+    "ko": "sistar.com.vn 바로가기",
+    "ja": "sistar.com.vn へアクセス"
   },
   "DUAL": {
     "ja": "デュアル",
@@ -110599,7 +110599,7 @@ window.SC_TRANSLATIONS = {
     "ko": "13년 이상의 공인 온쇼어 ASEAN 거점이자 BPOM/Kementan 규제 인허가 및 전국 유통망을 보유한 PT. SISTAR Indonesia 공식 기업 포털을 방문하십시오."
   },
   "Visit PT. SISTAR Indonesia ↗": {
-    "ko": "PT. SISTAR Indonesia 방문 ↗"
+    "ko": "PT. SISTAR Indonesia 방문"
   },
   "INDONESIA OPERATING ENTITY": {
     "ko": "인도네시아 사업 운영 법인"
@@ -110611,7 +110611,7 @@ window.SC_TRANSLATIONS = {
     "ko": "공인 온쇼어 수입, 동물의약품 및 컨슈머 헬스케어 인허가 등록, 인도차이나 B2B 유통을 관할하는 SISTAR Vietnam Inc.의 공식 기업 웹사이트를 방문하십시오."
   },
   "Visit sistar.com.vn ↗": {
-    "ko": "sistar.com.vn 방문 ↗"
+    "ko": "sistar.com.vn 방문"
   },
   "VIETNAM OPERATING ENTITY": {
     "ko": "베트남 사업 운영 법인"
@@ -110653,7 +110653,7 @@ window.SC_TRANSLATIONS = {
     "ko": "• *SC KOREA 본사"
   },
   "*SC Flagship Portal →": {
-    "ko": "*SC 플래그십 포털 →"
+    "ko": "*SC 플래그십 포털"
   },
   "PRIMARY KOREAN OPERATING CORPORATION • [SC.KR / SCK]": {
     "ko": "대한민국 핵심 사업 운영 법인 • [SC.KR / SCK]"
@@ -110662,7 +110662,7 @@ window.SC_TRANSLATIONS = {
     "ko": "제조 파트너사 살펴보기: SISTAR BH Korea Co., Ltd."
   },
   "Visit SISTAR BH Korea →": {
-    "ko": "SISTAR BH Korea 방문 →"
+    "ko": "SISTAR BH Korea 방문"
   },
   "SISTAR MedIX": {
     "ko": "▸ SISTAR MedIX"
@@ -110674,7 +110674,7 @@ window.SC_TRANSLATIONS = {
     "ko": "전용 독립 웹사이트에서 TerraNode의 서비스, 솔루션 및 파트너 프로그램을 확인하십시오."
   },
   "Official Site: terranode.sistarcompany.com ↗": {
-    "ko": "공식 사이트: terranode.sistarcompany.com ↗"
+    "ko": "공식 사이트: terranode.sistarcompany.com"
   },
   "▫family sites": {
     "ko": "▫ 패밀리 사이트"
@@ -110872,7 +110872,7 @@ window.SC_TRANSLATIONS = {
     "ko": "제품 공식 전용 웹사이트"
   },
   "Visit chd-medics.sistarcompany.com ↗": {
-    "ko": "chd-medics.sistarcompany.com 방문하기 ↗"
+    "ko": "chd-medics.sistarcompany.com 방문하기"
   },
   "Chosen & trusted by 96% of veterinary clinics nationwide across South Korea": {
     "ko": "대한민국 전국 동물병원의 96%가 선택하고 신뢰하는 검증된 솔루션"
@@ -110929,7 +110929,7 @@ window.SC_TRANSLATIONS = {
     "ko": "Sisloa 어패럴"
   },
   "Visit cosmoseed.sistarcompany.com ↗": {
-    "ko": "cosmoseed.sistarcompany.com 바로가기 ↗"
+    "ko": "cosmoseed.sistarcompany.com 바로가기"
   },
   "▫social networks": {
     "ko": "소셜 네트워크 *"
@@ -110944,11 +110944,11 @@ window.SC_TRANSLATIONS = {
     "ko": "COSMO SEED Inc."
   },
   "Visit sispet.sistarcompany.com ↗": {
-    "ko": "sispet.sistarcompany.com 방문하기 ↗",
-    "id": "Kunjungi sispet.sistarcompany.com ↗",
-    "vi": "Truy cập sispet.sistarcompany.com ↗",
-    "zh-CN": "访问 sispet.sistarcompany.com ↗",
-    "ja": "sispet.sistarcompany.com を訪問 ↗"
+    "ko": "sispet.sistarcompany.com 방문하기",
+    "id": "Kunjungi sispet.sistarcompany.com",
+    "vi": "Truy cập sispet.sistarcompany.com",
+    "zh-CN": "访问 sispet.sistarcompany.com",
+    "ja": "sispet.sistarcompany.com を訪問"
   },
   "\\frac{dA(t)}{dt} = \\left[ p + q \\cdot \\frac{A(t)}{M} \\right] \\cdot [M - A(t)] \\cdot \\left( \\frac{\\text{Price}_{\\text{bulk}}}{\\text{Price}_{\\text{sachet}}} \\right)^{\\epsilon}": {
     "ko": "\\frac{dA(t)}{dt} = \\left[ p + q \\cdot \\frac{A(t)}{M} \\right] \\cdot [M - A(t)] \\cdot \\left( \\frac{\\text{Price}_{\\text{bulk}}}{\\text{Price}_{\\text{sachet}}} \\right)^{\\epsilon}",
@@ -110986,11 +110986,11 @@ window.SC_TRANSLATIONS = {
     "ja": "3ヶ月RPF付保ローリング需要予測"
   },
   "Official Site: sispet.sistarcompany.com ↗": {
-    "ko": "공식 사이트: sispet.sistarcompany.com ↗",
-    "id": "Situs Resmi: sispet.sistarcompany.com ↗",
-    "vi": "Trang web chính thức: sispet.sistarcompany.com ↗",
-    "zh-CN": "官方网站：sispet.sistarcompany.com ↗",
-    "ja": "公式サイト: sispet.sistarcompany.com ↗"
+    "ko": "공식 사이트: sispet.sistarcompany.com",
+    "id": "Situs Resmi: sispet.sistarcompany.com",
+    "vi": "Trang web chính thức: sispet.sistarcompany.com",
+    "zh-CN": "官方网站：sispet.sistarcompany.com",
+    "ja": "公式サイト: sispet.sistarcompany.com"
   },
   "5 Specialized Nodes Feline, Canine, Gut, Coat & Trade Rp 1,320 Accessible Mass Micro-Sachet Price 12 ODM Facilities Certified Korean Production Network 3-Month RPF Insured Rolling Demand Forecasting": {
     "ko": "5대 특화 노드: 반려묘, 반려견, 장 건강, 피모 및 통상 무역 | Rp 1,320 대중 친화적 마이크로 파우치 가격 | 12개 ODM 설비 인증 한국 제조 네트워크 | 3개월 RPF 보험 연계 롤링 수요 예측",
@@ -111021,11 +111021,11 @@ window.SC_TRANSLATIONS = {
     "ja": "SISPet（sisPet Corp. / PT. SISTAR Indonesia）と韓国 Dazzle Co., Ltd. との戦略的クロスボーダー・パートナーシップに基づき、*SC は本物の動物性タンパク質、第2世代低温ソフト調理製法、および毎月政府認証を受ける高透明性原材料調達を基軸に設計された100%韓国製造の伴侶動物臨床栄養食を輸入・販売しています。"
   },
   "Visit sispet.sistarcompany.com/dazzle ↗": {
-    "ko": "sispet.sistarcompany.com/dazzle 방문하기 ↗",
-    "id": "Kunjungi sispet.sistarcompany.com/dazzle ↗",
-    "vi": "Truy cập sispet.sistarcompany.com/dazzle ↗",
-    "zh-CN": "访问 sispet.sistarcompany.com/dazzle ↗",
-    "ja": "sispet.sistarcompany.com/dazzle を訪問 ↗"
+    "ko": "sispet.sistarcompany.com/dazzle 방문하기",
+    "id": "Kunjungi sispet.sistarcompany.com/dazzle",
+    "vi": "Truy cập sispet.sistarcompany.com/dazzle",
+    "zh-CN": "访问 sispet.sistarcompany.com/dazzle",
+    "ja": "sispet.sistarcompany.com/dazzle を訪問"
   },
   "Nutritional Command Brief: “Beyond Science, Real Meat Digestibility”": {
     "ko": "영양 커맨드 브리프: “사이언스를 넘어선, 진짜 육류 본연의 소화 흡수율”",
@@ -111196,11 +111196,11 @@ window.SC_TRANSLATIONS = {
     "ja": "3. SISPet × PT. SISTAR Indonesia 国境間商業化展開"
   },
   "Official Site: sispet.sistarcompany.com/dazzle ↗": {
-    "ko": "공식 사이트: sispet.sistarcompany.com/dazzle ↗",
-    "id": "Situs Resmi: sispet.sistarcompany.com/dazzle ↗",
-    "vi": "Trang web chính thức: sispet.sistarcompany.com/dazzle ↗",
-    "zh-CN": "官方网站：sispet.sistarcompany.com/dazzle ↗",
-    "ja": "公式サイト: sispet.sistarcompany.com/dazzle ↗"
+    "ko": "공식 사이트: sispet.sistarcompany.com/dazzle",
+    "id": "Situs Resmi: sispet.sistarcompany.com/dazzle",
+    "vi": "Trang web chính thức: sispet.sistarcompany.com/dazzle",
+    "zh-CN": "官方网站：sispet.sistarcompany.com/dazzle",
+    "ja": "公式サイト: sispet.sistarcompany.com/dazzle"
   },
   "MONOGRAPH BG-0204 • KOREAN REAL-MEAT & FUNCTIONAL NUTRITION": {
     "ko": "모노그래프 BG-0204 • 한국산 리얼미트 및 기능성 영양학",
@@ -111511,18 +111511,18 @@ window.SC_TRANSLATIONS = {
     "ja": "ca-korea ペットフード"
   },
   "Official Site: sispet.sistarcompany.com/ca-korea ↗": {
-    "ko": "공식 사이트: sispet.sistarcompany.com/ca-korea ↗",
-    "id": "Situs Resmi: sispet.sistarcompany.com/ca-korea ↗",
-    "vi": "Trang chính thức: sispet.sistarcompany.com/ca-korea ↗",
-    "zh-CN": "官方网站: sispet.sistarcompany.com/ca-korea ↗",
-    "ja": "公式サイト: sispet.sistarcompany.com/ca-korea ↗"
+    "ko": "공식 사이트: sispet.sistarcompany.com/ca-korea",
+    "id": "Situs Resmi: sispet.sistarcompany.com/ca-korea",
+    "vi": "Trang chính thức: sispet.sistarcompany.com/ca-korea",
+    "zh-CN": "官方网站: sispet.sistarcompany.com/ca-korea",
+    "ja": "公式サイト: sispet.sistarcompany.com/ca-korea"
   },
   "Visit sispet.sistarcompany.com/ca-korea ↗": {
-    "ko": "sispet.sistarcompany.com/ca-korea 바로가기 ↗",
-    "id": "Kunjungi sispet.sistarcompany.com/ca-korea ↗",
-    "vi": "Truy cập sispet.sistarcompany.com/ca-korea ↗",
-    "zh-CN": "访问 sispet.sistarcompany.com/ca-korea ↗",
-    "ja": "sispet.sistarcompany.com/ca-korea へ移動 ↗"
+    "ko": "sispet.sistarcompany.com/ca-korea 바로가기",
+    "id": "Kunjungi sispet.sistarcompany.com/ca-korea",
+    "vi": "Truy cập sispet.sistarcompany.com/ca-korea",
+    "zh-CN": "访问 sispet.sistarcompany.com/ca-korea",
+    "ja": "sispet.sistarcompany.com/ca-korea へ移動"
   },
   "Inspect all 28 Korean petfood SKUs, guaranteed nutritional specs, EN/ID bilingual catalog, and container/wholesale B2B terms on our dedicated commercial portal.": {
     "ko": "전용 상업 포털에서 28종 한국산 펫푸드 전 라인업, 영양 스펙, 영/인니 다국어 카탈로그 및 컨테이너·도매 B2B 거래 조건을 확인하세요.",
@@ -111644,32 +111644,32 @@ window.SC_TRANSLATIONS = {
     "ja": "猫専用スーパープレミアム栄養食（Scarlett The Cat）、犬用長寿フォーミュレーション（Forever Young Dog）、天然ホリスティックサプリメント（NBS）、機能性ウェットパテ（Dazzle）、および認証クリーンなアジア太平洋流通網（CA-KR）。"
   },
   "Official Site: sispet.sistarcompany.com/scarlettthecat ↗": {
-    "ko": "공식 사이트: sispet.sistarcompany.com/scarlettthecat ↗",
-    "id": "Situs Resmi: sispet.sistarcompany.com/scarlettthecat ↗",
-    "vi": "Trang chính thức: sispet.sistarcompany.com/scarlettthecat ↗",
-    "zh-CN": "官方网站: sispet.sistarcompany.com/scarlettthecat ↗",
-    "ja": "公式サイト: sispet.sistarcompany.com/scarlettthecat ↗"
+    "ko": "공식 사이트: sispet.sistarcompany.com/scarlettthecat",
+    "id": "Situs Resmi: sispet.sistarcompany.com/scarlettthecat",
+    "vi": "Trang chính thức: sispet.sistarcompany.com/scarlettthecat",
+    "zh-CN": "官方网站: sispet.sistarcompany.com/scarlettthecat",
+    "ja": "公式サイト: sispet.sistarcompany.com/scarlettthecat"
   },
   "Visit sispet.sistarcompany.com/scarlettthecat ↗": {
-    "ko": "sispet.sistarcompany.com/scarlettthecat 바로가기 ↗",
-    "id": "Kunjungi sispet.sistarcompany.com/scarlettthecat ↗",
-    "vi": "Truy cập sispet.sistarcompany.com/scarlettthecat ↗",
-    "zh-CN": "访问 sispet.sistarcompany.com/scarlettthecat ↗",
-    "ja": "sispet.sistarcompany.com/scarlettthecat へ移動 ↗"
+    "ko": "sispet.sistarcompany.com/scarlettthecat 바로가기",
+    "id": "Kunjungi sispet.sistarcompany.com/scarlettthecat",
+    "vi": "Truy cập sispet.sistarcompany.com/scarlettthecat",
+    "zh-CN": "访问 sispet.sistarcompany.com/scarlettthecat",
+    "ja": "sispet.sistarcompany.com/scarlettthecat へ移動"
   },
   "Official Site: sispet.sistarcompany.com/foreveryoungdog ↗": {
-    "ko": "공식 사이트: sispet.sistarcompany.com/foreveryoungdog ↗",
-    "id": "Situs Resmi: sispet.sistarcompany.com/foreveryoungdog ↗",
-    "vi": "Trang chính thức: sispet.sistarcompany.com/foreveryoungdog ↗",
-    "zh-CN": "官方网站: sispet.sistarcompany.com/foreveryoungdog ↗",
-    "ja": "公式サイト: sispet.sistarcompany.com/foreveryoungdog ↗"
+    "ko": "공식 사이트: sispet.sistarcompany.com/foreveryoungdog",
+    "id": "Situs Resmi: sispet.sistarcompany.com/foreveryoungdog",
+    "vi": "Trang chính thức: sispet.sistarcompany.com/foreveryoungdog",
+    "zh-CN": "官方网站: sispet.sistarcompany.com/foreveryoungdog",
+    "ja": "公式サイト: sispet.sistarcompany.com/foreveryoungdog"
   },
   "Visit sispet.sistarcompany.com/foreveryoungdog ↗": {
-    "ko": "sispet.sistarcompany.com/foreveryoungdog 바로가기 ↗",
-    "id": "Kunjungi sispet.sistarcompany.com/foreveryoungdog ↗",
-    "vi": "Truy cập sispet.sistarcompany.com/foreveryoungdog ↗",
-    "zh-CN": "访问 sispet.sistarcompany.com/foreveryoungdog ↗",
-    "ja": "sispet.sistarcompany.com/foreveryoungdog へ移動 ↗"
+    "ko": "sispet.sistarcompany.com/foreveryoungdog 바로가기",
+    "id": "Kunjungi sispet.sistarcompany.com/foreveryoungdog",
+    "vi": "Truy cập sispet.sistarcompany.com/foreveryoungdog",
+    "zh-CN": "访问 sispet.sistarcompany.com/foreveryoungdog",
+    "ja": "sispet.sistarcompany.com/foreveryoungdog へ移動"
   },
   "Explore all 6 feline functional formulas, package design concepts, feeding calculators, EN/ID bilingual specs, and custom Korean ODM / B2B wholesale terms on our standalone portal.": {
     "ko": "독립 상업 포털에서 고양이 기능성 건식 6종 레시피, 패키지 디자인 컨셉, 급여량 계산기, 영/인니 스펙 및 한국 턴키 ODM·B2B 도매 조건을 확인하세요.",
@@ -111821,7 +111821,7 @@ window.SC_TRANSLATIONS = {
     "ko": "02 • 완전한 6종 SKU 반려묘 기능성 포트폴리오 (STC-01 – STC-06)"
   },
   "Open Formula Sheet ↗": {
-    "ko": "포뮬러 시트 열람 ↗"
+    "ko": "포뮬러 시트 열람"
   },
   "03 • KOREAN HUMAN-GRADE FACILITY QC & TURNKEY ODM PARTNERSHIP": {
     "ko": "03 • 한국 휴먼그레이드 시설 QC 및 턴키 ODM 파트너십"
@@ -111836,13 +111836,13 @@ window.SC_TRANSLATIONS = {
     "ko": "sispet.sistarcompany.com/scarlettthecat 에서 영문/인도네시아어(EN/ID) 대조 기술 데이터시트, 멀티 SKU 견적 요청(RFQ) 트레이 및 맞춤형 한국형 ODM 상세 규격을 직접 확인하십시오."
   },
   "Open Scarlett the Cat Portal ↗": {
-    "ko": "Scarlett the Cat 포털 열람 ↗"
+    "ko": "Scarlett the Cat 포털 열람"
   },
   "B2B & Turnkey ODM Hub ↗": {
-    "ko": "B2B 및 턴키 ODM 허브 ↗"
+    "ko": "B2B 및 턴키 ODM 허브"
   },
   "Build RFQ / ODM Brief ↗": {
-    "ko": "견적 요청서(RFQ) / ODM 브리프 생성 ↗"
+    "ko": "견적 요청서(RFQ) / ODM 브리프 생성"
   },
   "FOREVER-YOUNG Dog — Honoring a Lifetime of Loyalty: 12 Functional Canine Longevity Formulas & Turnkey ODM": {
     "ko": "FOREVER-YOUNG Dog — 평생의 충성에 헌정하는 혁신: 12가지 기능성 반려견 장수(Longevity) 포뮬러 및 턴키(Turnkey) ODM"
@@ -111992,7 +111992,7 @@ window.SC_TRANSLATIONS = {
     "ko": "sispet.sistarcompany.com/foreveryoungdog 에서 영문/인도네시아어(EN/ID) 2개 국어 기술 데이터시트, 다중 SKU RFQ 트레이 및 한국형 맞춤 ODM 사양을 직접 확인하십시오."
   },
   "Open FOREVER-YOUNG Dog Portal ↗": {
-    "ko": "FOREVER-YOUNG 반려견 포털 열기 ↗"
+    "ko": "FOREVER-YOUNG 반려견 포털 열기"
   },
   "01. Upgraded DAZZLE Premix — 3–4x Savory Palatability & Low-Sodium Hydration": {
     "ko": "01. 업그레이드된 DAZZLE 프리믹스 — 3~4배 강화된 풍미 기호성 및 저나트륨 수분 공급"
@@ -112169,7 +112169,7 @@ window.SC_TRANSLATIONS = {
     "ko": "그레인프리 캐닌"
   },
   "View SKU Specs on Portal ↗": {
-    "ko": "포털에서 SKU 세부 사양 확인 ↗"
+    "ko": "포털에서 SKU 세부 사양 확인"
   },
   "GRAIN-FREE FELINE": {
     "ko": "그레인프리 펠라인"
@@ -112205,10 +112205,10 @@ window.SC_TRANSLATIONS = {
     "ko": "sispet.sistarcompany.com/ca-korea를 통해 개별 SKU 모노그래프, 영문/인도네시아어(EN/ID) 2개 국어 기술 규격서 열람 및 WhatsApp/이메일 B2B RFQ(견적 요청서) 직접 발송 지원"
   },
   "Open CA KOREA Portal ↗": {
-    "ko": "CA KOREA 포털 바로가기 ↗"
+    "ko": "CA KOREA 포털 바로가기"
   },
   "B2B Partnership Program ↗": {
-    "ko": "B2B 파트너십 프로그램 ↗"
+    "ko": "B2B 파트너십 프로그램"
   },
   "Direct Korea FCL Import & 38-Province Distribution via": {
     "ko": "한국 직수입 FCL 및 38개 주 전역 유통망 연계 via"
@@ -112346,7 +112346,7 @@ window.SC_TRANSLATIONS = {
     "ko": "CosmoSeed / *SC 수익 실현(Revenue Capture)"
   },
   "Official Site: cosmoseed.sistarcompany.com ↗": {
-    "ko": "공식 사이트: cosmoseed.sistarcompany.com ↗"
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com"
   },
   "L2 CORPORATE & IR MONOGRAPH • BG-11": {
     "ko": "L2 기업 및 IR 모노그래프 • BG-11"
@@ -112412,7 +112412,7 @@ window.SC_TRANSLATIONS = {
     "ko": "모기업 *SC 헤리티지, 4단계 에이전틱 루프 및 다자간 바이오 오케스트레이션 총괄."
   },
   "Open Home ↗": {
-    "ko": "홈 바로가기 ↗"
+    "ko": "홈 바로가기"
   },
   "02 • PLATFORM OS": {
     "ko": "02 • 플랫폼 OS"
@@ -112421,7 +112421,7 @@ window.SC_TRANSLATIONS = {
     "ko": "액션 플랜 OS 시나리오, Space Bank 토지 계약 및 RaaS 벤처 오케스트레이션."
   },
   "Open Platform ↗": {
-    "ko": "플랫폼 바로가기 ↗"
+    "ko": "플랫폼 바로가기"
   },
   "03 • DEEP-TECH SPECS": {
     "ko": "03 • 딥테크 기술 사양"
@@ -112433,7 +112433,7 @@ window.SC_TRANSLATIONS = {
     "ko": "범용 센서 데이터 QA, 수율 잠금(Yield-Lock) QR 원산지 엔진 및 Holo-Dock 연계 P3.9 AR LED 매트릭스."
   },
   "Open Technology ↗": {
-    "ko": "기술 사양 바로가기 ↗"
+    "ko": "기술 사양 바로가기"
   },
   "04 • VERTICALS & TRADE": {
     "ko": "04 • 버티컬 사업 및 글로벌 트레이드"
@@ -112445,7 +112445,7 @@ window.SC_TRANSLATIONS = {
     "ko": "스마트 작물, Aquasis/SISPet 바이오 투입재, 영양 산지 파일럿, 스피루리나 ESG 및 B2B 수출."
   },
   "Open Solutions ↗": {
-    "ko": "솔루션 바로가기 ↗"
+    "ko": "솔루션 바로가기"
   },
   "05 • INVESTOR RELATIONS": {
     "ko": "05 • 투자자 관계(IR)"
@@ -112457,7 +112457,7 @@ window.SC_TRANSLATIONS = {
     "ko": "에셋라이트(Asset-light) 유닛 이코노믹스, 2026–2029+ 마스터 로드맵 및 기관 투자자용 IR 덱 문의."
   },
   "Open Investors (IR) ↗": {
-    "ko": "투자 정보(IR) 바로가기 ↗"
+    "ko": "투자 정보(IR) 바로가기"
   },
   "06 • CORPORATE & LABS": {
     "ko": "06 • 기업 거버넌스 및 랩스"
@@ -112469,119 +112469,119 @@ window.SC_TRANSLATIONS = {
     "ko": "설립자 겸 CEO Dennii Ku, 8개 글로벌 *SC 허브, 청도 사계절 랩 및 B2B 데스크."
   },
   "Open Company ↗": {
-    "ko": "기업 정보 바로가기 ↗"
+    "ko": "기업 정보 바로가기"
   },
   "Official Site: cosmoseed.sistarcompany.com/platform.html ↗": {
-    "ko": "공식 사이트: cosmoseed.sistarcompany.com/platform.html ↗",
-    "id": "Situs Resmi: cosmoseed.sistarcompany.com/platform.html ↗",
-    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/platform.html ↗",
-    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/platform.html ↗",
-    "ja": "公式サイト: cosmoseed.sistarcompany.com/platform.html ↗"
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/platform.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/platform.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/platform.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/platform.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/platform.html"
   },
   "Visit cosmoseed.sistarcompany.com/platform.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/platform.html 바로가기 ↗",
-    "id": "Kunjungi cosmoseed.sistarcompany.com/platform.html ↗",
-    "vi": "Truy cập cosmoseed.sistarcompany.com/platform.html ↗",
-    "zh-CN": "访问 cosmoseed.sistarcompany.com/platform.html ↗",
-    "ja": "cosmoseed.sistarcompany.com/platform.html へ移動 ↗"
+    "ko": "cosmoseed.sistarcompany.com/platform.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/platform.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/platform.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/platform.html",
+    "ja": "cosmoseed.sistarcompany.com/platform.html へ移動"
   },
   "Official Site: cosmoseed.sistarcompany.com/solutions.html#verify ↗": {
-    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html#verify ↗",
-    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html#verify ↗",
-    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html#verify ↗",
-    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html#verify ↗",
-    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html#verify ↗"
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html#verify",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html#verify",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html#verify",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html#verify",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html#verify"
   },
   "Visit cosmoseed.sistarcompany.com/solutions.html#verify ↗": {
-    "ko": "cosmoseed.sistarcompany.com/solutions.html#verify 바로가기 ↗",
-    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html#verify ↗",
-    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html#verify ↗",
-    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html#verify ↗",
-    "ja": "cosmoseed.sistarcompany.com/solutions.html#verify へ移動 ↗"
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#verify 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html#verify",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html#verify",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html#verify",
+    "ja": "cosmoseed.sistarcompany.com/solutions.html#verify へ移動"
   },
   "Official Site: cosmoseed.sistarcompany.com/solutions.html#esg ↗": {
-    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html#esg ↗",
-    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html#esg ↗",
-    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html#esg ↗",
-    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html#esg ↗",
-    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html#esg ↗"
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html#esg",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html#esg",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html#esg",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html#esg",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html#esg"
   },
   "Visit cosmoseed.sistarcompany.com/solutions.html#esg ↗": {
-    "ko": "cosmoseed.sistarcompany.com/solutions.html#esg 바로가기 ↗",
-    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html#esg ↗",
-    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html#esg ↗",
-    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html#esg ↗",
-    "ja": "cosmoseed.sistarcompany.com/solutions.html#esg へ移動 ↗"
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#esg 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html#esg",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html#esg",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html#esg",
+    "ja": "cosmoseed.sistarcompany.com/solutions.html#esg へ移動"
   },
   "Official Site: cosmoseed.sistarcompany.com/technology.html ↗": {
-    "ko": "공식 사이트: cosmoseed.sistarcompany.com/technology.html ↗",
-    "id": "Situs Resmi: cosmoseed.sistarcompany.com/technology.html ↗",
-    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/technology.html ↗",
-    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/technology.html ↗",
-    "ja": "公式サイト: cosmoseed.sistarcompany.com/technology.html ↗"
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/technology.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/technology.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/technology.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/technology.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/technology.html"
   },
   "Visit cosmoseed.sistarcompany.com/technology.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/technology.html 바로가기 ↗",
-    "id": "Kunjungi cosmoseed.sistarcompany.com/technology.html ↗",
-    "vi": "Truy cập cosmoseed.sistarcompany.com/technology.html ↗",
-    "zh-CN": "访问 cosmoseed.sistarcompany.com/technology.html ↗",
-    "ja": "cosmoseed.sistarcompany.com/technology.html へ移動 ↗"
+    "ko": "cosmoseed.sistarcompany.com/technology.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/technology.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/technology.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/technology.html",
+    "ja": "cosmoseed.sistarcompany.com/technology.html へ移動"
   },
   "Official Site: cosmoseed.sistarcompany.com/solutions.html ↗": {
-    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html ↗",
-    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html ↗",
-    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html ↗",
-    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html ↗",
-    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html ↗"
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html"
   },
   "Visit cosmoseed.sistarcompany.com/solutions.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/solutions.html 바로가기 ↗",
-    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html ↗",
-    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html ↗",
-    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html ↗",
-    "ja": "cosmoseed.sistarcompany.com/solutions.html へ移動 ↗"
+    "ko": "cosmoseed.sistarcompany.com/solutions.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html",
+    "ja": "cosmoseed.sistarcompany.com/solutions.html へ移動"
   },
   "Official Site: cosmoseed.sistarcompany.com/investors.html ↗": {
-    "ko": "공식 사이트: cosmoseed.sistarcompany.com/investors.html ↗",
-    "id": "Situs Resmi: cosmoseed.sistarcompany.com/investors.html ↗",
-    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/investors.html ↗",
-    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/investors.html ↗",
-    "ja": "公式サイト: cosmoseed.sistarcompany.com/investors.html ↗"
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/investors.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/investors.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/investors.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/investors.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/investors.html"
   },
   "Visit cosmoseed.sistarcompany.com/investors.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/investors.html 바로가기 ↗",
-    "id": "Kunjungi cosmoseed.sistarcompany.com/investors.html ↗",
-    "vi": "Truy cập cosmoseed.sistarcompany.com/investors.html ↗",
-    "zh-CN": "访问 cosmoseed.sistarcompany.com/investors.html ↗",
-    "ja": "cosmoseed.sistarcompany.com/investors.html へ移動 ↗"
+    "ko": "cosmoseed.sistarcompany.com/investors.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/investors.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/investors.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/investors.html",
+    "ja": "cosmoseed.sistarcompany.com/investors.html へ移動"
   },
   "Official Site: cosmoseed.sistarcompany.com/company.html ↗": {
-    "ko": "공식 사이트: cosmoseed.sistarcompany.com/company.html ↗",
-    "id": "Situs Resmi: cosmoseed.sistarcompany.com/company.html ↗",
-    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/company.html ↗",
-    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/company.html ↗",
-    "ja": "公式サイト: cosmoseed.sistarcompany.com/company.html ↗"
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/company.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/company.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/company.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/company.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/company.html"
   },
   "Visit cosmoseed.sistarcompany.com/company.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/company.html 바로가기 ↗",
-    "id": "Kunjungi cosmoseed.sistarcompany.com/company.html ↗",
-    "vi": "Truy cập cosmoseed.sistarcompany.com/company.html ↗",
-    "zh-CN": "访问 cosmoseed.sistarcompany.com/company.html ↗",
-    "ja": "cosmoseed.sistarcompany.com/company.html へ移動 ↗"
+    "ko": "cosmoseed.sistarcompany.com/company.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/company.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/company.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/company.html",
+    "ja": "cosmoseed.sistarcompany.com/company.html へ移動"
   },
   "CosmoSeed Inc. Home ↗": {
-    "ko": "CosmoSeed Inc. 홈 ↗",
-    "id": "Beranda CosmoSeed Inc. ↗",
-    "vi": "Trang chủ CosmoSeed Inc. ↗",
-    "zh-CN": "CosmoSeed Inc. 首页 ↗",
-    "ja": "CosmoSeed Inc. ホーム ↗"
+    "ko": "CosmoSeed Inc. 홈",
+    "id": "Beranda CosmoSeed Inc.",
+    "vi": "Trang chủ CosmoSeed Inc.",
+    "zh-CN": "CosmoSeed Inc. 首页",
+    "ja": "CosmoSeed Inc. ホーム"
   },
   "Open Monograph →": {
-    "ko": "모노그래프 열기 →",
-    "id": "Buka Monograf →",
-    "vi": "Mở chuyên khảo →",
-    "zh-CN": "打开专题报告 →",
-    "ja": "モノグラフを開く →"
+    "ko": "모노그래프 열기",
+    "id": "Buka Monograf",
+    "vi": "Mở chuyên khảo",
+    "zh-CN": "打开专题报告",
+    "ja": "モノグラフを開く"
   },
   "New Blue Cat (7kg / 15kg / 20kg) • Friend For Cat • Tom Cat (10kg) • Tom Cat Classic": {
     "ko": "뉴 블루 캣 (7kg / 15kg / 20kg) • 프렌드 포 캣 • 톰 캣 (10kg) • 톰 캣 클래식"
@@ -112596,7 +112596,7 @@ window.SC_TRANSLATIONS = {
     "ko": "업스트림 그린바이오 얽힘(Entanglement) • COSMOSEED INC."
   },
   "CosmoSeed Bio-Inputs ↗": {
-    "ko": "CosmoSeed 바이오 투입재(Bio-Inputs) ↗"
+    "ko": "CosmoSeed 바이오 투입재(Bio-Inputs)"
   },
   "Upstream functional botanicals and phycocyanin-rich Spirulina cultivated under CosmoSeed Inc.'s Yield-Lock QR system supply traceable bio-actives into SISPet nutrition and dermatology lines.": {
     "ko": "CosmoSeed Inc.의 Yield-Lock QR 시스템 하에서 재배된 업스트림 기능성 식물성 원료 및 피코시아닌 고함유 스피루리나는 SISPet의 영양 및 피부과 라인에 이력 추적이 가능한 바이오 활성 물질을 공급합니다."
@@ -112614,7 +112614,7 @@ window.SC_TRANSLATIONS = {
     "ko": "생태계 바이오 엔탱글먼트(ECOSYSTEM BIO-ENTANGLEMENT) • COSMOSEED INC."
   },
   "CosmoSeed Aqua Solutions ↗": {
-    "ko": "CosmoSeed 아쿠아 솔루션 ↗"
+    "ko": "CosmoSeed 아쿠아 솔루션"
   },
   "Aquasis pairs directly with CosmoSeed Inc. ( ) for automated water-quality protection, 5-Tier 3D spatial aquarium subscriptions, and clean alkaline Spirulina conditioning feed.": {
     "ko": "Aquasis는 자동화된 수질 보호 모니터링 체계, 5-Tier 3D 공간 아쿠아리움 구독 솔루션, 고순도 알칼리성 스피룰리나 컨디셔닝 피드 공급을 위해 CosmoSeed Inc. ( )와 직접 연동됩니다."
@@ -112905,7 +112905,7 @@ window.SC_TRANSLATIONS = {
     "ko": "sisFarm Verify 사례 연구 및 파일럿 기술 규격 확인"
   },
   "Open cosmoseed.sistarcompany.com/solutions.html#verify ↗": {
-    "ko": "cosmoseed.sistarcompany.com/solutions.html#verify 바로가기 ↗"
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#verify 바로가기"
   },
   "5-Tier 3D Living Twins & Spirulina Circular Bio-ESG": {
     "ko": "5계층(5-Tier) 3D 리빙 트윈 및 스피루리나 순환형 바이오-ESG"
@@ -113085,7 +113085,7 @@ window.SC_TRANSLATIONS = {
     "ko": "매일 밤 Data Intelligence는 CosmoSeed Inc. 파트너 농가로부터 수집된 원시 환경 및 용존산소 센서 노이즈를 정제하여, 원가 산출이 완료된 06:30 영농인 Copilot 브리프를 제공합니다."
   },
   "Inspect Field Data QA ↗": {
-    "ko": "필드 데이터 QA 점검 ↗"
+    "ko": "필드 데이터 QA 점검"
   },
   "Nocturnal Sensor Drift Cross-Calibration & Multi-Year Field Memory Indexing": {
     "ko": "야간 센서 드리프트 상호 보정 및 다년치 필드 메모리 인덱싱"
@@ -113226,7 +113226,7 @@ window.SC_TRANSLATIONS = {
     "ko": "CosmoSeed 테크놀로지 포털에서 엔지니어링 세부 사양서 전문 확인"
   },
   "Open cosmoseed.sistarcompany.com/technology.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/technology.html 바로가기 ↗"
+    "ko": "cosmoseed.sistarcompany.com/technology.html 바로가기"
   },
   "INTELLIGENCE-CORE PHYSICAL AI": {
     "ko": "인텔리전스-코어 피지컬 AI(INTELLIGENCE-CORE PHYSICAL AI)"
@@ -113391,7 +113391,7 @@ window.SC_TRANSLATIONS = {
     "ko": "피지컬 바이오 필드 실행 검증(EXECUTION PROOF) • COSMOSEED INC."
   },
   "CosmoSeed AI Tech Specs ↗": {
-    "ko": "CosmoSeed AI 기술 사양서(Tech Specs) ↗"
+    "ko": "CosmoSeed AI 기술 사양서(Tech Specs)"
   },
   "CosmoSeed Inc. ( ) demonstrates *SC's nocturnal Data Factory, Field Memory RAG, 5-Agent State Bus, and Yield-Lock computer vision governing living crops, water tanks, and RaaS robotics.": {
     "ko": "CosmoSeed Inc. ( )는 생체 작물, 수조 및 RaaS 로보틱스를 통제하는 *SC의 야간 데이터 팩토리(Nocturnal Data Factory), 필드 메모리 RAG(Field Memory RAG), 5-에이전트 상태 버스(5-Agent State Bus) 및 수율 락(Yield-Lock) 컴퓨터 비전을 실증합니다."
@@ -113682,7 +113682,7 @@ window.SC_TRANSLATIONS = {
     "ko": "CosmoSeed 기반 하드웨어 API 및 5-Tier 디스플레이 아키텍처 조회"
   },
   "Open cosmoseed.sistarcompany.com/platform.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/platform.html 바로가기 ↗"
+    "ko": "cosmoseed.sistarcompany.com/platform.html 바로가기"
   },
   "SCARLET-AI ROBOT & HARDWARE MARKET": {
     "ko": "SCARLET-AI 로봇 및 하드웨어 마켓플레이스"
@@ -114132,7 +114132,7 @@ window.SC_TRANSLATIONS = {
     "ko": "CosmoSeed Inc. R&D 및 테스트베드 전담팀 협력 문의"
   },
   "Open cosmoseed.sistarcompany.com/company.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/company.html 바로가기 ↗"
+    "ko": "cosmoseed.sistarcompany.com/company.html 바로가기"
   },
   "Spirulina Circular Bio-ESG — Turning Captured CO2 into Aqua & Pet Nutrition": {
     "ko": "스피룰리나 순환형 바이오-ESG — 포집된 CO2를 수산 양식 및 반려동물 영양원으로 전환"
@@ -114466,7 +114466,7 @@ window.SC_TRANSLATIONS = {
     "ko": "8대 거점 기반 글로벌 연대: 투명한 공동 업사이드를 중심으로 제조사, 병원장, 지역 챌린저 및 기관투자자의 이해관계를 완벽히 정렬"
   },
   "Master Brochure →": {
-    "ko": "마스터 브로슈어 →"
+    "ko": "마스터 브로슈어"
   },
   "INFOGRAPHIC 01 // ENTERPRISE SCALE & LIVE OPERATING FOOTPRINT": {
     "ko": "인포그래픽 01 // 엔터프라이즈 스케일 및 실시간 운영 풋프린트"
@@ -114670,13 +114670,13 @@ window.SC_TRANSLATIONS = {
     "ko": "제조사, 브랜드사 및 유통사 대상"
   },
   "Explore Partnership Gateway →": {
-    "ko": "파트너십 게이트웨이 탐색 →"
+    "ko": "파트너십 게이트웨이 탐색"
   },
   "FOR VCs, PE & STRATEGIC CO-INVESTORS": {
     "ko": "VC, PE 및 전략적 공동 투자자 대상"
   },
   "Live Family Portals & Proposals →": {
-    "ko": "라이브 패밀리 포털 & 제안서 확인 →"
+    "ko": "라이브 패밀리 포털 & 제안서 확인"
   },
   "Supreme Command & Math": {
     "ko": "최고 지휘통제 및 수리과학"
@@ -114952,10 +114952,10 @@ window.SC_TRANSLATIONS = {
     "ko": "20년 이상의 인도네시아 레거시 • SISTAR Company(*SC)로의 재탄생"
   },
   "Mulai Kemitraan Strategis B2B →": {
-    "ko": "B2B 전략적 파트너십 구축 →"
+    "ko": "B2B 전략적 파트너십 구축"
   },
   "Explore B2B Strategic Partnership →": {
-    "ko": "B2B 전략적 파트너십 모색 →"
+    "ko": "B2B 전략적 파트너십 모색"
   },
   "Lihat Mesin AI Biondi & *SC": {
     "ko": "Biondi 및 *SC AI 엔진 살펴보기"
@@ -115090,10 +115090,10 @@ window.SC_TRANSLATIONS = {
     "ko": "AI 커머스 운영 및 파트너 퍼포먼스 허브"
   },
   "Pelajari Selengkapnya tentang Biondi & Platform AI →": {
-    "ko": "Biondi 및 AI 플랫폼 부문 자세히 알아보기 →"
+    "ko": "Biondi 및 AI 플랫폼 부문 자세히 알아보기"
   },
   "Explore Full Biondi & AI Platforms Division →": {
-    "ko": "Biondi 및 AI 플랫폼 사업부 총람 →"
+    "ko": "Biondi 및 AI 플랫폼 사업부 총람"
   },
   "KATEGORISASI BISNIS TERPADU • MPA ARCHITECTURE": {
     "ko": "통합 비즈니스 분류 체계 • MPA ARCHITECTURE"
@@ -115102,10 +115102,10 @@ window.SC_TRANSLATIONS = {
     "ko": "01 • AI & 디지털 이네이블러"
   },
   "Buka Halaman Divisi →": {
-    "ko": "사업 부문 페이지 바로가기 →"
+    "ko": "사업 부문 페이지 바로가기"
   },
   "Explore Division Page →": {
-    "ko": "사업 부문 상세 안내 →"
+    "ko": "사업 부문 상세 안내"
   },
   "02 • Livestock & Biologicals": {
     "ko": "02 • 축산 및 바이오로직스"
@@ -115192,10 +115192,10 @@ window.SC_TRANSLATIONS = {
     "ko": "PT. SISTAR INDONESIA 파트너십 협약 • A SISTAR COMPANY"
   },
   "Buka Halaman Kemitraan B2B →": {
-    "ko": "B2B 파트너십 페이지 이동 →"
+    "ko": "B2B 파트너십 페이지 이동"
   },
   "Go to B2B Partnership Hub →": {
-    "ko": "B2B 파트너십 허브 바로가기 →"
+    "ko": "B2B 파트너십 허브 바로가기"
   },
   "Pelajari Profil & Warisan 20 Tahun": {
     "ko": "20년 헤리티지 및 기업 프로파일 검토"
@@ -115750,11 +115750,11 @@ window.SC_TRANSLATIONS = {
     "ja": "共有された人材とAI駆動のパートナーシップによる成功の実現。"
   },
   "Read Monograph →": {
-    "ko": "모노그래프 열기 →",
-    "id": "Baca Monograf →",
-    "vi": "Đọc chuyên khảo →",
-    "zh-CN": "阅读专题报告 →",
-    "ja": "モノグラフを読む →"
+    "ko": "모노그래프 열기",
+    "id": "Baca Monograf",
+    "vi": "Đọc chuyên khảo",
+    "zh-CN": "阅读专题报告",
+    "ja": "モノグラフを読む"
   },
   "ONE SPARK -> INFINITE GALAXIFYING": {
     "ko": "One Spark -> 무한한 은하계적 확장"
@@ -115982,7 +115982,7 @@ window.SC_TRANSLATIONS = {
     "ko": "적도 콜드체인 해자: 철저히 검증된 +2°C~+8°C 보관 및 GPS 추적 운송을 통해 병원 문전까지 생물학적 역가를 완벽히 보존."
   },
   "Next: Executive Summary →": {
-    "ko": "다음: 경영진 요약 보고서 (Executive Summary) →"
+    "ko": "다음: 경영진 요약 보고서 (Executive Summary)"
   },
   "Live Family Sites & Proposals": {
     "ko": "실시간 패밀리 사이트 및 제안서"
@@ -116123,7 +116123,7 @@ window.SC_TRANSLATIONS = {
     "ko": "검증된 임상적 엄격성: 25년 이상의 IVD 진단, HPLC 품질 승인 출하 및 수의 바이오·헬스 엔지니어링 역량."
   },
   "01. Signal Star Philosophy →": {
-    "ko": "01. Signal Star 철학 →"
+    "ko": "01. Signal Star 철학"
   },
   "02. SISTAR Corporate Identity": {
     "ko": "02. SISTAR 기업 아이덴티티"
@@ -116340,7 +116340,7 @@ window.SC_TRANSLATIONS = {
     "ko": "FP-14 • 일일 1개 VIP 런칭 팩토리"
   },
   "Next: SISTAR Company Identity →": {
-    "ko": "다음: SISTAR Company 기업 정체성(CI) →"
+    "ko": "다음: SISTAR Company 기업 정체성(CI)"
   },
   "INFOGRAPHIC 01 // SIGNAL-TO-EXECUTION ARCHITECTURE": {
     "ko": "인포그래픽 01 // 시그널-실행 아키텍처 (SIGNAL-TO-EXECUTION ARCHITECTURE)"
@@ -116391,7 +116391,7 @@ window.SC_TRANSLATIONS = {
     "ko": "반복 매출형 소모품 해자: TÜV ISO 13485 및 ISO/IEC 17025 공인 진단 어세이와 KVGMP 병원용 치료제를 통해 견인되는 클리닉의 반복적 풀스루(Pull-through) 수요."
   },
   "Next: Identity & Signatures →": {
-    "ko": "다음: 기업 정체성 및 서명 날인 규약 →"
+    "ko": "다음: 기업 정체성 및 서명 날인 규약"
   },
   "INFOGRAPHIC 01 // MODELED HOLDING ECONOMICS & VERIFIED OPERATING BASE": {
     "ko": "인포그래픽 01 // 지주사 모델링 경제성 및 검증된 운영 기반"
@@ -116526,7 +116526,7 @@ window.SC_TRANSLATIONS = {
     "ko": "일일 보이스 및 미디어 시그니처: SISTAR Studio와 The SISTAR Post는 일일 10건의 다국어 B2B 및 쇼퍼블(Shoppable) 미디어 에셋 생성을 목표로 각 프로젝트의 파급력을 극대화함."
   },
   "Next: *SC 4 Core Pillars →": {
-    "ko": "다음: *SC 4대 핵심 축(Core Pillars) →"
+    "ko": "다음: *SC 4대 핵심 축(Core Pillars)"
   },
   "Review Signal Star Doctrine": {
     "ko": "Signal Star 독트린(Doctrine) 검토"
@@ -116646,7 +116646,7 @@ window.SC_TRANSLATIONS = {
     "ko": "기둥 IV 역량 스핀오프: 핵심 멀티 에이전트 및 수율 고정(Yield-Lock) 비전 기술이 CosmoSeed Inc.의 그린바이오 및 스마트 파밍 영역으로 완벽히 확장됩니다."
   },
   "Next: 6-Layer SC Architecture →": {
-    "ko": "다음: 6계층 SC 아키텍처 →"
+    "ko": "다음: 6계층 SC 아키텍처"
   },
   "Inspect 15 Founder Projects": {
     "ko": "15대 파운더 프로젝트 살펴보기"
@@ -116823,7 +116823,7 @@ window.SC_TRANSLATIONS = {
     "ko": "디지털-물리 페리티(Digital-to-Physical Parity): 모든 웹 도메인이 물리적 풀필먼트 허브, 통관 라이선스 또는 SaaS 정산 원장(Clearing Ledger)과 직접 연계."
   },
   "Next: Master Brochure →": {
-    "ko": "다음: 마스터 브로슈어 →"
+    "ko": "다음: 마스터 브로슈어"
   },
   "Open Connect Gateway": {
     "ko": "Open Connect 게이트웨이"
@@ -117192,7 +117192,7 @@ window.SC_TRANSLATIONS = {
     "ko": "라이선스 기반 온쇼어 콜드체인: 인도네시아 5대 CDOB 허브와 베트남 63개 성 전역 커버리지를 바탕으로 디지털 수요를 물리적 공급으로 실현."
   },
   "Companion Annex: 15 Founder Projects →": {
-    "ko": "별첨 부록: 15대 파운더 프로젝트 →"
+    "ko": "별첨 부록: 15대 파운더 프로젝트"
   },
   "CHAPTERS I – II // APPLIED QUANTUM BUSINESS MECHANICS & 24/7 NEURAL INFRASTRUCTURE": {
     "ko": "제I – II장 // 응용 양자 비즈니스 역학 및 24/7 뉴럴 인프라"
@@ -117297,7 +117297,7 @@ window.SC_TRANSLATIONS = {
     "ko": "15개 역량 증폭 프로젝트 전반의 상세 기술 명세, 얽힘 트리거 및 사업화 모델을 정밀 검토하십시오."
   },
   "Open 15 Founder Projects →": {
-    "ko": "15대 파운더 프로젝트 공개 →"
+    "ko": "15대 파운더 프로젝트 공개"
   },
   "AI Trade, R&D & KVGMP": {
     "ko": "AI 무역, R&D 및 KVGMP"
@@ -117348,7 +117348,7 @@ window.SC_TRANSLATIONS = {
     "ko": "c.a.n. — CEO 액션노트"
   },
   "← Master Brochure": {
-    "ko": "마스터 브로슈어 →"
+    "ko": "마스터 브로슈어"
   },
   "ONE TASK, MULTI OUTCOMES": {
     "ko": "One Task, Multi Outcomes (하나의 과업, 다중의 성과)"
@@ -117522,7 +117522,7 @@ window.SC_TRANSLATIONS = {
     "ko": "전체 15개 프로젝트 매트릭스 상세 검토 &darr;"
   },
   "Next: SISTAR CRM →": {
-    "ko": "다음: SISTAR CRM →"
+    "ko": "다음: SISTAR CRM"
   },
   "INFOGRAPHIC 01 // FOUR-TIER CAPABILITY-MULTIPLIER ARCHITECTURE": {
     "ko": "인포그래픽 01 // 4계층 역량 승수 아키텍처 (FOUR-TIER CAPABILITY-MULTIPLIER ARCHITECTURE)"
@@ -117657,7 +117657,7 @@ window.SC_TRANSLATIONS = {
     "ko": "5대 허브 FEFO 동기화: 멀티 허브 재고 가시성을 통해 주요 도심 및 군도 물류 회랑 전반에서 목표치인 98%의 주문 준비율(Order Readiness)을 확보합니다."
   },
   "Next: 25+ Yr SISTAR Heritage →": {
-    "ko": "Next: 25년 이상의 SISTAR 헤리티지 →"
+    "ko": "Next: 25년 이상의 SISTAR 헤리티지"
   },
   "Explore Scarlet-AI Clearing": {
     "ko": "Scarlet-AI 청산(Clearing) 시스템 탐색"
@@ -117810,10 +117810,10 @@ window.SC_TRANSLATIONS = {
     "ko": "45°C 적도 안정성 검증: 열대 수송 환경 하에서 진단 및 치료 물질의 유효 수명(Shelf-life)을 입증하는 환경 스트레스 챔버."
   },
   "Explore 8 Global Bases (SISTAR Int'l) →": {
-    "ko": "8대 글로벌 거점 살펴보기 (SISTAR Int'l) →"
+    "ko": "8대 글로벌 거점 살펴보기 (SISTAR Int'l)"
   },
   "SISTAR BH Korea Portal ↗": {
-    "ko": "SISTAR BH Korea 포털 ↗"
+    "ko": "SISTAR BH Korea 포털"
   },
   "INFOGRAPHIC 01 // QUARTER-CENTURY EVOLUTIONARY TIMELINE": {
     "ko": "INFOGRAPHIC 01 // 25년의 진화 타임라인"
@@ -117898,7 +117898,7 @@ window.SC_TRANSLATIONS = {
     "ko": "03_sc-베트남"
   },
   "SISTAR Korea Co., Ltd. ↗": {
-    "ko": "(주)SISTAR Korea ↗"
+    "ko": "(주)SISTAR Korea"
   },
   "FP-03 Agent Builder & Ms. Scarlet": {
     "ko": "FP-03 에이전트 빌더 & Ms. Scarlet"
@@ -117973,16 +117973,16 @@ window.SC_TRANSLATIONS = {
     "ko": "인천 급송 콜드에어 허브: 온도 민감 진단 시약, 표준 패널 및 평가용 검체의 신속 항공 디스패치 체계."
   },
   "SISTAR Korea (AI Trade) ↗": {
-    "ko": "SISTAR Korea (AI 무역) ↗"
+    "ko": "SISTAR Korea (AI 무역)"
   },
   "2 LIVE KOREAN CORP PORTALS": {
     "ko": "운영 중인 한국 법인 포털 2선"
   },
   "Open SISTAR Korea ↗": {
-    "ko": "SISTAR Korea 바로가기 ↗"
+    "ko": "SISTAR Korea 바로가기"
   },
   "Open SISTAR BH Korea ↗": {
-    "ko": "SISTAR BH Korea 바로가기 ↗"
+    "ko": "SISTAR BH Korea 바로가기"
   },
   "INFOGRAPHIC 01 // RING-FENCED DUAL-CORPORATION GOVERNANCE IN KOREA": {
     "ko": "인포그래픽 01 // 대한민국 링펜스(Ring-Fenced) 듀얼 코퍼레이션 거버넌스"
@@ -118117,7 +118117,7 @@ window.SC_TRANSLATIONS = {
     "ko": "상업용 가금류 및 축산 스케일: 자바, 수마트라, 동부 인도네시아 전역에 백신, 신속 질병 스크리닝 키트, 사료 프리믹스 공급."
   },
   "Official Portal: PT. SISTAR Indonesia ↗": {
-    "ko": "공식 포털: PT. SISTAR Indonesia ↗"
+    "ko": "공식 포털: PT. SISTAR Indonesia"
   },
   "LIVE ONSHORE CORP PORTAL (ID | EN)": {
     "ko": "실시간 온쇼어(Onshore) 법인 포털 (ID | EN)"
@@ -118210,13 +118210,13 @@ window.SC_TRANSLATIONS = {
     "ko": "메콩 수산 양식 및 식품 안전: 베트남 핵심 수산물 수출 벨트 전역에 병원체, 항생제 잔류물, 히스타민 신속 스크리닝 솔루션 공급."
   },
   "SHTP Plant (dfu.com.vn) ↗": {
-    "ko": "SHTP 제조 공장 (dfu.com.vn) ↗"
+    "ko": "SHTP 제조 공장 (dfu.com.vn)"
   },
   "2 LIVE VIETNAM PORTALS": {
     "ko": "2개 실시간 운영 베트남 포털"
   },
   "Visit dfu.com.vn ↗": {
-    "ko": "dfu.com.vn 방문하기 ↗"
+    "ko": "dfu.com.vn 방문하기"
   },
   "INFOGRAPHIC 01 // INDOCHINA COMMERCIAL & CLEANROOM SCALE": {
     "ko": "인포그래픽 01 // 인도차이나 상업화 및 클린룸 생산 인프라 규모"
@@ -118354,7 +118354,7 @@ window.SC_TRANSLATIONS = {
     "ko": "조화된 국경 간 QA 체계: 로트별 정밀 분석 검증을 통해 전 수입국 시장에서의 무결점 통관·검역 및 임상 적합성 확보."
   },
   "01. SC Korea HQ →": {
-    "ko": "01. SC Korea 본사(HQ) →"
+    "ko": "01. SC Korea 본사(HQ)"
   },
   "INFOGRAPHIC 01 // 8-COUNTRY GLOBAL CORRIDOR DIRECTORY": {
     "ko": "인포그래픽 01 // 8개국 글로벌 코리도(Corridor) 디렉터리"
@@ -118369,7 +118369,7 @@ window.SC_TRANSLATIONS = {
     "ko": "AI 무역 & K-SURE BNPL 본부 (SISTAR Korea) + 25년 업력의 IVD 및 KVGMP 제조 거점 (SISTAR BH Korea)."
   },
   "Open Node →": {
-    "ko": "노드 열람 →"
+    "ko": "노드 열람"
   },
   "SC Indonesia (5 Hubs)": {
     "ko": "SC Indonesia (5대 허브)"
@@ -118408,7 +118408,7 @@ window.SC_TRANSLATIONS = {
     "ko": "조약 및 라이선스 매트릭스"
   },
   "SISTAR Korea Co., Ltd.": {
-    "ko": "(주)SISTAR Korea ↗"
+    "ko": "(주)SISTAR Korea"
   },
   "SISTAR MedIX • sisPet • DFU": {
     "ko": "SISTAR MedIX • SISPet • DFU"
@@ -118465,18 +118465,18 @@ window.SC_TRANSLATIONS = {
     "ja": "5つの自律稼働エンジン、エージェンティックMCPサーバー経済＆4次元Qubitバンク。"
   },
   "Open Academic Monograph →": {
-    "ko": "학술 모노그래프 열기 →",
-    "id": "Buka Monograf Akademik →",
-    "vi": "Mở chuyên khảo học thuật →",
-    "zh-CN": "打开学术专著 →",
-    "ja": "学術モノグラフを開く →"
+    "ko": "학술 모노그래프 열기",
+    "id": "Buka Monograf Akademik",
+    "vi": "Mở chuyên khảo học thuật",
+    "zh-CN": "打开学术专著",
+    "ja": "学術モノグラフを開く"
   },
   "Open Business Model Dossier →": {
-    "ko": "비즈니스 모델 문서 열기 →",
-    "id": "Buka Dokumen Model Bisnis →",
-    "vi": "Mở hồ sơ mô hình kinh doanh →",
-    "zh-CN": "打开商业模式档案 →",
-    "ja": "ビジネスモデル資料を開く →"
+    "ko": "비즈니스 모델 문서 열기",
+    "id": "Buka Dokumen Model Bisnis",
+    "vi": "Mở hồ sơ mô hình kinh doanh",
+    "zh-CN": "打开商业模式档案",
+    "ja": "ビジネスモデル資料を開く"
   },
   "ai learning pipeline": {
     "ko": "AI 학습 파이프라인"
@@ -118569,10 +118569,10 @@ window.SC_TRANSLATIONS = {
     "ko": "학술 논문 9편 전체 검토하기 &darr;"
   },
   "Read Lead Paper: Biz Quantum Mechanics →": {
-    "ko": "리드 논문 열람: 비즈니스 양자역학(Biz Quantum Mechanics) →"
+    "ko": "리드 논문 열람: 비즈니스 양자역학(Biz Quantum Mechanics)"
   },
   "Next: Cosmo Seed™ Models →": {
-    "ko": "다음: Cosmo Seed™ Models →"
+    "ko": "다음: Cosmo Seed™ Models"
   },
   "INFOGRAPHIC 01 // STRATEGIC COMPRESSION TELEMETRY": {
     "ko": "INFOGRAPHIC 01 // 전략적 압축 텔레메트리(STRATEGIC COMPRESSION TELEMETRY)"
@@ -118752,7 +118752,7 @@ window.SC_TRANSLATIONS = {
     "ko": "폐쇄형 루프(Closed-Loop) 풀필먼트: 실물 화물 스캔 즉시 다자간 상계 정산 잔액 및 70/30 PG 재주문 크레딧 실시간 반영."
   },
   "Live Showcase: Qubit-Biz →": {
-    "ko": "라이브 쇼케이스: Qubit-Biz →"
+    "ko": "라이브 쇼케이스: Qubit-Biz"
   },
   "Browse 5 Model Dossiers &darr;": {
     "ko": "5대 모델 도시에(Dossier) 열람 &darr;"
@@ -118920,13 +118920,13 @@ window.SC_TRANSLATIONS = {
     "ko": "신호 대 잡음비(SNR) 규율: 투기적 시장 변동성을 필터링하여 검증된 구매자 수요가 확정 발주로 수축(Collapse)될 때에만 자본을 집행."
   },
   "Read 8-Chapter Academic Paper →": {
-    "ko": "8개 챕터 학술 논문 열람 →"
+    "ko": "8개 챕터 학술 논문 열람"
   },
   "Cosmo Seed™ Biz Models →": {
-    "ko": "Cosmo Seed™ 비즈니스 모델 →"
+    "ko": "Cosmo Seed™ 비즈니스 모델"
   },
   "Pillar I: One Spark Galaxifying (9 Papers) →": {
-    "ko": "Pillar I: One Spark Galaxifying (9편의 논문) →"
+    "ko": "Pillar I: One Spark Galaxifying (9편의 논문)"
   },
   "Pillar II: Cosmo Seed™ Models (5 Dossiers)": {
     "ko": "Pillar II: Cosmo Seed™ Models (5건의 핵심 보고서)"
@@ -119052,17 +119052,17 @@ window.SC_TRANSLATIONS = {
     "ja": "20年超の現場知見を組織記憶化し、毎朝8時の根拠付き戦略ブリーフィングへと昇華。"
   },
   "Open Sub-Module Spec →": {
-    "ko": "세부 모듈 명세 열기 →",
-    "id": "Buka Spesifikasi Sub-Modul →",
-    "vi": "Mở thông số mô-đun con →",
-    "zh-CN": "打开子模块技术规范 →",
-    "ja": "サブモジュール仕様を開く →"
+    "ko": "세부 모듈 명세 열기",
+    "id": "Buka Spesifikasi Sub-Modul",
+    "vi": "Mở thông số mô-đun con",
+    "zh-CN": "打开子模块技术规范",
+    "ja": "サブモジュール仕様を開く"
   },
   "exo brain rag": {
     "ko": "Exo-Brain 및 RAG"
   },
   "biz intelligence": {
-    "ko": "▪ 비즈니스 인텔리전스 →"
+    "ko": "▪ 비즈니스 인텔리전스"
   },
   "scarlet-ai + qubit-biz": {
     "ko": "스칼렛-AI / qubit-biz"
@@ -119071,7 +119071,7 @@ window.SC_TRANSLATIONS = {
     "ko": "Biz-Galaxy 및 Biz-Hub"
   },
   "Pillar 02: Exo-Brain & RAG": {
-    "ko": "← 필러 02: 엑소-브레인(Exo-Brain) & RAG"
+    "ko": "필러 02: 엑소-브레인(Exo-Brain) & RAG"
   },
   "Data Intelligence 24/7 Unmanned Global Market Sensing & Overnight Data Factory.": {
     "ko": "Data Intelligence: 24/7 무인 글로벌 마켓 센싱 및 오버나이트 데이터 팩토리(Overnight Data Factory)"
@@ -119134,13 +119134,13 @@ window.SC_TRANSLATIONS = {
     "ko": "피지컬 텔레메트리 QA: CosmoSeed Inc. 파트너 슬롯 전반의 야간 용존산소량(DO), pH 및 기후 프로브 노이즈 정제·클렌징."
   },
   "Next: Exo-Brain & RAG →": {
-    "ko": "다음: Exo-Brain & RAG →"
+    "ko": "다음: Exo-Brain & RAG"
   },
   "Explore 3 Sub-Engines &darr;": {
     "ko": "3대 서브 엔진 분석 &darr;"
   },
   "← Intelligence-Core Overview": {
-    "ko": "← 인텔리전스 코어 개요"
+    "ko": "인텔리전스 코어 개요"
   },
   "INFOGRAPHIC 01 // NOCTURNAL SENSORY RADAR SPECIFICATION": {
     "ko": "인포그래픽 01 // 야간 센서리 레이더 사양 규격"
@@ -119347,13 +119347,13 @@ window.SC_TRANSLATIONS = {
     "ko": "c.a.n. 경영 영속성(Executive Continuity): 직관적인 휴먼 인사이트를 관리적 마찰 비용 없이 구조화된 PRD 및 부서별 실행 태스크로 즉각 디스패치."
   },
   "Next: Biz Intelligence →": {
-    "ko": "다음: 비즈니스 인텔리전스 (Biz Intelligence) →"
+    "ko": "다음: 비즈니스 인텔리전스 (Biz Intelligence)"
   },
   "Explore 3 Cognitive Modules &darr;": {
     "ko": "3대 핵심 인지 모듈 심층 탐색 &darr;"
   },
   "B2B Private RAG on Qubit-Biz →": {
-    "ko": "Qubit-Biz 기반 B2B 엔터프라이즈 프라이빗 RAG →"
+    "ko": "Qubit-Biz 기반 B2B 엔터프라이즈 프라이빗 RAG"
   },
   "INFOGRAPHIC 01 // DUAL-ENGINE VECTOR RAG & 08:00 AM EXECUTIVE BRIEFING PIPELINE": {
     "ko": "인포그래픽 01 // 듀얼 엔진 벡터 RAG 및 오전 08:00 경영진 브리핑 파이프라인"
@@ -119515,13 +119515,13 @@ window.SC_TRANSLATIONS = {
     "ko": "바이오 필드 실증(CosmoSeed Inc.): 야간 센서 드리프트 QA, Field Memory RAG, 5-Agent 상태 버스를 실제 농업 및 수산업 현장으로 확장 적용."
   },
   "Track A: Scarlet-AI →": {
-    "ko": "트랙 A: Scarlet-AI →"
+    "ko": "트랙 A: Scarlet-AI"
   },
   "Track B: Qubit-Biz →": {
-    "ko": "트랙 B: Qubit-Biz →"
+    "ko": "트랙 B: Qubit-Biz"
   },
   "Start Pillar 01: Data Intelligence →": {
-    "ko": "필러 01 착수: 데이터 인텔리전스 →"
+    "ko": "필러 01 착수: 데이터 인텔리전스"
   },
   "All 6 Engine Pillars &darr;": {
     "ko": "6대 엔진 필러 전체 &darr;"
@@ -119593,13 +119593,13 @@ window.SC_TRANSLATIONS = {
     "ko": "9대 AI 센터 • 커맨드 및 스페셜리스트"
   },
   "Explore Pillar (10 Sub-Modules) →": {
-    "ko": "필러 탐색 (10개 하위 모듈) →"
+    "ko": "필러 탐색 (10개 하위 모듈)"
   },
   "PILLAR 01 • SENSE (22:00–08:00)": {
     "ko": "PILLAR 01 • SENSE (감지·수집, 22:00–08:00)"
   },
   "Explore Pillar (3 Sub-Modules) →": {
-    "ko": "필러 탐색 (3개 하위 모듈) →"
+    "ko": "필러 탐색 (3개 하위 모듈)"
   },
   "PILLAR 02 • THINK (CORPORATE MEMORY)": {
     "ko": "PILLAR 02 • THINK (기업 메모리)"
@@ -119608,19 +119608,19 @@ window.SC_TRANSLATIONS = {
     "ko": "PILLAR 03 • 거버넌스 (자율 운영 체계)"
   },
   "Explore Pillar (4 Sub-Modules) →": {
-    "ko": "필라 상세 탐색 (4대 서브모듈) →"
+    "ko": "필라 상세 탐색 (4대 서브모듈)"
   },
   "PILLAR 04 • TRANSACT & PHYSICAL AI": {
     "ko": "PILLAR 04 • 트랜잭션 및 피지컬 AI"
   },
   "Explore Pillar (9 Sub-Modules) →": {
-    "ko": "필라 상세 탐색 (9대 서브모듈) →"
+    "ko": "필라 상세 탐색 (9대 서브모듈)"
   },
   "PILLAR 05 • CREATE & GALAXIFY": {
     "ko": "PILLAR 05 • 생성 및 갤럭시파이(Galaxify)"
   },
   "Explore Pillar (6 Sub-Modules) →": {
-    "ko": "필라 상세 탐색 (6대 서브모듈) →"
+    "ko": "필라 상세 탐색 (6대 서브모듈)"
   },
   "Landing Intelligence-Core into Smart Farming, Aquaculture & Yield-Lock Origin Verification": {
     "ko": "스마트 농업, 수산 양식 및 Yield-Lock 원산지 검증 체계로의 지능형 코어(Intelligence-Core) 산업적 안착"
@@ -119657,10 +119657,10 @@ window.SC_TRANSLATIONS = {
     "ko": "모듈-01"
   },
   "Brand New Online Delights": {
-    "ko": "▪ 혁신적 온라인 고객 경험(Online Delights) →"
+    "ko": "▪ 혁신적 온라인 고객 경험(Online Delights)"
   },
   "Brand New AI Delights": {
-    "ko": "▪ 차세대 AI 고객 경험(AI Delights) →"
+    "ko": "▪ 차세대 AI 고객 경험(AI Delights)"
   },
   "*SC AI Centers Nine Compartmentalized AI Centers Governed by Explicit Exclusion Boundaries.": {
     "ko": "*SC AI Centers: 명시적 배타적 경계(Exclusion Boundaries)로 통제되는 9개의 구획화된 AI 센터."
@@ -119951,7 +119951,7 @@ window.SC_TRANSLATIONS = {
     "ko": "One-Spark PRD 생성: 경영진의 모닝 메모를 익일 즉각 실행 가능한 론칭 로드맵으로 신속 변환."
   },
   "Next: Commerce & Trade Engine →": {
-    "ko": "다음: 커머스 & 무역 엔진 →"
+    "ko": "다음: 커머스 & 무역 엔진"
   },
   "Explore 4 Governance Modules &darr;": {
     "ko": "4대 거버넌스 모듈 살펴보기 &darr;"
@@ -120161,13 +120161,13 @@ window.SC_TRANSLATIONS = {
     "ko": "70/30 PG 분할 정산: 공급업체 정산금과 락업 바이어 재주문 캐시백 크레딧을 즉각 배분하는 게이트웨이 웹훅."
   },
   "Next: Agent & Creation Forge →": {
-    "ko": "다음: Agent & Creation Forge →"
+    "ko": "다음: Agent & Creation Forge"
   },
   "Explore 9 Trade & Physical AI Engines &darr;": {
     "ko": "9개 무역 및 Physical AI 엔진 살펴보기 ↓"
   },
   "Live Storefront: Scarlet-AI →": {
-    "ko": "라이브 스토어프론트: Scarlet-AI →"
+    "ko": "라이브 스토어프론트: Scarlet-AI"
   },
   "INFOGRAPHIC 01 // END-TO-END TRANSACTIONAL & PHYSICAL AI PIPELINE": {
     "ko": "인포그래픽 01 // 엔드투엔드 트랜잭션 및 PHYSICAL AI 파이프라인"
@@ -120317,16 +120317,16 @@ window.SC_TRANSLATIONS = {
     "ko": "온라인 & 공간 AI 딜라이트: 인터랙티브 역경매 및 5-Tier 3D 리빙 트윈 디스플레이로 디지털 커머스 확장."
   },
   "← Pillar 04: Commerce & Trade": {
-    "ko": "← Pillar 04: 커머스 & 무역"
+    "ko": "Pillar 04: 커머스 & 무역"
   },
   "Next: 9 SISTAR AI Centers →": {
-    "ko": "다음: 9대 SISTAR AI 센터 →"
+    "ko": "다음: 9대 SISTAR AI 센터"
   },
   "Explore 6 Creation Engines &darr;": {
     "ko": "6대 크리에이션 엔진 탐색 &darr;"
   },
   "Live Showcase: SISTAR Media →": {
-    "ko": "라이브 쇼케이스: SISTAR Media →"
+    "ko": "라이브 쇼케이스: SISTAR Media"
   },
   "INFOGRAPHIC 01 // GENERATIVE VENTURE & GTM PRODUCTION VELOCITY": {
     "ko": "인포그래픽 01 // 생성형 벤처 & GTM 프로덕션 속도"
@@ -120440,18 +120440,18 @@ window.SC_TRANSLATIONS = {
     "ja": "70/30決済手数料還元＆パートナー再発注リテンション・シミュレーター"
   },
   "Enter Trading Venue →": {
-    "ko": "트레이딩 데스크 열기 →",
-    "id": "Masuk ke Meja Dagang →",
-    "vi": "Mở sàn giao dịch →",
-    "zh-CN": "进入交易专席 →",
-    "ja": "トレーディングデスクを開く →"
+    "ko": "트레이딩 데스크 열기",
+    "id": "Masuk ke Meja Dagang",
+    "vi": "Mở sàn giao dịch",
+    "zh-CN": "进入交易专席",
+    "ja": "トレーディングデスクを開く"
   },
   "Explore Marketplace →": {
-    "ko": "마켓플레이스 열기 →",
-    "id": "Jelajahi Marketplace →",
-    "vi": "Khám phá sàn thương mại →",
-    "zh-CN": "探索交易市场 →",
-    "ja": "マーケットプレイスを開く →"
+    "ko": "마켓플레이스 열기",
+    "id": "Jelajahi Marketplace",
+    "vi": "Khám phá sàn thương mại",
+    "zh-CN": "探索交易市场",
+    "ja": "マーケットプレイスを開く"
   },
   "ai global trade": {
     "ko": "🔸 AI 글로벌 무역"
@@ -120469,7 +120469,7 @@ window.SC_TRANSLATIONS = {
     "ko": "B2B 제안서"
   },
   "Open cosmoseed.sistarcompany.com/solutions.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/solutions.html 바로가기 ↗"
+    "ko": "cosmoseed.sistarcompany.com/solutions.html 바로가기"
   },
   "AI Global Trade Multi-Brand FCL Consolidation, FTA Tariff Tunneling & K-SURE BNPL.": {
     "ko": "AI 글로벌 무역 멀티 브랜드 FCL 콘솔리데이션, FTA 관세 터널링 및 K-SURE BNPL"
@@ -120583,16 +120583,16 @@ window.SC_TRANSLATIONS = {
     "ko": "로트 시리얼화 기반 수출 QA: 선적 전 바코드, COA 및 Yield-Lock QR 검증을 통한 그레이마켓(비공식 유통) 유출 차단"
   },
   "Korea Trade HQ: SISTAR Korea ↗": {
-    "ko": "한국 무역 본부: SISTAR Korea ↗"
+    "ko": "한국 무역 본부: SISTAR Korea"
   },
   "Next: AI Marketplaces →": {
-    "ko": "다음: AI 마켓플레이스 →"
+    "ko": "다음: AI 마켓플레이스"
   },
   "Explore 4 Trade Venues &darr;": {
     "ko": "4대 트레이드 베뉴 탐색 &darr;"
   },
   "Open B2B Deal Proposals ↗": {
-    "ko": "오픈 B2B 딜 프로포절 ↗"
+    "ko": "오픈 B2B 딜 프로포절"
   },
   "INFOGRAPHIC 01 // SYNCHRONIZED CROSS-BORDER B2B EXECUTION FLOW": {
     "ko": "인포그래픽 01 // 동기화된 크로스보더 B2B 실행 플로우"
@@ -120712,10 +120712,10 @@ window.SC_TRANSLATIONS = {
     "ko": "Works with sisFarm 하드웨어: 범용 센서 키트, RaaS 액추에이터, 1~5티어 3D 리빙트윈(Living-Twin) 공간 디스플레이."
   },
   "← 01. AI Global Trade": {
-    "ko": "← 01. AI 글로벌 무역"
+    "ko": "01. AI 글로벌 무역"
   },
   "Next: Demand & Resell Engine →": {
-    "ko": "다음: 디맨드 & 리셀 엔진 →"
+    "ko": "다음: 디맨드 & 리셀 엔진"
   },
   "Explore 4 Marketplace Venues &darr;": {
     "ko": "4개 마켓플레이스 플랫폼 살펴보기 &darr;"
@@ -120940,13 +120940,13 @@ window.SC_TRANSLATIONS = {
     "ko": "전 주기 팩 사이즈 래더: Rp 1,320 단일 도즈 마이크로 사셰부터 20kg 전문 캐터리 및 프로 켄넬용 벌크 도매 백까지 전 규격 포괄."
   },
   "← Engine Room: Intelligence-Core": {
-    "ko": "← 엔진 룸: 인텔리전스 코어"
+    "ko": "엔진 룸: 인텔리전스 코어"
   },
   "Track B: Qubit-Biz SaaS →": {
-    "ko": "트랙 B: Qubit-Biz SaaS →"
+    "ko": "트랙 B: Qubit-Biz SaaS"
   },
   "01. AI Global Trade →": {
-    "ko": "01. AI 글로벌 무역 →"
+    "ko": "01. AI 글로벌 무역"
   },
   "02. AI Marketplaces": {
     "ko": "02. AI 마켓플레이스"
@@ -120958,19 +120958,19 @@ window.SC_TRANSLATIONS = {
     "ko": "트랙 01 • 글로벌 B2B 바이어를 위한 전용 트랙"
   },
   "Open Global Trade Desk →": {
-    "ko": "글로벌 트레이드 데스크 열기 →"
+    "ko": "글로벌 트레이드 데스크 열기"
   },
   "TRACK 02 • FOR CLINICS, RETAILERS & RESELLERS": {
     "ko": "트랙 02 • 클리닉, 리테일러 및 리셀러를 위한 전용 트랙"
   },
   "Explore Demand & Resell →": {
-    "ko": "수요 분석 및 리셀링 시작 →"
+    "ko": "수요 분석 및 리셀링 시작"
   },
   "TRACK 03 • FOR MAKERS & HARDWARE VENTURES": {
     "ko": "트랙 03 • 메이커 및 하드웨어 벤처를 위한 전용 트랙"
   },
   "Inspect O2O & Fulfillment →": {
-    "ko": "O2O 및 풀필먼트 인프라 확인 →"
+    "ko": "O2O 및 풀필먼트 인프라 확인"
   },
   "INFOGRAPHIC 01 // CONVERSATIONAL DEAL CLOSING & CONCURRENT 4-PARTY CLEARING": {
     "ko": "인포그래픽 01 // 대화형 계약 체결 및 동시 4자 클리어링"
@@ -121012,7 +121012,7 @@ window.SC_TRANSLATIONS = {
     "ko": "연환산 파트너 재주문 크레딧: $25,200 / 연"
   },
   "Request Partner Terms ↗": {
-    "ko": "파트너십 계약 조건 요청 ↗"
+    "ko": "파트너십 계약 조건 요청"
   },
   "02 // LIVE BRANDS & PHYSICAL PORTFOLIOS TRANSACTING TODAY": {
     "ko": "02 // 현재 실거래 체결 중인 라이브 브랜드 및 실물 포트폴리오"
@@ -121030,7 +121030,7 @@ window.SC_TRANSLATIONS = {
     "ko": "핵심 엔진 01 • 직접 B2B 무역"
   },
   "Enter Commercial Hub (4 Venues) →": {
-    "ko": "커머셜 허브 진입 (4개 베뉴) →"
+    "ko": "커머셜 허브 진입 (4개 베뉴)"
   },
   "CORE ENGINE 02 • SHOPPABLE & ROBOT MARTS": {
     "ko": "핵심 엔진 02 • 쇼퍼블 및 로봇 마트"
@@ -121039,13 +121039,13 @@ window.SC_TRANSLATIONS = {
     "ko": "핵심 엔진 03 • 디맨드 풀 및 70/30 수수료 배분"
   },
   "Enter Commercial Hub (3 Venues) →": {
-    "ko": "커머셜 허브 진입 (3개 베뉴) →"
+    "ko": "커머셜 허브 진입 (3개 베뉴)"
   },
   "CORE ENGINE 04 • ON-DEMAND ODM & O2O": {
     "ko": "핵심 엔진 04 • 온디맨드 ODM 및 O2O"
   },
   "Enter Commercial Hub (2 Venues) →": {
-    "ko": "커머셜 허브 진입 (2개 거점) →"
+    "ko": "커머셜 허브 진입 (2개 거점)"
   },
   "Replaced Legacy PG / Broker Fee Benchmark 6.0% Typical Cross-Border PG + Sub-Broker Spread 4.5% Regional B2B Gateway & FX Handling Spread 8.0% Marketplace Commission + Ad-Toll Benchmark": {
     "ko": "대체된 레거시 PG / 브로커 수수료 벤치마크 6.0% 전형적 크로스보더 PG + 서브 브로커 스프레드 4.5% 역내 B2B 게이트웨이 및 FX 취급 스프레드 8.0% 마켓플레이스 수수료 + 광고 통행세(Ad-Toll) 벤치마크"
@@ -121079,18 +121079,18 @@ window.SC_TRANSLATIONS = {
     "ja": "アセットライトな地域ペットウェルネス・エコリフィルバー＆O2Oピックアップ拠点。"
   },
   "Open Venue Specification →": {
-    "ko": "세부 플랫폼 명세 열기 →",
-    "id": "Buka Spesifikasi Venue →",
-    "vi": "Mở thông số sàn →",
-    "zh-CN": "打开专席技术规范 →",
-    "ja": "プラットフォーム仕様を開く →"
+    "ko": "세부 플랫폼 명세 열기",
+    "id": "Buka Spesifikasi Venue",
+    "vi": "Mở thông số sàn",
+    "zh-CN": "打开专席技术规范",
+    "ja": "プラットフォーム仕様を開く"
   },
   "Inspect O2O / 3PL Spec →": {
-    "ko": "O2O / 3PL 명세 열기 →",
-    "id": "Lihat Spesifikasi O2O / 3PL →",
-    "vi": "Xem thông số O2O / 3PL →",
-    "zh-CN": "查看 O2O / 3PL 规范 →",
-    "ja": "O2O / 3PL仕様を開く →"
+    "ko": "O2O / 3PL 명세 열기",
+    "id": "Lihat Spesifikasi O2O / 3PL",
+    "vi": "Xem thông số O2O / 3PL",
+    "zh-CN": "查看 O2O / 3PL 规范",
+    "ja": "O2O / 3PL仕様を開く"
   },
   "← 02. AI Marketplaces": {
     "ko": "02. AI 마켓플레이스"
@@ -121108,7 +121108,7 @@ window.SC_TRANSLATIONS = {
     "ko": "로보틱스 마켓플레이스 (Robot Market)"
   },
   "SISTAR Studio Media →": {
-    "ko": "SISTAR Studio 미디어 →"
+    "ko": "SISTAR Studio 미디어"
   },
   "MARKET 04 • WORKS WITH SISFARM": {
     "ko": "MARKET 04 • SISFARM 연동 시스템"
@@ -121150,7 +121150,7 @@ window.SC_TRANSLATIONS = {
     "ko": "다둥이(Multi-Pet) 가구 밸류 프로포지션: 볼륨 결집형 공동구매 티어를 통해 다묘·다견 가정에도 한국산 최고급 뉴트리션 솔루션에 대한 접근성을 제도적으로 보장합니다."
   },
   "← Demand & Resell Hub": {
-    "ko": "← 수요 결집 및 리셀 허브 (Demand & Resell Hub)"
+    "ko": "수요 결집 및 리셀 허브 (Demand & Resell Hub)"
   },
   "INFOGRAPHIC 01 // SISCART & BUY4ME OPERATING MECHANICS": {
     "ko": "INFOGRAPHIC 01 // SISCART & BUY4ME 운영 메커니즘(OPERATING MECHANICS)"
@@ -121282,7 +121282,7 @@ window.SC_TRANSLATIONS = {
     "ko": "총 풀 규모(Total Pool Volume): $2,167 • 70% PG 리베이트 풀: $91"
   },
   "Open SisCart Spec →": {
-    "ko": "SisCart 명세 열람 →"
+    "ko": "SisCart 명세 열람"
   },
   "01 // ZERO-FIXED-HR RESELLING & PROACTIVE FEFO LIQUIDITY": {
     "ko": "01 // 고정 인건비 제로(Zero-Fixed-HR) 리셀링 및 선제적 FEFO 유동성"
@@ -121396,13 +121396,13 @@ window.SC_TRANSLATIONS = {
     "ko": "유휴 공간 전환 모델: 저활용 로컬 유휴 점포를 모듈형 민트 컬러 커뮤니티 앵커로 신속하게 전환 구축."
   },
   "← O2O & Fulfillment Hub": {
-    "ko": "← O2O 및 풀필먼트 허브"
+    "ko": "O2O 및 풀필먼트 허브"
   },
   "Biz-Hub Franchiseship": {
     "ko": "Biz-Hub 프랜차이즈십"
   },
   "Challenger S1–S6 Operator →": {
-    "ko": "Challenger S1–S6 오퍼레이터 →"
+    "ko": "Challenger S1–S6 오퍼레이터"
   },
   "INFOGRAPHIC 01 // 4-IN-1 NEIGHBORHOOD UNIT ECONOMICS": {
     "ko": "INFOGRAPHIC 01 // 4-IN-1 근린 거점 유닛 이코노믹스"
@@ -121507,16 +121507,16 @@ window.SC_TRANSLATIONS = {
     "ko": "콜드체인 라스트마일 주권: 동물병원 및 권역별 O2O 노드를 전담하는 실시간 온도 로깅 특화 밴 플릿 운용."
   },
   "← 03. Demand & Resell Engine": {
-    "ko": "← 03. 수요 창출 및 리셀 엔진"
+    "ko": "03. 수요 창출 및 리셀 엔진"
   },
   "Scarlet-AI Master Hub →": {
-    "ko": "Scarlet-AI 마스터 허브 →"
+    "ko": "Scarlet-AI 마스터 허브"
   },
   "Explore 2 O2O & 3PL Venues &darr;": {
     "ko": "O2O 및 3PL 거점 2종 상세 보기 ↓"
   },
   "5-Hub CDOB Logistics (SC.ID) ↗": {
-    "ko": "5개 거점 CDOB 로지스틱스 (SC.ID) ↗"
+    "ko": "5개 거점 CDOB 로지스틱스 (SC.ID)"
   },
   "INFOGRAPHIC 01 // END-TO-END ON-DEMAND FULFILLMENT ARCHITECTURE": {
     "ko": "인포그래픽 01 // 엔드투엔드 온디맨드 풀필먼트 아키텍처"
@@ -121627,18 +121627,18 @@ window.SC_TRANSLATIONS = {
     "ja": "6言語ブランドポータル、量子コマース決済モジュール＆フィジカルAIのターンキー複製。"
   },
   "Open SaaS Specification →": {
-    "ko": "SaaS 명세 열기 →",
-    "id": "Buka Spesifikasi SaaS →",
-    "vi": "Mở thông số SaaS →",
-    "zh-CN": "打开 SaaS 技术规范 →",
-    "ja": "SaaS仕様を開く →"
+    "ko": "SaaS 명세 열기",
+    "id": "Buka Spesifikasi SaaS",
+    "vi": "Mở thông số SaaS",
+    "zh-CN": "打开 SaaS 技术规范",
+    "ja": "SaaS仕様を開く"
   },
   "Open Forge Specification →": {
-    "ko": "벤처 포지 명세 열기 →",
-    "id": "Buka Spesifikasi Forge →",
-    "vi": "Mở thông số Forge →",
-    "zh-CN": "打开克隆工坊规范 →",
-    "ja": "フォージ仕様を開く →"
+    "ko": "벤처 포지 명세 열기",
+    "id": "Buka Spesifikasi Forge",
+    "vi": "Mở thông số Forge",
+    "zh-CN": "打开克隆工坊规范",
+    "ja": "フォージ仕様を開く"
   },
   "enterprise os": {
     "ko": "🔸 엔터프라이즈 OS"
@@ -121767,13 +121767,13 @@ window.SC_TRANSLATIONS = {
     "ko": "다국가 VAT 및 관세 동기화: 크로스보더 무역 및 글로벌 유통 그룹에 최적화된 링펜스(Ring-fenced) 법인 회계 체계."
   },
   "← Qubit-Biz Overview": {
-    "ko": "← Qubit-Biz 개요"
+    "ko": "Qubit-Biz 개요"
   },
   "Inspect 5 Enterprise OS Modules &darr;": {
     "ko": "5대 Enterprise OS 모듈 점검 &darr;"
   },
   "Request Enterprise Trial →": {
-    "ko": "엔터프라이즈 트라이얼 신청 →"
+    "ko": "엔터프라이즈 트라이얼 신청"
   },
   "INFOGRAPHIC 01 // END-TO-END COGNITIVE BACK-OFFICE PIPELINE": {
     "ko": "인포그래픽 01 // 엔드투엔드 코그너티브 백오피스 파이프라인"
@@ -121824,7 +121824,7 @@ window.SC_TRANSLATIONS = {
     "ko": "OS 모듈 04 • 프라이빗 엔터프라이즈 RAG"
   },
   "Open cosmoseed.sistarcompany.com/investors.html ↗": {
-    "ko": "cosmoseed.sistarcompany.com/investors.html 바로가기 ↗"
+    "ko": "cosmoseed.sistarcompany.com/investors.html 바로가기"
   },
   "24–72h Venture Cloning Factory Cloning 6-Language Brand Portals, Quantum Commerce Modules & Physical AI.": {
     "ko": "24~72시간 벤처 클로닝 팩토리: 6개 국어 브랜드 포털, 퀀텀 커머스 모듈 및 피지컬 AI 복제·구축 인프라."
@@ -121857,7 +121857,7 @@ window.SC_TRANSLATIONS = {
     "ko": "단순 HTML 템플릿 수정에 그치는 표면적인 웹사이트 빌더와 달리, Venture Cloning Factory는 복제된 모든 브랜드 포털을 Qubit ERP, Ms. Scarlet 24/7 B2B 클로징 엔진, 그리고 물리적 웨어하우스/필드 원격 계측(Telemetry) 시스템과 직접 유기적으로 연동합니다."
   },
   "Our flagship physical-industry proof is CosmoSeed Inc. (cosmoseed.sistarcompany.com ↗)—our dedicated smart-farming AI spin-off corporation. Using this exact Venture Cloning and Physical AI stack, CosmoSeed Inc. orchestrates rural Space Bank farms, third-party RaaS robotics, sisFarm Verify CCTV/weigh-scale origin QR kits, and 5-Tier 3D Living-Twin spatial displays without heavy land or factory CapEx.": {
-    "ko": "당사의 실물 산업 부문 플래그십 실증 사례는 스마트 파밍 AI 전담 분사 법인인 CosmoSeed Inc. (cosmoseed.sistarcompany.com ↗)입니다. CosmoSeed Inc.는 바로 이 동일한 Venture Cloning 및 Physical AI 스택을 활용하여, 대규모 토지 매입이나 공장 CapEx 투자 없이도 지방 소재 Space Bank 농장, 서드파티 RaaS 로보틱스, sisFarm Verify CCTV/계량 스케일 원산지 QR 키트, 그리고 5-Tier 3D 리빙트윈(Living-Twin) 공간 디스플레이를 정교하게 오케스트레이션합니다."
+    "ko": "당사의 실물 산업 부문 플래그십 실증 사례는 스마트 파밍 AI 전담 분사 법인인 CosmoSeed Inc. (cosmoseed.sistarcompany.com)입니다. CosmoSeed Inc.는 바로 이 동일한 Venture Cloning 및 Physical AI 스택을 활용하여, 대규모 토지 매입이나 공장 CapEx 투자 없이도 지방 소재 Space Bank 농장, 서드파티 RaaS 로보틱스, sisFarm Verify CCTV/계량 스케일 원산지 QR 키트, 그리고 5-Tier 3D 리빙트윈(Living-Twin) 공간 디스플레이를 정교하게 오케스트레이션합니다."
   },
   "Select any Tier-3 module below to review our 6-language semantic web builder, turnkey quantum commerce modules, Physical AI robotics specs, or the CosmoSeed Inc. spin-off orchestration dossier:": {
     "ko": "당사의 6개 국어 시맨틱 웹 빌더, 턴키 퀀텀 커머스 모듈, 피지컬 AI(Physical AI) 로보틱스 사양서, 또는 CosmoSeed Inc. 분사 오케스트레이션 투자 실사 도시에(Dossier)를 검토하시려면 아래의 Tier-3 모듈을 선택하십시오:"
@@ -121890,16 +121890,16 @@ window.SC_TRANSLATIONS = {
     "ko": "피지컬 AI & RaaS 플러그인: 디지털 벤처 클로닝을 자동화된 재고 실사 및 필드 로보틱스로 확장."
   },
   "← 01. Enterprise AI OS": {
-    "ko": "← 01. 엔터프라이즈 AI OS"
+    "ko": "01. 엔터프라이즈 AI OS"
   },
   "Next: Growth, Talent & Media →": {
-    "ko": "다음: 성장, 인재 & 미디어 →"
+    "ko": "다음: 성장, 인재 & 미디어"
   },
   "Explore 4 Cloning & Physical AI Modules &darr;": {
     "ko": "4대 클로닝 및 피지컬 AI 모듈 살펴보기 &darr;"
   },
   "Live Spin-Off Proof: CosmoSeed Inc. ↗": {
-    "ko": "라이브 스핀오프 실증: CosmoSeed Inc. ↗"
+    "ko": "라이브 스핀오프 실증: CosmoSeed Inc."
   },
   "INFOGRAPHIC 01 // TURNKEY VENTURE-AS-A-SERVICE (VAAS) THROUGHPUT": {
     "ko": "인포그래픽 01 // 턴키 벤처 서비스(VaaS) 스루풋"
@@ -122109,16 +122109,16 @@ window.SC_TRANSLATIONS = {
     "ko": "4자간 공간 및 현물 상계(Offsetting): 파트너사의 유휴 창고 베이(Bay) 및 ODM 가동조를 비현금성 SaaS 결제 크레딧으로 전환"
   },
   "Live Spin-Off Proof (CosmoSeed Inc. ↗): Asset-light 4-party farm, RaaS robotics, and Yield-Lock QR SaaS orchestration.": {
-    "ko": "실시간 스핀오프 실증 사례 (CosmoSeed Inc. ↗): 에셋라이트(Asset-light) 4자 농장, RaaS 로보틱스 및 Yield-Lock QR SaaS 오케스트레이션"
+    "ko": "실시간 스핀오프 실증 사례 (CosmoSeed Inc.): 에셋라이트(Asset-light) 4자 농장, RaaS 로보틱스 및 Yield-Lock QR SaaS 오케스트레이션"
   },
   "← Track A: Scarlet-AI Trade": {
-    "ko": "← 트랙 A: Scarlet-AI 무역"
+    "ko": "트랙 A: Scarlet-AI 무역"
   },
   "Partner Onboarding →": {
-    "ko": "파트너 온보딩 →"
+    "ko": "파트너 온보딩"
   },
   "01. Enterprise AI OS →": {
-    "ko": "01. 엔터프라이즈 AI OS →"
+    "ko": "01. 엔터프라이즈 AI OS"
   },
   "02. Venture Cloning Factory": {
     "ko": "02. 벤처 클로닝 팩토리"
@@ -122175,7 +122175,7 @@ window.SC_TRANSLATIONS = {
     "ko": "선택적 비현금 결제: 4-Way ODM / 스페이스 상계(Offset) 적용 가능"
   },
   "Request B2B Quote →": {
-    "ko": "B2B 견적 요청 →"
+    "ko": "B2B 견적 요청"
   },
   "02 // FOUR COMMERCIALIZATION & MONETIZATION TRACKS": {
     "ko": "02 // 4대 상업화 및 수익화 트랙"
@@ -122190,13 +122190,13 @@ window.SC_TRANSLATIONS = {
     "ko": "아레나 01 • 엔터프라이즈 AI OS & RAG SAAS"
   },
   "Open B2B Arena (5 Modules) →": {
-    "ko": "B2B 아레나 바로가기 (5개 모듈) →"
+    "ko": "B2B 아레나 바로가기 (5개 모듈)"
   },
   "ARENA 02 • 24–72H VENTURE CLONING & RAAS": {
     "ko": "아레나 02 • 24–72시간 벤처 클로닝 & RAAS"
   },
   "Open B2B Arena (4 Modules) →": {
-    "ko": "B2B 아레나 바로가기 (4개 모듈) →"
+    "ko": "B2B 아레나 바로가기 (4개 모듈)"
   },
   "ARENA 03 • TALENT, AGENCY-IN-A-BOX & GAMES": {
     "ko": "아레나 03 • 탤런트, 에이전시-인-어-박스 & 게임"
@@ -122233,18 +122233,18 @@ window.SC_TRANSLATIONS = {
     "ja": "遊休倉庫・農地、専門家時間、研究開発IP＆余剰在庫を生産的なB2B資本へと転換。"
   },
   "Open Solution Spec →": {
-    "ko": "솔루션 명세 열기 →",
-    "id": "Buka Spesifikasi Solusi →",
-    "vi": "Mở thông số giải pháp →",
-    "zh-CN": "打开方案规范 →",
-    "ja": "ソリューション仕様を開く →"
+    "ko": "솔루션 명세 열기",
+    "id": "Buka Spesifikasi Solusi",
+    "vi": "Mở thông số giải pháp",
+    "zh-CN": "打开方案规范",
+    "ja": "ソリューション仕様を開く"
   },
   "Inspect FinTech / Bank Spec →": {
-    "ko": "핀테크 / 가치은행 명세 열기 →",
-    "id": "Lihat Spesifikasi FinTech / Bank →",
-    "vi": "Xem thông số FinTech / Ngân hàng →",
-    "zh-CN": "查看金融 / 价值银行规范 →",
-    "ja": "フィンテック／バンク仕様を開く →"
+    "ko": "핀테크 / 가치은행 명세 열기",
+    "id": "Lihat Spesifikasi FinTech / Bank",
+    "vi": "Xem thông số FinTech / Ngân hàng",
+    "zh-CN": "查看金融 / 价值银行规范",
+    "ja": "フィンテック／バンク仕様を開く"
   },
   "← 02. Venture Cloning Factory": {
     "ko": "02. 벤처 클로닝 팩토리"
@@ -122295,10 +122295,10 @@ window.SC_TRANSLATIONS = {
     "ko": "현장 전시 및 클리닉 액티베이션: 현지 Challenger 팀에 의해 실행되는 SISTAR Fair 등 고도화된 권역별 쇼케이스."
   },
   "← Growth, Talent & Media Hub": {
-    "ko": "← 성장, 인재 및 미디어 허브"
+    "ko": "성장, 인재 및 미디어 허브"
   },
   "Challengers Portal (S1–S6) →": {
-    "ko": "Challengers 포털 (S1–S6) →"
+    "ko": "Challengers 포털 (S1–S6)"
   },
   "INFOGRAPHIC 01 // TTP (TARGET • TIMELINE • PROCESS) PACKAGING FRAMEWORK": {
     "ko": "인포그래픽 01 // TTP(목표 • 타임라인 • 프로세스) 패키징 프레임워크"
@@ -122442,7 +122442,7 @@ window.SC_TRANSLATIONS = {
     "ko": "5대 성장 및 탤런트 엔진 살펴보기 &darr;"
   },
   "SISTAR Studio Showcase →": {
-    "ko": "SISTAR Studio 쇼케이스 →"
+    "ko": "SISTAR Studio 쇼케이스"
   },
   "INFOGRAPHIC 01 // FULL-FUNNEL ORGANIC GTM & TALENT TELEMETRY": {
     "ko": "인포그래픽 01 // 풀퍼널 오가닉 GTM 및 탤런트 텔레메트리"
@@ -122640,10 +122640,10 @@ window.SC_TRANSLATIONS = {
     "ko": "책임 있는 영양 순환 체계: 임상 처방 및 일반 리테일 가격 정책을 완벽히 방어하면서 고품질 반려동물 영양원의 자원 생산성을 극대화"
   },
   "← Quantum FinTech & Banks Hub": {
-    "ko": "← 퀀텀 핀테크 & 뱅크스 허브 (Quantum FinTech & Banks Hub)"
+    "ko": "퀀텀 핀테크 & 뱅크스 허브 (Quantum FinTech & Banks Hub)"
   },
   "Farmland Space Bank (CosmoSeed Inc.) ↗": {
-    "ko": "팜랜드 스페이스 뱅크 (CosmoSeed Inc.) ↗"
+    "ko": "팜랜드 스페이스 뱅크 (CosmoSeed Inc.)"
   },
   "INFOGRAPHIC 01 // FOUR TANGIBLE ASSET POOLS": {
     "ko": "인포그래픽 01 // 4대 유형자산 풀"
@@ -122739,13 +122739,13 @@ window.SC_TRANSLATIONS = {
     "ko": "도심 및 항만 Space Bank: 유휴 냉동·냉장 창고 및 보세 창고 베이를 상계 가능한 엔터프라이즈 소프트웨어 크레딧으로 전환"
   },
   "Rural Farmland Space Bank: Asset-light greenhouse and orchard slot contracting deployed with CosmoSeed Inc. ↗": {
-    "ko": "농촌 농경지 Space Bank: CosmoSeed Inc.와 전개하는 에셋라이트(Asset-Light) 온실 및 과수원 슬롯 계약 ↗"
+    "ko": "농촌 농경지 Space Bank: CosmoSeed Inc.와 전개하는 에셋라이트(Asset-Light) 온실 및 과수원 슬롯 계약"
   },
   "← 03. Growth, Talent & Media": {
-    "ko": "← 03. 성장, 핵심 인재 및 미디어"
+    "ko": "03. 성장, 핵심 인재 및 미디어"
   },
   "Qubit-Biz Master Hub →": {
-    "ko": "Qubit-Biz 마스터 허브 →"
+    "ko": "Qubit-Biz 마스터 허브"
   },
   "Try 4-Way Offset Simulator &darr;": {
     "ko": "4원 상계 시뮬레이터 실행 &darr;"
@@ -122784,7 +122784,7 @@ window.SC_TRANSLATIONS = {
     "ko": "외환 송금 비용 절감: 이중 SWIFT 환전 손실(Drag) 방지"
   },
   "Propose Barter Offset ↗": {
-    "ko": "바터 상계 제안 ↗"
+    "ko": "바터 상계 제안"
   },
   "01 // REAL-ECONOMY COMMERCIAL CONTRACTS — ZERO SPECULATIVE TOKEN RISK": {
     "ko": "01 // 실물 경제 상업 계약 — 투기성 토큰 리스크 제로"
@@ -122846,11 +122846,11 @@ window.SC_TRANSLATIONS = {
     "ja": "港湾通関から農場現場まで熱帯地域の養鶏・養豚・畜産インテグレーターを守るコールドチェーン防疫。"
   },
   "Open Sub-Monograph →": {
-    "ko": "세부 모노그래프 열기 →",
-    "id": "Buka Sub-Monograf →",
-    "vi": "Mở chuyên khảo con →",
-    "zh-CN": "打开子专题报告 →",
-    "ja": "サブモノグラフを開く →"
+    "ko": "세부 모노그래프 열기",
+    "id": "Buka Sub-Monograf",
+    "vi": "Mở chuyên khảo con",
+    "zh-CN": "打开子专题报告",
+    "ja": "サブモノグラフを開く"
   },
   "scarlett the cat": {
     "ko": "스칼렛 더 캣 (Scarlett The Cat)"
@@ -122970,7 +122970,7 @@ window.SC_TRANSLATIONS = {
     "ko": "50일 턴키 PB/ODM 및 NBS 샤셰: 1,320루피아 단일식 트라이얼 팩과 함께 유통사 맞춤형 커스텀 브랜드 동시 지원."
   },
   "Official Hub: sispet.sistarcompany.com ↗": {
-    "ko": "공식 허브: sispet.sistarcompany.com ↗"
+    "ko": "공식 허브: sispet.sistarcompany.com"
   },
   "5 LIVE PET NUTRITION PORTALS": {
     "ko": "5개 라이브 펫 뉴트리션 포털"
@@ -123135,7 +123135,7 @@ window.SC_TRANSLATIONS = {
     "ko": "인도-한국 피토제닉(Phytogenic) 시너지: 표준화된 아유르베다 지표 성분과 한국의 피부 장벽 재건 기술의 융합."
   },
   "CHD Medics Portal ↗": {
-    "ko": "CHD Medics 포털 ↗"
+    "ko": "CHD Medics 포털"
   },
   "2 LIVE CLINICAL VET PORTALS": {
     "ko": "가동 중인 2대 임상 수의학 포털"
@@ -123246,7 +123246,7 @@ window.SC_TRANSLATIONS = {
     "ko": "원격 적외선(IR) 터치 피딩 및 수조 청소 부담 제로로 오피스 데스크에서 구현되는 실제 생체 산호/수초 탱크 향유"
   },
   "Co-operated with CosmoSeed Inc. ↗": {
-    "ko": "CosmoSeed Inc. 공동 협력 운영 ↗"
+    "ko": "CosmoSeed Inc. 공동 협력 운영"
   },
   "Aquasis Segment": {
     "ko": "Aquasis 부문"
@@ -123273,10 +123273,10 @@ window.SC_TRANSLATIONS = {
     "ko": "ASEAN 부화장 바이오시큐리티: 인도네시아 및 베트남 전역의 고밀도 새우 및 해양 종묘(Broodstock) 방역 보호."
   },
   "Agentic Aqua Tech: CosmoSeed Inc. ↗": {
-    "ko": "에이전틱 아쿠아 테크: CosmoSeed Inc. ↗"
+    "ko": "에이전틱 아쿠아 테크: CosmoSeed Inc."
   },
   "Explore Agentic Aquaculture ↗": {
-    "ko": "에이전틱 수산양식(Agentic Aquaculture) 탐색 ↗"
+    "ko": "에이전틱 수산양식(Agentic Aquaculture) 탐색"
   },
   "INFOGRAPHIC 01 // CLOSED-LOOP AQUATIC BIOSECURITY & TELE-AQUARIUM PIPELINE": {
     "ko": "인포그래픽 01 // 폐쇄 루프 수생 바이오시큐리티 및 텔레-아쿠아리움 파이프라인"
@@ -123363,10 +123363,10 @@ window.SC_TRANSLATIONS = {
     "ko": "USDA 및 AOAC 공인 식품 안전: 글로벌 사료 공장 및 참치 가공 시설의 품질을 보증하는 10분 신속 정량 곰팡이독소(Mycotoxin) 및 히스타민 진단 키트."
   },
   "Manufacturer Portal: SISTAR BH Korea ↗": {
-    "ko": "제조사 포털: SISTAR BH Korea ↗"
+    "ko": "제조사 포털: SISTAR BH Korea"
   },
   "SHTP Cleanroom (DFU) ↗": {
-    "ko": "SHTP 클린룸 (DFU) ↗"
+    "ko": "SHTP 클린룸 (DFU)"
   },
   "5-PAGE ISO 13485 MANUFACTURER PORTAL": {
     "ko": "5페이지 구성 ISO 13485 제조사 포털"
@@ -123444,13 +123444,13 @@ window.SC_TRANSLATIONS = {
     "ko": "사료공장용 프리믹스 및 독소 제어 솔루션: 아플라톡신(Aflatoxin)/DON 신속 스크리닝 키트와 고안정성 기능성 프리믹스를 정밀 결합합니다."
   },
   "ASEAN Cold-Chain Anchor: PT. SISTAR Indonesia ↗": {
-    "ko": "아세안 콜드체인 앵커: PT. SISTAR Indonesia ↗"
+    "ko": "아세안 콜드체인 앵커: PT. SISTAR Indonesia"
   },
   "ONSHORE MAH & 5 CDOB COLD HUBS": {
     "ko": "현지 품목허가권(MAH) 및 5대 CDOB 콜드체인 허브"
   },
   "Open PT. SISTAR Indonesia ↗": {
-    "ko": "PT. SISTAR Indonesia 바로가기 ↗"
+    "ko": "PT. SISTAR Indonesia 바로가기"
   },
   "INFOGRAPHIC 01 // TROPICAL LIVESTOCK & BIOLOGICS INFRASTRUCTURE": {
     "ko": "인포그래픽 01 // 열대 축산 및 바이오로직스 인프라"
@@ -123534,7 +123534,7 @@ window.SC_TRANSLATIONS = {
     "ko": "K-SURE 보증 B2B 크레딧 및 70% PG 재발주 리베이트가 연동된 FarmCentric 기반 백신 접종 캘린더 자동 재고 보충"
   },
   "Open cosmoseed.sistarcompany.com/solutions.html#esg ↗": {
-    "ko": "cosmoseed.sistarcompany.com/solutions.html#esg 바로가기 ↗"
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#esg 바로가기"
   },
   "*SC Biz-Galaxy Entangled Vertical Brands Powered by One Cognitive & Manufacturing Spine.": {
     "ko": "단일 인지 및 제조 스파인(Spine) 기반으로 얽힘(Entangled) 결합된 *SC Biz-Galaxy 버티컬 브랜드군."
@@ -123615,16 +123615,16 @@ window.SC_TRANSLATIONS = {
     "ko": "유통 채널 무결성 최우선주의: 원내 전용 전문 치료제와 전문 리테일 영양 테라피 간의 엄격한 유통 경계 설정을 통해 의료진의 확고한 신뢰 구축."
   },
   "← Trade Arena: Scarlet-AI": {
-    "ko": "← 무역 아레나: Scarlet-AI"
+    "ko": "무역 아레나: Scarlet-AI"
   },
   "Co-Creation: Biz-Hub →": {
-    "ko": "공동 창출: Biz-Hub →"
+    "ko": "공동 창출: Biz-Hub"
   },
   "Explore All 11 Vertical Stars &darr;": {
     "ko": "11개 버티컬 스타 전 부문 탐색 &darr;"
   },
   "Live Family Sites Directory →": {
-    "ko": "실시간 패밀리 사이트 디렉토리 →"
+    "ko": "실시간 패밀리 사이트 디렉토리"
   },
   "INFOGRAPHIC 01 // INTERACTIVE BRAND CONSTELLATION EXPLORER": {
     "ko": "인포그래픽 01 // 인터랙티브 브랜드 성좌 익스플로러"
@@ -123648,28 +123648,28 @@ window.SC_TRANSLATIONS = {
     "ko": "인간-AI 심리측정학 • 핵심 인재"
   },
   "Open Dossier (4 L3) →": {
-    "ko": "도시에 열람 (4 L3) →"
+    "ko": "도시에 열람 (4 L3)"
   },
   "COMPANION NUTRITION • 46+ SKUS": {
     "ko": "반려동물 기능성 영양 • 46+ SKU"
   },
   "Open Dossier (5 L3) →": {
-    "ko": "도시에 열람 (5 L3) →"
+    "ko": "도시에 열람 (5 L3)"
   },
   "Live Site ↗": {
-    "ko": "라이브 사이트 바로가기 ↗"
+    "ko": "라이브 사이트 바로가기"
   },
   "CLINICAL VETRX • 38 KVGMP SKUS": {
     "ko": "임상 수의처방(VetRx) • 38 KVGMP SKU"
   },
   "Open Dossier (2 L3) →": {
-    "ko": "도시에 열람 (2 L3) →"
+    "ko": "도시에 열람 (2 L3)"
   },
   "MARINE & AQUACULTURE • BIO-AI": {
     "ko": "해양 및 수산양식 • 바이오-AI"
   },
   "Open Dossier (1 L3) →": {
-    "ko": "도시에 열람 (1 L3) →"
+    "ko": "도시에 열람 (1 L3)"
   },
   "PHYTOGENIC WELLNESS • INDIA-KR": {
     "ko": "식물유래 웰니스 • 인도-한국"
@@ -123693,7 +123693,7 @@ window.SC_TRANSLATIONS = {
     "ko": "스마트팜 AI 법인 • SISFARM"
   },
   "Open Dossier (3 L3) →": {
-    "ko": "도시에 열람 (3 L3) →"
+    "ko": "도시에 열람 (3 L3)"
   },
   "01 // QUANTUM VALUE ENTANGLEMENT ACROSS VERTICALS": {
     "ko": "01 // 버티컬 전반의 양자 가치 얽힘(Quantum Value Entanglement)"
@@ -123792,7 +123792,7 @@ window.SC_TRANSLATIONS = {
     "ko": "다문화 코호트 캘리브레이션: 6개 언어 기반으로 원활히 협업할 수 있도록 한국, ASEAN 및 글로벌 챌린저 역량 최적화."
   },
   "Challengers Track (S1–S6) →": {
-    "ko": "챌린저스 트랙 (S1–S6) →"
+    "ko": "챌린저스 트랙 (S1–S6)"
   },
   "INFOGRAPHIC 01 // HUMAN-IN-THE-LOOP COGNITIVE ARCHITECTURE": {
     "ko": "인포그래픽 01 // HUMAN-IN-THE-LOOP 인지 아키텍처"
@@ -123879,7 +123879,7 @@ window.SC_TRANSLATIONS = {
     "ko": "CA KOREA"
   },
   "sisPet Hub ↗": {
-    "ko": "SISPet 허브 ↗"
+    "ko": "SISPet 허브"
   },
   "Natural Bio Balance System": {
     "ko": "천연 바이오 밸런스 시스템"
@@ -123978,7 +123978,7 @@ window.SC_TRANSLATIONS = {
     "ko": "유연한 ODM 및 사셰(Sachet) 포맷: 신흥 시장용 단일 도즈 리테일 및 프리미엄 아포테케리 보틀 완벽 대응."
   },
   "Clinical Vet Line: MedIX Ayurvedic ↗": {
-    "ko": "클리니컬 벳 라인: MedIX Ayurvedic ↗"
+    "ko": "클리니컬 벳 라인: MedIX Ayurvedic"
   },
   "INFOGRAPHIC 01 // PHYTOGENIC STANDARDIZATION & BILATERAL MOAT": {
     "ko": "인포그래픽 01 // 파이토제닉 표준화 및 양자간 경제적 해자(BILATERAL MOAT)"
@@ -124092,7 +124092,7 @@ window.SC_TRANSLATIONS = {
     "ko": "턴키(Turnkey) 방식 K-12 과학 교실 및 지자체 ESG 스마트팜 체험관 공급"
   },
   "Generates recurring annual OS/slot subscriptions for CosmoSeed Inc. ↗": {
-    "ko": "CosmoSeed Inc.의 반복적 연간 OS/슬롯 구독 매출 창출 ↗"
+    "ko": "CosmoSeed Inc.의 반복적 연간 OS/슬롯 구독 매출 창출"
   },
   "4. Vibe Working Academy (AI Center 04 Playbooks)": {
     "ko": "4. Vibe Working Academy (AI Center 04 플레이북)"
@@ -124131,7 +124131,7 @@ window.SC_TRANSLATIONS = {
     "ko": "리빙 바이오-AI STEM 키트: 강의실 센서 키트를 실제 가동 중인 온실 및 수족관 슬롯에 연동."
   },
   "STEM Smart-Farm Kits ↗": {
-    "ko": "STEM 스마트팜 키트 ↗"
+    "ko": "STEM 스마트팜 키트"
   },
   "INFOGRAPHIC 01 // FOUR APPLIED EDUCATION & CERTIFICATION TRACKS": {
     "ko": "인포그래픽 01 // 4대 응용 교육 및 공인 인증 트랙"
@@ -124218,7 +124218,7 @@ window.SC_TRANSLATIONS = {
     "ko": "추적 가능한 그린-바이오 활성 성분: 한국산 병풀(Centella) 및 펩타이드와 Yield-Lock 검증 식물성 추출물의 결합."
   },
   "K-Beauty Export Desk: SISTAR Korea ↗": {
-    "ko": "K-뷰티 수출 데스크: SISTAR Korea ↗"
+    "ko": "K-뷰티 수출 데스크: SISTAR Korea"
   },
   "INFOGRAPHIC 01 // K-DERMA FORMULATION & GTM ARCHITECTURE": {
     "ko": "인포그래픽 01 // K-더마 포뮬레이션 및 GTM(시장진입) 아키텍처"
@@ -124374,7 +124374,7 @@ window.SC_TRANSLATIONS = {
     "ko": "반려동물-인간 공존 라이프스타일: 반려 생활의 퀄리티를 고도화하는 기능성 홈 오브제 및 리필 전용 베셀."
   },
   "Pre-Order & O2O: Scarlet-AI →": {
-    "ko": "선주문(Pre-Order) 및 O2O: Scarlet-AI →"
+    "ko": "선주문(Pre-Order) 및 O2O: Scarlet-AI"
   },
   "INFOGRAPHIC 01 // ZERO-DEAD-STOCK TEXTILE & LIFESTYLE ARCHITECTURE": {
     "ko": "인포그래픽 01 // 제로-데드스톡(ZERO-DEAD-STOCK) 텍스타일 및 라이프스타일 아키텍처"
@@ -124461,16 +124461,16 @@ window.SC_TRANSLATIONS = {
     "ko": "원 소스 멀티 디스플레이 리빙 트윈: 실제 생체 식물 및 아쿠아리움을 5개 등급의 인증된 공간 디스플레이로 실시간 스트리밍."
   },
   "Spin-Off IR ↗": {
-    "ko": "스핀오프 IR ↗"
+    "ko": "스핀오프 IR"
   },
   "6-PAGE LIVE AG-AI PORTAL (EN | KR)": {
     "ko": "6페이지 라이브 AG-AI 포털 (EN | KR)"
   },
   "5-Agent Tech ↗": {
-    "ko": "5대 에이전트 기술 ↗"
+    "ko": "5대 에이전트 기술"
   },
   "Verify & 3D Twins ↗": {
-    "ko": "원산지 검증 및 3D 트윈 ↗"
+    "ko": "원산지 검증 및 3D 트윈"
   },
   "INFOGRAPHIC 01 // COSMOSEED INC. FOUR-PILLAR PRODUCT & OS SUITE": {
     "ko": "인포그래픽 01 // COSMOSEED INC. 4대 핵심 축(Four-Pillar) 제품 및 OS 스위트"
@@ -124557,11 +124557,11 @@ window.SC_TRANSLATIONS = {
     "ja": "オープンB2B取引提案、グローバル展示会インテリジェンス＆認証済みパートナーマッチング。"
   },
   "Open Alliance Monograph →": {
-    "ko": "상생 모노그래프 열기 →",
-    "id": "Buka Monograf Aliansi →",
-    "vi": "Mở chuyên khảo liên minh →",
-    "zh-CN": "打开共创专著 →",
-    "ja": "共創モノグラフを開く →"
+    "ko": "상생 모노그래프 열기",
+    "id": "Buka Monograf Aliansi",
+    "vi": "Mở chuyên khảo liên minh",
+    "zh-CN": "打开共创专著",
+    "ja": "共創モノグラフを開く"
   },
   "Spirulina Circular Bio-ESG — Turning Captured CO 2 into Aqua & Pet Nutrition": {
     "ko": "스피룰리나 순환형 바이오-ESG — 포집된 CO2를 수산 양식 및 반려동물 영양원으로 전환"
@@ -124609,10 +124609,10 @@ window.SC_TRANSLATIONS = {
     "ko": "풀링 기반 패키징 경제성: 포일 및 보틀 툴링 공유를 통해 모든 참여 파트너의 단위당 패키징 원가를 절감."
   },
   "GMP/CDMO Plant: SISTAR BH Korea ↗": {
-    "ko": "GMP/CDMO 플랜트: SISTAR BH Korea ↗"
+    "ko": "GMP/CDMO 플랜트: SISTAR BH Korea"
   },
   "Next: Tech Build Int'l →": {
-    "ko": "다음: Tech Build Int'l →"
+    "ko": "다음: Tech Build Int'l"
   },
   "INFOGRAPHIC 01 // SHARED MANUFACTURING & REGULATORY LEVERAGE": {
     "ko": "인포그래픽 01 // 공유 제조 및 규제 레버리지"
@@ -124783,16 +124783,16 @@ window.SC_TRANSLATIONS = {
     "ko": "5계층 디스플레이 프리셋 인증: 아크릴 오브(Acrylic Orbs), 45° IR 홀로도크(45° IR Holo-Docks), P3.9 투명 LED의 정밀 사전 캘리브레이션."
   },
   "Living Lab: CosmoSeed Inc. ↗": {
-    "ko": "리빙랩: CosmoSeed Inc. ↗"
+    "ko": "리빙랩: CosmoSeed Inc."
   },
   "Next: Zero-Wastage & Bio Campaigns →": {
-    "ko": "다음: 제로 웨이스트(Zero-Wastage) 및 바이오 캠페인 →"
+    "ko": "다음: 제로 웨이스트(Zero-Wastage) 및 바이오 캠페인"
   },
   "WORKS WITH SISFARM ALLIANCE": {
     "ko": "WORKS WITH SISFARM 얼라이언스"
   },
   "Open Works-with-sisFarm Specs ↗": {
-    "ko": "Works-with-sisFarm 오픈 규격서 ↗"
+    "ko": "Works-with-sisFarm 오픈 규격서"
   },
   "INFOGRAPHIC 01 // SHARED DEEP-TECH COMMERCIALIZATION INFRASTRUCTURE": {
     "ko": "인포그래픽 01 // 딥테크 공유 상용화 인프라"
@@ -124882,7 +124882,7 @@ window.SC_TRANSLATIONS = {
     "ko": "규율화된 로트(Lot) 로테이션: 인도네시아 5대 CDOB 거점 및 한국 통합 물류 센터 전반의 실시간 유통기한 가시성 확보."
   },
   "Next: O2O Franchiseship →": {
-    "ko": "다음: O2O 프랜차이즈십 →"
+    "ko": "다음: O2O 프랜차이즈십"
   },
   "INFOGRAPHIC 01 // PROFITABLE CIRCULARITY & EMPIRICAL PROOF": {
     "ko": "인포그래픽 01 // 수익형 순환 경제 & 실증적 검증"
@@ -125008,10 +125008,10 @@ window.SC_TRANSLATIONS = {
     "ko": "독점적 *SC 브랜드 접근권: sisPet, Iruka, Sismii 및 UroScan 예방 진단 키트의 직거래 도매 공급."
   },
   "← Zero-Wastage Campaigns": {
-    "ko": "← 제로 웨이스트 캠페인"
+    "ko": "제로 웨이스트 캠페인"
   },
   "Apply as Store Challenger →": {
-    "ko": "스토어 챌린저 지원하기 →"
+    "ko": "스토어 챌린저 지원하기"
   },
   "INFOGRAPHIC 01 // THREE MODULAR FRANCHISESHIP FORMATS": {
     "ko": "인포그래픽 01 // 세 가지 모듈형 프랜차이즈십 포맷"
@@ -125119,7 +125119,7 @@ window.SC_TRANSLATIONS = {
     "ko": "오늘날 파편화된 글로벌 시장에서 우수한 제품을 제조하는 것은 전체 승부의 30%에 불과합니다. 열대 기후 안정성 패키징, 다국적 규제 MAH 인허가 획득, 매일 생성되는 다국어 비디오 콘텐츠, 콜드체인 물류 및 FEFO(선유통기한 선출고) 폐기 관리라는 나머지 70%의 운영 리스크가 고립된 중소 제조사를 압박합니다."
   },
   "Biz-Hub pools all four heavy infrastructure layers across Korea, PT. SISTAR Indonesia, Vietnam, and CosmoSeed Inc. ↗—so every alliance member enjoys conglomerate-grade execution while retaining independent brand pride.": {
-    "ko": "Biz-Hub는 한국, PT. SISTAR Indonesia, 베트남 및 CosmoSeed Inc. ↗에 걸친 4대 고강도 하드 인프라 레이어를 통합 풀링합니다. 이를 통해 모든 얼라이언스 참여사는 독립 브랜드로서의 자부심을 온전히 유지하면서 대기업급의 실행 역량을 확보하게 됩니다."
+    "ko": "Biz-Hub는 한국, PT. SISTAR Indonesia, 베트남 및 CosmoSeed Inc.에 걸친 4대 고강도 하드 인프라 레이어를 통합 풀링합니다. 이를 통해 모든 얼라이언스 참여사는 독립 브랜드로서의 자부심을 온전히 유지하면서 대기업급의 실행 역량을 확보하게 됩니다."
   },
   "Pooled R&D, ~50-day Korean GMP/HACCP private-label ODM, and single-dose micro-sachet co-manufacturing on *SC Biz-Hub—unlocking factory unit costs and ASEAN MAH import rails for partner brands.": {
     "ko": "*SC Biz-Hub 기반의 공동 R&D, 약 50일 소요 한국 GMP/HACCP 자체 라벨(PB) ODM, 1회용 마이크로 사셰(Micro-Sachet) 공동 생산 인프라 — 파트너 브랜드에 최적화된 공장 단가 및 아세안(ASEAN) MAH 수입 파이프라인 개방."
@@ -125158,13 +125158,13 @@ window.SC_TRANSLATIONS = {
     "ko": "글로벌 엑스포 집단 교섭력(Firepower): SISTAR Fair, MEDICA 및 각 지역 수의학 컨퍼런스에서 얼라이언스 회원사 공동 대표 참가."
   },
   "← Vertical Stars: Biz-Galaxy": {
-    "ko": "← 버티컬 스타즈: Biz-Galaxy"
+    "ko": "버티컬 스타즈: Biz-Galaxy"
   },
   "Open B2B Directory →": {
-    "ko": "B2B 디렉토리 열람 →"
+    "ko": "B2B 디렉토리 열람"
   },
   "Join Co-Creation Alliance →": {
-    "ko": "코크리에이션 얼라이언스 합류 →"
+    "ko": "코크리에이션 얼라이언스 합류"
   },
   "Pooled ODM & FCL Simulator &darr;": {
     "ko": "통합 ODM 및 FCL 시뮬레이터 &darr;"
@@ -125200,7 +125200,7 @@ window.SC_TRANSLATIONS = {
     "ko": "포함된 GTM 중추(Spine): SISTAR Studio 영상 제작 + 혼적 FCL 슬롯 배정"
   },
   "Inspect ODM Protocol →": {
-    "ko": "ODM 프로토콜 정밀 검토 →"
+    "ko": "ODM 프로토콜 정밀 검토"
   },
   "01 // SHARED STUDIO, SHARED TESTBEDS & SHARED COLD-CHAIN": {
     "ko": "01 // 공유 스튜디오, 공유 테스트베드 및 공유 콜드체인"
@@ -125218,7 +125218,7 @@ window.SC_TRANSLATIONS = {
     "ko": "HUB 01 • 공동 창작 트랙"
   },
   "Enter Co-Creation Hub →": {
-    "ko": "공동 창작 허브 입장 →"
+    "ko": "공동 창작 허브 입장"
   },
   "HUB 02 • CO-CREATION TRACK": {
     "ko": "HUB 02 • 공동 창작 트랙"
@@ -125227,7 +125227,7 @@ window.SC_TRANSLATIONS = {
     "ko": "HUB 03 • 공동 창작 트랙"
   },
   "Enter Co-Creation Hub (1 L3) →": {
-    "ko": "공동 창작 허브 입장 (1 L3) →"
+    "ko": "공동 창작 허브 입장 (1 L3)"
   },
   "HUB 04 • CO-CREATION TRACK": {
     "ko": "HUB 04 • 공동 창작 트랙"
@@ -125236,13 +125236,13 @@ window.SC_TRANSLATIONS = {
     "ko": "HUB 05 • 공동 창작 트랙"
   },
   "Enter Co-Creation Hub (2 L3) →": {
-    "ko": "공동 창작 허브 입장 (2 L3) →"
+    "ko": "공동 창작 허브 입장 (2 L3)"
   },
   "HUB 06 • CO-CREATION TRACK": {
     "ko": "HUB 06 • 공동 창작 트랙"
   },
   "Enter Co-Creation Hub (4 L3) →": {
-    "ko": "공동 창작 허브 입장 (4 L3) →"
+    "ko": "공동 창작 허브 입장 (4 L3)"
   },
   "HUB 07 • CO-CREATION TRACK": {
     "ko": "HUB 07 • 공동 창작 트랙"
@@ -125329,7 +125329,7 @@ window.SC_TRANSLATIONS = {
     "ko": "롤링 구매 예측(RPF, 5%~10% 리베이트), 50% Buy4Me 계약금 풀링 및 70/30 PG 재주문 캐시백 조건."
   },
   "proposal portal ↗": {
-    "ko": "제안서 포털 ↗"
+    "ko": "제안서 포털"
   },
   "07. CosmoSeed Inc. & sisFarm Verify Origin-Locked Produce & Bio-Inputs": {
     "ko": "07. CosmoSeed Inc. 및 sisFarm 검증 원산지 고정(Origin-Locked) 농산물 & 바이오 투입재"
@@ -125341,7 +125341,7 @@ window.SC_TRANSLATIONS = {
     "ko": "CCTV 및 중량계 연동 수확량 고정(Yield-Lock) QR 특화 작물(영양/청도), 알칼리성 스피룰리나 및 기능성 허브."
   },
   "cosmoseed solutions ↗": {
-    "ko": "cosmoseed 솔루션 ↗"
+    "ko": "cosmoseed 솔루션"
   },
   "08. Works-with-sisFarm RaaS & 3D Twins Robotics & Spatial Display Brokerage": {
     "ko": "08. Works-with-sisFarm RaaS 및 3D 트윈 로보틱스 & 공간 디스플레이 브로커리지"
@@ -125353,7 +125353,7 @@ window.SC_TRANSLATIONS = {
     "ko": "농수산업 RaaS 로보틱스, 범용 센서 키트, Tier 1~5 3D 공간 디스플레이 및 B2G/교육기관 STEM 스마트팜 룸."
   },
   "cosmoseed platform ↗": {
-    "ko": "cosmoseed 플랫폼 ↗"
+    "ko": "cosmoseed 플랫폼"
   },
   "09. Pooled Micro-Sachet & K-Derma ODM Biz-Hub Co-Manufacturing": {
     "ko": "09. 풀링 마이크로 샤셰(Micro-Sachet) 및 K-더마 ODM 비즈허브 공동 제조"
@@ -125398,22 +125398,22 @@ window.SC_TRANSLATIONS = {
     "ko": "턴키 현지 랜딩: 등록 파트너 브랜드를 위한 즉각적인 아세안(ASEAN) MAH 라이선스 호스팅 및 5대 허브 CDOB 풀필먼트 지원."
   },
   "Official Deal Room: proposal.sistarcompany.com ↗": {
-    "ko": "공식 딜 룸(Deal Room): proposal.sistarcompany.com ↗"
+    "ko": "공식 딜 룸(Deal Room): proposal.sistarcompany.com"
   },
   "Submit Partner Listing →": {
-    "ko": "파트너 리스팅 제출 →"
+    "ko": "파트너 리스팅 제출"
   },
   "Search Open B2B Proposals &darr;": {
     "ko": "오픈 B2B 제안서 검색 &darr;"
   },
   "Open SISTAR Proposals ↗": {
-    "ko": "SISTAR 공식 제안서 열람 ↗"
+    "ko": "SISTAR 공식 제안서 열람"
   },
   "LIVE B2B PROPOSAL PORTAL": {
     "ko": "라이브 B2B 제안 포털"
   },
   "Visit proposal.sistarcompany.com ↗": {
-    "ko": "proposal.sistarcompany.com 바로가기 ↗"
+    "ko": "proposal.sistarcompany.com 바로가기"
   },
   "INFOGRAPHIC 01 // INTERACTIVE B2B PROPOSAL & VERIFIED ENTITY DIRECTORY": {
     "ko": "인포그래픽 01 // 인터랙티브 B2B 제안서 및 검증된 법인 엔티티 디렉토리"
@@ -125583,7 +125583,7 @@ window.SC_TRANSLATIONS = {
     "ko": "Qubit Star™ TTP 시스템"
   },
   "B2B Partnership →": {
-    "ko": "B2B 파트너십 →"
+    "ko": "B2B 파트너십"
   },
   "Profit-Share Simulator &darr;": {
     "ko": "수익 배분 시뮬레이터 &darr;"
@@ -125619,7 +125619,7 @@ window.SC_TRANSLATIONS = {
     "ko": "연환산 오퍼레이터 배분액: $42,840 / 연"
   },
   "Apply via Email →": {
-    "ko": "이메일 지원 →"
+    "ko": "이메일 지원"
   },
   "01 // VIBE WORKING & THE S1 – S6 PROGRESSION LADDER": {
     "ko": "01 // 바이브 워킹(VIBE WORKING) 및 S1 – S6 승급 체계"
@@ -125637,10 +125637,10 @@ window.SC_TRANSLATIONS = {
     "ko": "섹션 01"
   },
   "Open Challenger Guide (4 L3) →": {
-    "ko": "챌린저 가이드(4 L3) 열람 →"
+    "ko": "챌린저 가이드(4 L3) 열람"
   },
   "Open Challenger Guide (1 L3) →": {
-    "ko": "오픈 챌린저 가이드 (1 L3) →"
+    "ko": "오픈 챌린저 가이드 (1 L3)"
   },
   "Challenger Execution Track Track A: Regional Clinical / Vet Hospital BD Director (~34% Typical Net Project Margin) Track B: Provincial Petfood & B2B Wholesale Consolidator (~26% Typical Net Margin) Track C: Mint-Colored O2O Salon / Refill Node Operator (~32% Service + Pickup Margin) Track D: Shoppable Media Creator / Vibe AI SaaS Closer (~42% Digital/Media Net Margin)": {
     "ko": "챌린저 실행 트랙 Track A: 권역 임상 / 동물병원 BD 디렉터 (~34% 통상 프로젝트 순마진율) Track B: 광역 펫푸드 및 B2B 도매 콘솔리데이터 (~26% 통상 순마진율) Track C: 민트 컬러 O2O 살롱 / 리필 노드 운영사 (~32% 서비스 + 픽업 마진율) Track D: 쇼퍼블 미디어 크리에이터 / Vibe AI SaaS 클로저 (~42% 디지털/미디어 순마진율)"
@@ -125757,25 +125757,25 @@ window.SC_TRANSLATIONS = {
     "ko": "임상 병원 얼라이언스: 현장진단(POCT) 분석기 공급(Placement)과 연계된 최상위 Tier-A 동물병원 전용 공급가 보장."
   },
   "AgTech & RaaS Partner Desk: Onboard idle farmland (Space Bank), robotics, and municipal B2G rooms with CosmoSeed Inc. ↗": {
-    "ko": "AgTech & RaaS 파트너 데스크: CosmoSeed Inc.와 함께 유휴 농지(스페이스 뱅크), 자동화 로보틱스 및 지자체 B2G 조달 파이프라인을 온보딩하십시오. ↗"
+    "ko": "AgTech & RaaS 파트너 데스크: CosmoSeed Inc.와 함께 유휴 농지(스페이스 뱅크), 자동화 로보틱스 및 지자체 B2G 조달 파이프라인을 온보딩하십시오."
   },
   "Official Deal Decks: proposal.sistarcompany.com ↗": {
-    "ko": "공식 딜 덱(Deal Decks): proposal.sistarcompany.com ↗"
+    "ko": "공식 딜 덱(Deal Decks): proposal.sistarcompany.com"
   },
   "Investor IR →": {
-    "ko": "투자자 IR →"
+    "ko": "투자자 IR"
   },
   "6 Partner Tracks &darr;": {
     "ko": "6대 파트너십 트랙 &darr;"
   },
   "Review Live Deal Proposals ↗": {
-    "ko": "진행 중인 딜 제안서(Live Deal Proposals) 검토 ↗"
+    "ko": "진행 중인 딜 제안서(Live Deal Proposals) 검토"
   },
   "READY-TO-EXECUTE DEAL PROPOSALS": {
     "ko": "즉시 실행 가능한 딜 제안서 (READY-TO-EXECUTE DEAL PROPOSALS)"
   },
   "Open proposal.sistarcompany.com ↗": {
-    "ko": "proposal.sistarcompany.com 바로가기 ↗"
+    "ko": "proposal.sistarcompany.com 바로가기"
   },
   "INFOGRAPHIC 01 // SIX SPECIALIZED B2B PARTNERSHIP TRACKS": {
     "ko": "인포그래픽 01 // 6대 특화 B2B 파트너십 트랙"
@@ -125796,10 +125796,10 @@ window.SC_TRANSLATIONS = {
     "ko": "애그테크(AGTECH), 로보틱스 & B2G 파트너십 트랙 • COSMOSEED INC."
   },
   "CosmoSeed Partner Desk ↗": {
-    "ko": "CosmoSeed 파트너 데스크 ↗"
+    "ko": "CosmoSeed 파트너 데스크"
   },
   "Open Partnership Dossier →": {
-    "ko": "파트너십 도시에(Dossier) 열람 →"
+    "ko": "파트너십 도시에(Dossier) 열람"
   },
   "Partner with CosmoSeed Inc. ( ) for 4-season Cheongdo hardware validation, Yield-Lock origin QR certification, and 8-country B2B off-take via .": {
     "ko": "CosmoSeed Inc. ( )와의 전략적 파트너십을 통해 사계절 청도 하드웨어 실증, Yield-Lock 원산지 QR 인증, 및 를 통한 8개국 B2B 오프테이크(Off-take) 계약을 확보하십시오."
@@ -125841,16 +125841,16 @@ window.SC_TRANSLATIONS = {
     "ko": "고정 관리비 방어 체계(Fixed Admin Shield): 24/7 AI 코어 + 30% 이익 공유형 챌린저"
   },
   "Request Data Room →": {
-    "ko": "데이터룸 열람 요청 →"
+    "ko": "데이터룸 열람 요청"
   },
   "DEDICATED SPIN-OFF IR TRACK • COSMOSEED INC.": {
     "ko": "스핀오프 전용 IR 트랙 • COSMOSEED INC."
   },
   "CosmoSeed IR Portal ↗": {
-    "ko": "CosmoSeed IR 포털 ↗"
+    "ko": "CosmoSeed IR 포털"
   },
   "Open IR Chapter →": {
-    "ko": "IR 챕터 열람 →"
+    "ko": "IR 챕터 열람"
   },
   "Gross-Margin Assumption Scenario Base Planning Midpoint (55% Physical/Clinical GM • 80% AI SaaS/API GM) Conservative Band Floor (45% Physical Trade GM • 75% AI SaaS GM) Clinical/IP Enriched Upper Band (65% VetRx/IVD GM • 85% AI SaaS/MCP GM)": {
     "ko": "매출총이익률(Gross-Margin) 추정 시나리오 기준 기획 중간값 (실물/임상 GM 55% • AI SaaS/API GM 80%) 보수적 밴드 하한선 (실물 무역 GM 45% • AI SaaS GM 75%) 임상/IP 강화 상한 밴드 (동물의약품(VetRx)/IVD GM 65% • AI SaaS/MCP GM 85%)"
@@ -125961,7 +125961,7 @@ window.SC_TRANSLATIONS = {
     "ko": "마찰 없는 비디오-투-카트(Video-to-Cart): 모바일 시청자를 사전 판매형 공동구매 및 70% PG 재주문 월렛으로 직접 전환 연결"
   },
   "Shoppable Mall: Scarlet-AI →": {
-    "ko": "쇼퍼블 몰: Scarlet-AI →"
+    "ko": "쇼퍼블 몰: Scarlet-AI"
   },
   "4-Stage Organic Pipeline &darr;": {
     "ko": "4단계 오가닉 파이프라인 &darr;"
@@ -126015,7 +126015,7 @@ window.SC_TRANSLATIONS = {
     "ko": "6개 국어 신디케이션"
   },
   "Open Media Channel →": {
-    "ko": "미디어 채널 바로가기 →"
+    "ko": "미디어 채널 바로가기"
   },
   "SECTION 02": {
     "ko": "섹션 02"
@@ -127200,7 +127200,7 @@ window.SC_TRANSLATIONS = {
     "ko": "Qubit-Biz 형태로 패키징되어 파트너 제조사 및 병원 그룹에 복제된 6개 국어 포털과 함께 맞춤 미세조정(Custom-trained)된 세일즈 및 테크니컬 서포트 에이전트를 턴키로 공급합니다."
   },
   "← Parent Hub": {
-    "ko": "← 상위 허브"
+    "ko": "상위 허브"
   },
   "AGENT ARCHITECTURE // GUARDRAILED EXECUTION": {
     "ko": "에이전트 아키텍처 // 가드레일 기반 실행"
@@ -127350,7 +127350,7 @@ window.SC_TRANSLATIONS = {
     "ko": "수출되는 모든 디바이스는 Scarlet Vet CDSS, sisFarm the Agentic 또는 Qubit ERP와 네이티브로 연동되어 원격 자동 진단 및 소모품 자동 재발주 트리거를 실행합니다."
   },
   "OPTIBIO & SafeCell Specs ↗": {
-    "ko": "OPTIBIO & SafeCell 세부 규격(Specs) ↗"
+    "ko": "OPTIBIO & SafeCell 세부 규격(Specs)"
   },
   "ISO 13485 & RAAS HARDWARE": {
     "ko": "ISO 13485 및 RaaS 하드웨어"
@@ -127416,7 +127416,7 @@ window.SC_TRANSLATIONS = {
     "ko": "FEFO 유통기한 인텔리전스: 실시간 유통기한 추적을 통해 잠재적 저회전 재고를 타깃형 커뮤니티 타임딜로 전환합니다."
   },
   "Next: 04. O2O & Fulfillment →": {
-    "ko": "다음: 04. O2O 및 풀필먼트 →"
+    "ko": "다음: 04. O2O 및 풀필먼트"
   },
   "Try Live MOQ Pool Simulator &darr;": {
     "ko": "라이브 MOQ 풀 시뮬레이터 실행 &darr;"
@@ -129485,7 +129485,7 @@ window.SC_TRANSLATIONS = {
     "ko": "천연 보태니컬 추출물 원료 (SISTAR BioHerbs)"
   },
   "← Biz-Galaxy Hub": {
-    "ko": "← Biz-Galaxy 허브"
+    "ko": "Biz-Galaxy 허브"
   },
   "Vibe Cert": {
     "ko": "Vibe Cert 인증"
@@ -129524,7 +129524,7 @@ window.SC_TRANSLATIONS = {
     "ko": "미국 특허청(USPTO) 특허 등록을 완료한 UroScan 5색 비뇨기 스크리닝 모래 및 SISTAR 민트 컬러 O2O 로컬 리필/픽업 허브와의 완벽한 시너지를 구현합니다."
   },
   "Open Scarlett 6-SKU Portal ↗": {
-    "ko": "Scarlett 6-SKU 포털 접속 ↗"
+    "ko": "Scarlett 6-SKU 포털 접속"
   },
   "LIVE 6-SKU CATALOG & ODM WHITEPAPER": {
     "ko": "실시간 6-SKU 카탈로그 및 ODM 백서"
@@ -129611,7 +129611,7 @@ window.SC_TRANSLATIONS = {
     "ko": "한국형 클린룸 압출 성형 및 진공 코팅: 열에 취약한 프로바이오틱스, 오메가 오일 및 기능성 보태니컬 유효 성분을 온전히 보존."
   },
   "Open FOREVER-YOUNG 12-SKU Portal ↗": {
-    "ko": "FOREVER-YOUNG 12-SKU 포털 열기 ↗"
+    "ko": "FOREVER-YOUNG 12-SKU 포털 열기"
   },
   "LIVE 12-SKU CATALOG & ODM WHITEPAPER": {
     "ko": "실시간 12-SKU 카탈로그 & ODM 백서"
@@ -129977,34 +129977,34 @@ window.SC_TRANSLATIONS = {
     "ko": "Stream A 벌크 드럼 & Stream B 맞춤형 커스터마이징: 25kg 산업용 규격 직공급과 국내 시빙(Sieve), 액상화 및 마이크로 사셰 소분 가공의 결합."
   },
   "Official Site: bioherbs.sistarcompany.com ↗": {
-    "ko": "공식 사이트: bioherbs.sistarcompany.com ↗"
+    "ko": "공식 사이트: bioherbs.sistarcompany.com"
   },
   "LIVE B2B RAW MATERIAL PORTAL (KR | EN)": {
     "ko": "LIVE B2B 원료 포털 (KR | EN)"
   },
   "Portal Home ↗": {
-    "ko": "포털 홈 ↗"
+    "ko": "포털 홈"
   },
   "Raw Materials DB (199+) ↗": {
-    "ko": "원료 DB (199+) ↗"
+    "ko": "원료 DB (199+)"
   },
   "6 Target Industries ↗": {
-    "ko": "6대 핵심 타깃 산업군 ↗"
+    "ko": "6대 핵심 타깃 산업군"
   },
   "R&D & HPTLC QC ↗": {
-    "ko": "R&D 및 HPTLC QC ↗"
+    "ko": "R&D 및 HPTLC QC"
   },
   "Global Sourcing (IN·KR·GL) ↗": {
-    "ko": "글로벌 소싱 (IN·KR·GL) ↗"
+    "ko": "글로벌 소싱 (IN·KR·GL)"
   },
   "Stream A/B Custom OEM ↗": {
-    "ko": "Stream A/B 커스텀 OEM ↗"
+    "ko": "Stream A/B 커스텀 OEM"
   },
   "144+ Scientific Papers & SOPs ↗": {
-    "ko": "144편 이상의 학술 논문 및 SOP ↗"
+    "ko": "144편 이상의 학술 논문 및 SOP"
   },
   "B2B Sample & COA Desk ↗": {
-    "ko": "B2B 샘플 및 COA 데스크 ↗"
+    "ko": "B2B 샘플 및 COA 데스크"
   },
   "PORTAL TELEMETRY // SCIENCE-VALIDATED B2B BOTANICAL INFRASTRUCTURE": {
     "ko": "포털 텔레메트리 // 과학적 검증 기반 B2B 보태니컬 인프라"
@@ -130379,13 +130379,13 @@ window.SC_TRANSLATIONS = {
     "ko": "Mixed-FCL 복합 콘솔리데이션: 글로벌 8개 허브 전반의 동물의약품 및 펫 뉴트리션 화물과의 통합 혼적 지원."
   },
   "Raw Materials Catalog: bioherbs.sistarcompany.com ↗": {
-    "ko": "원료 카탈로그: bioherbs.sistarcompany.com ↗"
+    "ko": "원료 카탈로그: bioherbs.sistarcompany.com"
   },
   "PORTAL -> SCARLET-AI TWO-TRACK BRIDGE": {
     "ko": "PORTAL -> SCARLET-AI 투트랙 연계 브리지"
   },
   "Inspect 199+ Raw Materials on BioHerbs ↗": {
-    "ko": "BioHerbs 플랫폼에서 199종 이상의 원자재 규격 검토 ↗"
+    "ko": "BioHerbs 플랫폼에서 199종 이상의 원자재 규격 검토"
   },
   "TRACK 01 • STREAM A FCL / DRUM": {
     "ko": "TRACK 01 • STREAM A FCL / 드럼"
@@ -130397,7 +130397,7 @@ window.SC_TRANSLATIONS = {
     "ko": "TRACK 03 • STREAM B 맞춤형 솔루션"
   },
   "Divisi 03: PT. SISTAR Indonesia ↗": {
-    "ko": "사업부 03: PT. SISTAR Indonesia ↗"
+    "ko": "사업부 03: PT. SISTAR Indonesia"
   },
   "Phytogenic Formulary RAG & AI Search (GEO) Architecture.": {
     "ko": "식물성 원료 포뮬러 RAG 및 AI 검색(GEO) 아키텍처."
@@ -130433,13 +130433,13 @@ window.SC_TRANSLATIONS = {
     "ko": "207개 URL 기계 판독형 GEO 인덱스: JSON DB, sitemap 및 llms.txt 간 자동화된 CLI 동기화."
   },
   "Live R&D & GEO Portal: bioherbs.sistarcompany.com ↗": {
-    "ko": "라이브 R&D 및 GEO 포털: bioherbs.sistarcompany.com ↗"
+    "ko": "라이브 R&D 및 GEO 포털: bioherbs.sistarcompany.com"
   },
   "LIVE PRODUCTION DEPLOYMENT • BIOHERBS R&D & LIBRARY": {
     "ko": "프로덕션 라이브 배포 완료 • BIOHERBS R&D & 라이브러리"
   },
   "Open BioHerbs R&D & Library ↗": {
-    "ko": "BioHerbs R&D 및 라이브러리 열람 ↗"
+    "ko": "BioHerbs R&D 및 라이브러리 열람"
   },
   "01 • TAXONOMY DISAMBIGUATION": {
     "ko": "01 • 분류학적 모호성 해소 (TAXONOMY DISAMBIGUATION)"
@@ -130472,7 +130472,7 @@ window.SC_TRANSLATIONS = {
     "ko": "SISTAR BioHerbs의 천연 보태니컬 유효성분 소싱, 인도 현지 수출 인허가·선적 문서 관리, 남아시아 테크 엔지니어링 조직 총괄 지휘."
   },
   "Next: Venture Cloning Factory →": {
-    "ko": "차기 단계: Venture Cloning Factory →"
+    "ko": "차기 단계: Venture Cloning Factory"
   },
   "B2B Trays": {
     "ko": "B2B 트레이"
@@ -130520,13 +130520,13 @@ window.SC_TRANSLATIONS = {
     "ko": "선주문 기반 대용량 유효성분 수입을 파트너십 국내 GMP 배합/소포장 라인 및 4-Way Qubit 상쇄 구조와 결합하여, 실물 무역 타깃 마진 45%–65%와 포털 SaaS 마진 75%–85%를 동시에 달성합니다."
   },
   "Live Reference Portal: bioherbs.sistarcompany.com ↗": {
-    "ko": "라이브 레퍼런스 포털: bioherbs.sistarcompany.com ↗"
+    "ko": "라이브 레퍼런스 포털: bioherbs.sistarcompany.com"
   },
   "DOGFOODED B2B PORTAL ARCHETYPE": {
     "ko": "자체 검증(Dogfooded) B2B 포털 아키타입"
   },
   "Inspect Live Portal Architecture ↗": {
-    "ko": "라이브 포털 아키텍처 점검 ↗"
+    "ko": "라이브 포털 아키텍처 점검"
   },
   "01 • ZERO-SERVER CATALOG ENGINE": {
     "ko": "01 • 서버리스(ZERO-SERVER) 카탈로그 엔진"
@@ -130634,7 +130634,7 @@ window.SC_TRANSLATIONS = {
     "ko": "Space Bank 입방미터(CBM) 인덱싱: 베이 QR 플래카드 및 오버헤드 광학 스톡 옵나메(Stock Opname)로 실사된 구획화 3PL 팔레트 및 콜드룸 슬롯."
   },
   "Next: 03. Petfood Bank →": {
-    "ko": "다음: 03. Petfood Bank →"
+    "ko": "다음: 03. Petfood Bank"
   },
   "THREE-PILLAR CAPACITY CHARTER // AUDIT & REDEMPTION RULES": {
     "ko": "3대 핵심 축 역량 헌장 // 실사 및 상환 규정"
@@ -130655,10 +130655,10 @@ window.SC_TRANSLATIONS = {
     "ko": "구조화된 FEFO 배분 스테이션: 캐터리 풀, 마이크로 사셰 재포장, 공인 문서화 기반 보호소 영양 지원을 위해 COA 검증 벌크 백 및 배리어 사셰를 분리·선별."
   },
   "← 02. Time/Space/Idea Banks": {
-    "ko": "← 02. 시공간/아이디어 뱅크 (Time/Space/Idea Banks)"
+    "ko": "02. 시공간/아이디어 뱅크 (Time/Space/Idea Banks)"
   },
   "sisPet Nutrition Hub ↗": {
-    "ko": "SISPet Nutrition Hub ↗"
+    "ko": "SISPet Nutrition Hub"
   },
   "FEFO LIQUIDITY PROTOCOL // ZERO PUBLIC PRICE CONTAMINATION": {
     "ko": "FEFO 유동성 프로토콜 // 대외 시장 가격 교란 완전 차단 (ZERO PUBLIC PRICE CONTAMINATION)"
@@ -130736,10 +130736,10 @@ window.SC_TRANSLATIONS = {
     "ko": "거버넌스 및 경제적 구조(Economics)"
   },
   "← Biz-Hub Home": {
-    "ko": "← Biz-Hub 홈"
+    "ko": "Biz-Hub 홈"
   },
   "Next: 02. Co-Brands & Pooled ODM →": {
-    "ko": "다음 단계: 02. 공동 브랜드 및 풀링 ODM →"
+    "ko": "다음 단계: 02. 공동 브랜드 및 풀링 ODM"
   },
   "ALLIANCE GOVERNANCE // THREE CO-VENTURE STRUCTURES": {
     "ko": "얼라이언스 거버넌스 // 3대 공동 벤처 구조"
@@ -130784,13 +130784,13 @@ window.SC_TRANSLATIONS = {
     "ko": "대학 및 테크노파크 공동 R&D: 국내 학술 연구 검증과 글로벌 B2B 상업화의 연계."
   },
   "OEM & Custom Specs: bioherbs.sistarcompany.com/oem ↗": {
-    "ko": "OEM 및 맞춤형 규격: bioherbs.sistarcompany.com/oem ↗"
+    "ko": "OEM 및 맞춤형 규격: bioherbs.sistarcompany.com/oem"
   },
   "STREAM A/B OEM & FIELD SOP HUB": {
     "ko": "스트림 A/B OEM 및 현장 SOP 허브"
   },
   "Open BioHerbs OEM & Custom Desk ↗": {
-    "ko": "BioHerbs OEM 및 맞춤형 데스크 열기 ↗"
+    "ko": "BioHerbs OEM 및 맞춤형 데스크 열기"
   },
   "ALLIANCE 01 • STREAM B TAILORING": {
     "ko": "얼라이언스 01 • 스트림 B 테일러링"
@@ -130814,10 +130814,10 @@ window.SC_TRANSLATIONS = {
     "ko": "공유 멀티 브랜드 세트: 파트너사의 포뮬레이션을 1회 촬영하여 6개 언어 기반의 현지화된 QR 비디오 에셋으로 다각 신디케이션."
   },
   "Open Studio Butter Spec →": {
-    "ko": "Studio Butter 기술 사양서 확인 →"
+    "ko": "Studio Butter 기술 사양서 확인"
   },
   "← *sc Core": {
-    "ko": "← *sc 코어"
+    "ko": "*sc 코어"
   },
   "Qubit Law + 24/7 AI Brain": {
     "ko": "Qubit Law + 24/7 AI 브레인"
@@ -130850,7 +130850,7 @@ window.SC_TRANSLATIONS = {
     "ko": "공식 B2B 원료 조달 포털"
   },
   "Visit bioherbs.sistarcompany.com ↗": {
-    "ko": "bioherbs.sistarcompany.com 바로가기 ↗"
+    "ko": "bioherbs.sistarcompany.com 바로가기"
   },
   "Apply to SISTAR Challengers — Build Real Ventures With 24/7 AI Backing.": {
     "ko": "SISTAR Challengers 지원 — 24/7 상시 AI 백킹 기반의 실전 벤처 구축."
@@ -131155,37 +131155,37 @@ window.SC_TRANSLATIONS = {
     "ko": "Biondi(5개년)부터 SISTAR Intelligence까지: 펫테크, O2O QRIS 결제 경험, Studio Butter UX 및 모듈형 MCP 하드웨어/소프트웨어 브리지"
   },
   "Official Site: intelligence.sistarcompany.com ↗": {
-    "ko": "공식 사이트: intelligence.sistarcompany.com ↗"
+    "ko": "공식 사이트: intelligence.sistarcompany.com"
   },
   "OFFICIAL IT-AI OPERATING PORTAL (EN | KR)": {
     "ko": "공식 IT-AI 운영 포털 (EN | KR)"
   },
   "Visit intelligence.sistarcompany.com ↗": {
-    "ko": "intelligence.sistarcompany.com 방문하기 ↗"
+    "ko": "intelligence.sistarcompany.com 방문하기"
   },
   "Flagship Hub ↗": {
-    "ko": "플래그십 허브 ↗"
+    "ko": "플래그십 허브"
   },
   "Biondi 5-Yr Heritage & About ↗": {
-    "ko": "Biondi 5년의 헤리티지 & 기업 개요 ↗"
+    "ko": "Biondi 5년의 헤리티지 & 기업 개요"
   },
   "Sovereign IT-AI Trade (8 Hubs) ↗": {
-    "ko": "소버린 IT-AI 무역 (8대 허브) ↗"
+    "ko": "소버린 IT-AI 무역 (8대 허브)"
   },
   "Intelligence-Core R&D ↗": {
-    "ko": "인텔리전스 코어 R&D ↗"
+    "ko": "인텔리전스 코어 R&D"
   },
   "Qubit & Cosmo Seed™ Models ↗": {
-    "ko": "Qubit & Cosmo Seed™ 모델 ↗"
+    "ko": "Qubit & Cosmo Seed™ 모델"
   },
   "Scarlet-AI & Qubit-Biz Ops ↗": {
-    "ko": "Scarlet-AI & Qubit-Biz 운영 ↗"
+    "ko": "Scarlet-AI & Qubit-Biz 운영"
   },
   "Apps & AI Delights ↗": {
-    "ko": "애플리케이션 & AI 딜라이트 ↗"
+    "ko": "애플리케이션 & AI 딜라이트"
   },
   "B2B Partnership Desk ↗": {
-    "ko": "B2B 파트너십 데스크 ↗"
+    "ko": "B2B 파트너십 데스크"
   },
   "CORPORATE SNAPSHOT // KOREA R&D BASE × 8-CORRIDOR SOVEREIGN EXECUTION": {
     "ko": "기업 개요 // 한국 R&D 베이스 × 8대 코리도 소버린 실행 체계"
@@ -131245,10 +131245,10 @@ window.SC_TRANSLATIONS = {
     "ko": "8mm 및 13mm"
   },
   "Scarlett Cat ↗": {
-    "ko": "스칼렛 캣(Scarlett Cat) ↗"
+    "ko": "스칼렛 캣(Scarlett Cat)"
   },
   "FYD Dog ↗": {
-    "ko": "FYD 도그(FYD Dog) ↗"
+    "ko": "FYD 도그(FYD Dog)"
   },
   "7 + 10 SKUs": {
     "ko": "7 + 10개 SKU"
@@ -131287,7 +131287,7 @@ window.SC_TRANSLATIONS = {
     "ko": "스트림 A & B"
   },
   "IPSA Indonesia (Divisi 08) ↗": {
-    "ko": "IPSA 인도네시아 (제08사업부) ↗"
+    "ko": "IPSA 인도네시아 (제08사업부)"
   },
   "SISTAR Intelligence (intelligence.sistarcompany.com) leads IT-AI R&D, Intelligence-Core engineering, and sovereign international SaaS trade across all Biz-Galaxy verticals.": {
     "ko": "SISTAR Intelligence(intelligence.sistarcompany.com)는 전(全) Biz-Galaxy 버티컬을 아우르며 IT-AI R&D, Intelligence-Core 엔지니어링 및 주권형 글로벌 SaaS 무역을 선도합니다."
@@ -131296,31 +131296,31 @@ window.SC_TRANSLATIONS = {
     "ko": "ANCHOR 01 • IT-AI & SAAS 무역 법인"
   },
   "Overview →": {
-    "ko": "개요 →"
+    "ko": "개요"
   },
   "Explore the interactive 9 AI Centers & 8 Team AIs semantic routing explorer and continuous R&D roadmap on SISTAR Intelligence.": {
     "ko": "SISTAR Intelligence 상에서 대화형 9대 AI 센터 및 8대 팀 AI 시맨틱 라우팅 익스플로러와 지속적 R&D 로드맵을 확인하십시오."
   },
   "Live 9-Center Routing: intelligence.sistarcompany.com ↗": {
-    "ko": "실시간 9대 센터 라우팅: intelligence.sistarcompany.com ↗"
+    "ko": "실시간 9대 센터 라우팅: intelligence.sistarcompany.com"
   },
   "SISTAR INTELLIGENCE • CORE R&D LAB": {
     "ko": "SISTAR INTELLIGENCE • 코어 R&D 랩"
   },
   "Open Core R&D Portal ↗": {
-    "ko": "코어 R&D 포털 바로가기 ↗"
+    "ko": "코어 R&D 포털 바로가기"
   },
   "Inspect how SISTAR Intelligence executes local-entity, digital-tax, and data-compliant cross-border AI & SaaS trade across 8 global hubs.": {
     "ko": "SISTAR Intelligence가 8대 글로벌 거점에 걸쳐 현지 법인, 디지털세 및 데이터 규제 준수 체계를 통합한 크로스보더 AI & SaaS 무역을 집행하는 구조를 검증하십시오."
   },
   "Sovereign IT-AI Trade: intelligence.sistarcompany.com ↗": {
-    "ko": "소버린 IT-AI 무역: intelligence.sistarcompany.com ↗"
+    "ko": "소버린 IT-AI 무역: intelligence.sistarcompany.com"
   },
   "SOVEREIGN IT-AI & SAAS INTERNATIONAL TRADE": {
     "ko": "소버린 IT-AI 및 SaaS 국제 무역"
   },
   "Open Sovereign Trade Desk ↗": {
-    "ko": "소버린 트레이드 데스크 열기 ↗"
+    "ko": "소버린 트레이드 데스크 열기"
   },
   "Experience live Pet Tech, gamified O2O/QRIS loops, Studio Butter Money Making Designs, and 6-language portal engineering on SISTAR Intelligence.": {
     "ko": "SISTAR Intelligence 기반의 실시간 펫테크(Pet Tech), 게이미피케이션 O2O/QRIS 루프, Studio Butter 머니 메이킹 디자인 및 6개 국어 포털 엔지니어링을 경험하십시오."
@@ -131329,16 +131329,16 @@ window.SC_TRANSLATIONS = {
     "ko": "BIONDI 5년의 헤리티지 × SISTAR INTELLIGENCE"
   },
   "Explore Apps & AI Delights ↗": {
-    "ko": "애플리케이션 및 AI Delights 둘러보기 ↗"
+    "ko": "애플리케이션 및 AI Delights 둘러보기"
   },
   "IT-AI Corp: intelligence.sistarcompany.com ↗": {
-    "ko": "IT·AI 사업 법인: intelligence.sistarcompany.com ↗"
+    "ko": "IT·AI 사업 법인: intelligence.sistarcompany.com"
   },
   "OPERATING IT-AI SUBSIDIARY • SISTAR INTELLIGENCE": {
     "ko": "IT·AI 운영 자회사 • SISTAR INTELLIGENCE"
   },
   "Core R&D Roadmap ↗": {
-    "ko": "핵심 R&D 로드맵 ↗"
+    "ko": "핵심 R&D 로드맵"
   },
   "AI Delights & Media Tech →": {
     "ko": "ai delights & media tech"
@@ -131380,7 +131380,7 @@ window.SC_TRANSLATIONS = {
     "ko": "STUDIO BUTTER UX × 수익 창출형 디자인(MONEY MAKING DESIGNS)"
   },
   "Open AI Delights Showcase ↗": {
-    "ko": "AI Delights 쇼케이스 바로가기 ↗"
+    "ko": "AI Delights 쇼케이스 바로가기"
   },
   "PRODUCTION TELEMETRY // ONE SHOOT -> SIX LANGUAGES": {
     "ko": "프로덕션 텔레메트리 // 단일 촬영(ONE SHOOT) -> 6개 국어 전개"
@@ -131572,22 +131572,22 @@ window.SC_TRANSLATIONS = {
     "ko": "라이브 익스피리언스 & 미디어테크 쇼케이스"
   },
   "Open AI Delights Portal ↗": {
-    "ko": "AI Delights 포털 진입 ↗"
+    "ko": "AI Delights 포털 진입"
   },
   "Scarlet-AI & mall.sisTV Ops ↗": {
-    "ko": "Scarlet-AI & mall.sisTV 운영(Ops) ↗"
+    "ko": "Scarlet-AI & mall.sisTV 운영(Ops)"
   },
   "Biondi & Studio Butter Heritage ↗": {
-    "ko": "Biondi & Studio Butter 헤리티지 ↗"
+    "ko": "Biondi & Studio Butter 헤리티지"
   },
   "Co-R&D Venture Studio ↗": {
-    "ko": "공동 R&D 벤처 스튜디오 ↗"
+    "ko": "공동 R&D 벤처 스튜디오"
   },
   "Pillar 01: SISTAR Studio →": {
-    "ko": "필라 01: SISTAR Studio →"
+    "ko": "필라 01: SISTAR Studio"
   },
   "Pillar 02: The SISTAR Post →": {
-    "ko": "필라 02: The SISTAR Post →"
+    "ko": "필라 02: The SISTAR Post"
   },
   "MEDIA-TECH ARCHITECTURE // FROM PASSIVE VIEWERS TO ACTIVE TRANSACTIONS": {
     "ko": "미디어테크 아키텍처 // 수동적 시청자에서 능동적 트랜잭션 창출로의 전환"
@@ -131746,25 +131746,25 @@ window.SC_TRANSLATIONS = {
     "ko": "피지컬·디지털 통합 번들링: 단일 Scarlet-AI B2B 계약 구조 하에서 물리적 소모품/디바이스와 반복 결제형(Recurring) AI SaaS 구독을 일체형으로 결합."
   },
   "Sovereign Trade Desk: intelligence.sistarcompany.com ↗": {
-    "ko": "소버린 무역 데스크: intelligence.sistarcompany.com ↗"
+    "ko": "소버린 무역 데스크: intelligence.sistarcompany.com"
   },
   "LIVE 8-HUB SOVEREIGN TRADE MATRIX": {
     "ko": "LIVE 8-HUB 소버린 무역 매트릭스"
   },
   "Open Sovereign Trade Portal ↗": {
-    "ko": "소버린 무역 포털 바로가기 ↗"
+    "ko": "소버린 무역 포털 바로가기"
   },
   "8-Country Sovereign Trade Matrix ↗": {
-    "ko": "8개국 소버린 무역 매트릭스 ↗"
+    "ko": "8개국 소버린 무역 매트릭스"
   },
   "Scarlet-AI Platform Ops ↗": {
-    "ko": "Scarlet-AI 플랫폼 Ops ↗"
+    "ko": "Scarlet-AI 플랫폼 Ops"
   },
   "Propose SaaS Trade Deal ↗": {
-    "ko": "SaaS 무역 딜 제안 ↗"
+    "ko": "SaaS 무역 딜 제안"
   },
   "Hardware Corridor: Tech Trade Int'l →": {
-    "ko": "하드웨어 코리도: Tech Trade Int'l →"
+    "ko": "하드웨어 코리도: Tech Trade Int'l"
   },
   "SOVEREIGN DIGITAL TRADE MOAT // WHY PURE REMOTE SAAS STALLS OVERSEAS": {
     "ko": "소버린 디지털 무역 해자 // 순수 원격 SaaS가 해외 시장에서 좌초하는 이유"
@@ -131821,31 +131821,31 @@ window.SC_TRANSLATIONS = {
     "ko": "물류 및 디지털 주권 무역 회랑 (PHYSICAL + SOVEREIGN DIGITAL TRADE CORRIDORS)"
   },
   "L3 Spec: IT-AI & SaaS Trade →": {
-    "ko": "L3 사양: IT-AI 및 SaaS 무역 →"
+    "ko": "L3 사양: IT-AI 및 SaaS 무역"
   },
   "Platform Operator: intelligence.sistarcompany.com ↗": {
-    "ko": "플랫폼 운용사: intelligence.sistarcompany.com ↗"
+    "ko": "플랫폼 운용사: intelligence.sistarcompany.com"
   },
   "DIRECT PLATFORM GOVERNANCE • SISTAR INTELLIGENCE": {
     "ko": "플랫폼 직접 거버넌스 • SISTAR INTELLIGENCE"
   },
   "Sovereign IT-AI Trade →": {
-    "ko": "소버린 IT-AI 무역 →"
+    "ko": "소버린 IT-AI 무역"
   },
   "Platform Ops Portal ↗": {
-    "ko": "플랫폼 운용 포털 ↗"
+    "ko": "플랫폼 운용 포털"
   },
   "Partner directly with SISTAR Intelligence to transplant Private Dual Vector RAG, 8-Team Qubit ERP, and custom MCP agents into your enterprise.": {
     "ko": "SISTAR Intelligence와의 직접 파트너십을 통해 Private Dual Vector RAG, 8-Team Qubit ERP 및 맞춤형 MCP 에이전트를 귀사 엔터프라이즈 환경에 성공적으로 이식하십시오."
   },
   "Enterprise AI Adoption: intelligence.sistarcompany.com ↗": {
-    "ko": "엔터프라이즈 AI 도입: intelligence.sistarcompany.com ↗"
+    "ko": "엔터프라이즈 AI 도입: intelligence.sistarcompany.com"
   },
   "SISTAR INTELLIGENCE • ENTERPRISE OS TRANSPLANTATION": {
     "ko": "SISTAR INTELLIGENCE • 엔터프라이즈 OS 이식"
   },
   "Enterprise Partnership Desk ↗": {
-    "ko": "엔터프라이즈 파트너십 데스크 ↗"
+    "ko": "엔터프라이즈 파트너십 데스크"
   },
   "Sovereign SaaS Publishing & JV — Scale AI Abroad Without Foreign Subsidiary Overhead.": {
     "ko": "소버린 SaaS 퍼블리싱 및 JV — 해외 자회사 설립 오버헤드 없는 글로벌 AI 스케일업."
@@ -131938,25 +131938,25 @@ window.SC_TRANSLATIONS = {
     "ko": "엔터프라이즈 OS 및 MCP 이식: 출처 인용 기반 RAG 볼트(Vault) 및 기계 호출형 HTTP x402 API 도구를 파트너 조직 내 전격 배포."
   },
   "Partnership Desk: intelligence.sistarcompany.com ↗": {
-    "ko": "파트너십 데스크: intelligence.sistarcompany.com ↗"
+    "ko": "파트너십 데스크: intelligence.sistarcompany.com"
   },
   "OPEN GLOBAL ALLIANCE DESK • 5 PARTNERSHIP MODELS": {
     "ko": "오픈 글로벌 얼라이언스 데스크 • 5대 파트너십 모델"
   },
   "Open Partnership Configurator ↗": {
-    "ko": "파트너십 컨피규레이터 열기 ↗"
+    "ko": "파트너십 컨피규레이터 열기"
   },
   "5 Partnership Models & Deal Builder ↗": {
-    "ko": "5대 파트너십 모델 및 딜 빌더 ↗"
+    "ko": "5대 파트너십 모델 및 딜 빌더"
   },
   "Qubit-Biz Platform Governance ↗": {
-    "ko": "Qubit-Biz 플랫폼 거버넌스 ↗"
+    "ko": "Qubit-Biz 플랫폼 거버넌스"
   },
   "Cosmo Seed™ 3D Tensor ↗": {
-    "ko": "Cosmo Seed™ 3D 텐서 ↗"
+    "ko": "Cosmo Seed™ 3D 텐서"
   },
   "24–72h Qubit Web Builder →": {
-    "ko": "24–72시간 Qubit Web Builder →"
+    "ko": "24–72시간 Qubit Web Builder"
   },
   "VENTURE ECONOMICS // STANDALONE SUBSIDIARY CAPEX VS. SOVEREIGN PUBLISHING RAIL": {
     "ko": "벤처 이코노믹스 // 독립 법인 설립 CAPEX vs. 소버린 퍼블리싱 레일"
@@ -132013,19 +132013,19 @@ window.SC_TRANSLATIONS = {
     "ko": "규제 준수 현지 법인, 6개 국어 현지화, 권역별 JV 구조를 기반으로 한국 및 글로벌 AI/SaaS 제품을 8개국 전역으로 확장 및 스케일업."
   },
   "Sovereign SaaS Publishing: intelligence.sistarcompany.com ↗": {
-    "ko": "소버린 SaaS 퍼블리싱: intelligence.sistarcompany.com ↗"
+    "ko": "소버린 SaaS 퍼블리싱: intelligence.sistarcompany.com"
   },
   "COSMO SEED™ VENTURE CLONING & SAAS PUBLISHING": {
     "ko": "COSMO SEED™ 벤처 클로닝 & SaaS 퍼블리싱"
   },
   "Sovereign SaaS Publishing →": {
-    "ko": "소버린 SaaS 퍼블리싱 →"
+    "ko": "소버린 SaaS 퍼블리싱"
   },
   "Explore Qubit Models ↗": {
-    "ko": "Qubit 모델 탐색 ↗"
+    "ko": "Qubit 모델 탐색"
   },
   "← Quantum Banks Hub": {
-    "ko": "← Quantum Banks 허브"
+    "ko": "Quantum Banks 허브"
   },
   "1. Time Bank": {
     "ko": "1. 타임 뱅크 (Time Bank)"
@@ -132037,7 +132037,7 @@ window.SC_TRANSLATIONS = {
     "ko": "커패시티 뱅크 (Capacity Bank)"
   },
   "← 01. Qubit Banks Core": {
-    "ko": "← 01. Qubit Banks 코어"
+    "ko": "01. Qubit Banks 코어"
   },
   "Co-R&D & AI Delight Studio — Co-Building Vertical AI Ventures With SISTAR Intelligence.": {
     "ko": "Co-R&D & AI Delight Studio — SISTAR Intelligence와 함께 버티컬 AI 벤처를 공동 구축합니다."
@@ -132076,13 +132076,13 @@ window.SC_TRANSLATIONS = {
     "ko": "8대 코리더 상업적 롤아웃: 아세안, 동아시아, 인도 및 북미 전역에 걸친 즉각적인 규제 준수형(compliant) 유통 전개."
   },
   "Venture Studio Desk: intelligence.sistarcompany.com ↗": {
-    "ko": "벤처 스튜디오 데스크: intelligence.sistarcompany.com ↗"
+    "ko": "벤처 스튜디오 데스크: intelligence.sistarcompany.com"
   },
   "PARTNERSHIP MODEL 05 • CO-R&D STUDIO": {
     "ko": "파트너십 모델 05 • CO-R&D 스튜디오"
   },
   "Inspect 15 Live Verticals ↗": {
-    "ko": "15개 라이브 버티컬 실사 ↗"
+    "ko": "15개 라이브 버티컬 실사"
   },
   "TRACK 01 • VERTICAL AI APPS": {
     "ko": "트랙 01 • 버티컬 AI 앱"
@@ -132100,19 +132100,19 @@ window.SC_TRANSLATIONS = {
     "ko": "공동 R&D 및 벤처 엔지니어링 • SISTAR INTELLIGENCE"
   },
   "Co-R&D AI Delight Studio →": {
-    "ko": "공동 R&D AI Delight Studio →"
+    "ko": "공동 R&D AI Delight Studio"
   },
   "Open Partnership Desk ↗": {
-    "ko": "오픈 파트너십 데스크 ↗"
+    "ko": "오픈 파트너십 데스크"
   },
   "Studio Butter's 5-year creative UX, packaging, and shoppable media heritage is now integrated into SISTAR Intelligence (intelligence.sistarcompany.com/delights.html).": {
     "ko": "Studio Butter의 5개년 크리에이티브 UX, 패키징 및 쇼퍼블 미디어 헤리티지는 현재 SISTAR Intelligence(intelligence.sistarcompany.com/delights.html)로 전격 통합되었습니다."
   },
   "Parent Tech Corp: intelligence.sistarcompany.com ↗": {
-    "ko": "모기업 테크 법인: intelligence.sistarcompany.com ↗"
+    "ko": "모기업 테크 법인: intelligence.sistarcompany.com"
   },
   "Explore AI Delights & UX ↗": {
-    "ko": "AI Delights & UX 탐색 ↗"
+    "ko": "AI Delights & UX 탐색"
   },
   "SISTAR Intelligence ↗": {
     "ko": "sistar intelligence"
@@ -132121,7 +132121,7 @@ window.SC_TRANSLATIONS = {
     "ko": "SISTAR Intelligence(intelligence.sistarcompany.com)는 *SC의 IT·AI 사업 운영 법인으로서, Intelligence-Core R&D 고도화, Scarlet-AI 및 Qubit-Biz 총괄 거버넌스, 그리고 독자적인 글로벌 SaaS 무역을 전담 실행합니다."
   },
   "IT-AI Operating Corp: intelligence.sistarcompany.com ↗": {
-    "ko": "IT·AI 사업 운영 법인: intelligence.sistarcompany.com ↗"
+    "ko": "IT·AI 사업 운영 법인: intelligence.sistarcompany.com"
   },
   "DEDICATED IT-AI SUBSIDIARY • SISTAR INTELLIGENCE": {
     "ko": "IT·AI 전담 자회사 • SISTAR INTELLIGENCE"
@@ -132136,7 +132136,7 @@ window.SC_TRANSLATIONS = {
     "ko": "IT-AI 및 소버린 SaaS 얼라이언스 • SISTAR INTELLIGENCE"
   },
   "Open IT-AI Partnership Desk ↗": {
-    "ko": "IT-AI 파트너십 데스크 바로가기 ↗"
+    "ko": "IT-AI 파트너십 데스크 바로가기"
   },
   "Proposals for Partnership — Official *SC B2B Deal Room": {
     "ko": "파트너십 제안 — 공식 *SC B2B 딜룸"
@@ -132148,7 +132148,7 @@ window.SC_TRANSLATIONS = {
     "ko": "소버린 AI & SaaS 운영 자회사"
   },
   "Inspect SISTAR Intelligence ↗": {
-    "ko": "SISTAR Intelligence 상세 검토 ↗"
+    "ko": "SISTAR Intelligence 상세 검토"
   },
   "*SC Institutional IR Software-Grade Operating Leverage Anchored in 25+ Years of Physical Trade & Bio-Mfg.": {
     "ko": "*SC 기관 IR: 25년 이상의 실물 무역 및 바이오 제조 역량에 기반한 소프트웨어급 영업 레버리지"
@@ -132172,7 +132172,7 @@ window.SC_TRANSLATIONS = {
     "ko": "제품-시장 적합성(PMF)을 탐색하는 초기 단계 소프트웨어 컨셉과 달리, *SC는 규제 승인 기반의 수의 피부과, 신속 POCT 진단, 멀티 컨테이너 한국산 펫 뉴트리션을 통해 즉각적인 영업현금흐름을 확보합니다. 동시에 동일한 자율형 백엔드 상에 반복 청구형 B2B SaaS(Qubit ERP, 프라이빗 엔터프라이즈 RAG, sisFarm Verify 및 24-72시간 포털 클로닝)를 오버레이(layering)합니다."
   },
   "Terminology Note for Investment Committees: Within our diligence materials, Cosmo Seed™ (two words) refers to our universal quantum business-model blueprint, whereas CosmoSeed Inc. ↗ (one word with Inc.) is our standalone legal corporation dedicated to Smart Farming Agent & AI Farming Intelligence.": {
-    "ko": "투자심의위원회를 위한 용어 가이드: 당사 실사(DD) 자료에서 Cosmo Seed™(띄어쓰기 2단어)는 범용 퀀텀 비즈니스 모델 청사진을 의미하며, CosmoSeed Inc. ↗(Inc.가 포함된 한 단어)는 스마트 파밍 에이전트 및 AI 파밍 인텔리전스를 전담하는 독립 법인입니다."
+    "ko": "투자심의위원회를 위한 용어 가이드: 당사 실사(DD) 자료에서 Cosmo Seed™(띄어쓰기 2단어)는 범용 퀀텀 비즈니스 모델 청사진을 의미하며, CosmoSeed Inc.(Inc.가 포함된 한 단어)는 스마트 파밍 에이전트 및 AI 파밍 인텔리전스를 전담하는 독립 법인입니다."
   },
   "*Illustrative modeling tool based on target gross-margin bands (45%–65% physical trade/clinical; 75%–85% B2B software/cloning). Actual realized financial results vary by country entity, SKU mix, tariff regime, and audited accounting policies.": {
     "ko": "*목표 매출총이익률 밴드(실물 무역/임상 45%–65%, B2B 소프트웨어/클로닝 75%–85%)에 기반한 예시적 모델링 툴입니다. 실제 실현 재무 성과는 국가별 법인, SKU 믹스, 관세 체계 및 감사 회계 정책에 따라 달라질 수 있습니다."
@@ -132184,7 +132184,7 @@ window.SC_TRANSLATIONS = {
     "ko": "감사 가능한 대차대조표 분리: 모회사 AI IP, 4개 직영 사업법인(한국 무역, 한국/베트남 바이오 제조, 인도네시아 5개 거점 MAH, 베트남 63개 성 유통) 및 전담 스핀오프 간의 완벽한 법적 링펜싱(Ring-fencing)."
   },
   "Tangible Barriers to Entry: TÜV ISO 13485 & KVGMP manufacturing (SISTAR BH Korea ↗), asset-light export clearing (SISTAR Korea ↗), and 5-hub ASEAN cold-chain distribution (PT. SISTAR Indonesia ↗).": {
-    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea ↗), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Korea ↗), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia ↗)."
+    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Korea), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia)."
   },
   "Triple-ISO & KVGMP Asset Moat: Dual-shore Korean and Saigon Hi-Tech Park cleanrooms backing recurring consumable pull-through.": {
     "ko": "Triple-ISO 및 KVGMP 자산 해자: 소모품의 반복적 풀스루(pull-through) 수요를 뒷받침하는 한국 및 사이공 하이테크 파크 듀얼 쇼어(Dual-shore) 클린룸 시설."
@@ -132196,7 +132196,7 @@ window.SC_TRANSLATIONS = {
     "ko": "투명한 다국적 거버넌스: 모회사 지분, 싱가포르 SPV 및 독립형 AI 스핀오프를 아우르는 정교한 구조화."
   },
   "Spin-Off IR: CosmoSeed Inc. ↗": {
-    "ko": "스핀오프 IR: CosmoSeed Inc. ↗"
+    "ko": "스핀오프 IR: CosmoSeed Inc."
   },
   "4 Co-Investment Vehicles &darr;": {
     "ko": "4대 공동투자 비히클 &darr;"
@@ -132209,5 +132209,1468 @@ window.SC_TRANSLATIONS = {
   },
   "CLEAN LIABILITY & IP ISOLATION": {
     "ko": "책임 리스크 절연 및 IP 격리"
+  },
+  "For granular architectural specifications, market dislocation analysis, quantum entanglement triggers, and monetization models for each of our 15 Phase-I initiatives, please review the companion dossier: *SC Founder Projects (01–15) Investment Dossier": {
+    "ko": "15대 1단계(Phase-I) 이니셔티브 각각에 대한 상세 아키텍처 사양, 시장 괴리(market dislocation) 분석, 양자 얽힘 트리거 및 수익화 모델은 자매 문서인 [*SC Founder Projects (01–15) Investment Dossier →]를 참조하십시오.",
+    "id": "Untuk spesifikasi arsitektur yang mendalam, analisis dislokasi pasar, pemicu keterikatan kuantum (quantum entanglement triggers), dan model monetisasi bagi masing-masing dari 15 inisiatif Tahap-I kami, silakan pelajari dokumen pendamping: *SC Founder Projects (01–15) Investment Dossier",
+    "vi": "Để xem thông số kỹ thuật kiến trúc chi tiết, phân tích biến động thị trường, cơ chế kích hoạt liên kết lượng tử và các mô hình thương mại hóa cho từng sáng kiến trong 15 sáng kiến Giai đoạn I (Phase-I), vui lòng xem tài liệu đính kèm: *SC Founder Projects (01–15) Investment Dossier",
+    "zh-CN": "如需查阅我们 15 个一期（Phase-I）先导项目详尽的系统架构规范、市场错配（market dislocation）分析、量子纠缠触发机制及商业变现模型，请参阅配套文件：*SC Founder Projects (01–15) Investment Dossier",
+    "ja": "フェーズ1（Phase-I）における15のイニシアチブそれぞれの詳細なアーキテクチャ仕様、市場ディスロケーション分析、量子もつれトリガー、および収益化モデルについては、付属ドキュメントをご覧ください：*SC Founder Projects (01–15) Investment Dossier"
+  },
+  "PARTNER PORTAL URL biz-galaxy.sistarcompany.com": {
+    "ko": "파트너 포털 URL biz-galaxy.sistarcompany.com",
+    "id": "URL PORTAL MITRA biz-galaxy.sistarcompany.com",
+    "vi": "URL CỔNG THÔNG TIN ĐỐI TÁC biz-galaxy.sistarcompany.com",
+    "zh-CN": "合作伙伴门户网站 URL biz-galaxy.sistarcompany.com",
+    "ja": "パートナーポータルURL biz-galaxy.sistarcompany.com"
+  },
+  "Open Companion Annex: 15 Founder Projects": {
+    "ko": "부속 별첨 열기: 15개 파운더 프로젝트",
+    "id": "Buka Lampiran Pendamping: 15 Proyek Founder",
+    "vi": "Mở Phụ lục Đồng hành: 15 Dự án Nhà sáng lập",
+    "zh-CN": "打开随附附录：15 个创始人项目",
+    "ja": "付随別添資料を開く：15のファウンダー・プロジェクト"
+  },
+  "*SC Founder Projects (01–15) Investment Dossier": {
+    "ko": "*SC 파운더 프로젝트 (01–15) 투자 도시에",
+    "id": "Berkas Investasi Proyek Founder *SC (01–15)",
+    "vi": "Hồ sơ Đầu tư Dự án Nhà sáng lập *SC (01–15)",
+    "zh-CN": "*SC 创始人项目 (01–15) 投资档案",
+    "ja": "*SC ファウンダー・プロジェクト (01–15) 投資ドシエ"
+  },
+  "View Master Corporate Brochure": {
+    "ko": "마스터 기업 브로슈어 보기",
+    "id": "Lihat Brosur Korporat Utama",
+    "vi": "Xem Tài liệu Giới thiệu Doanh nghiệp Tổng thể",
+    "zh-CN": "查看集团主册企业介绍",
+    "ja": "マスター企業案内を閲覧"
+  },
+  "Back to one spark infinite galaxifying Paper 01: Biz Quantum Mechanics Print / Save PDF": {
+    "ko": "One Spark, Infinite Galaxifying 논문 01: 비즈니스 양자역학(Biz Quantum Mechanics)으로 돌아가기 인쇄 / PDF 저장"
+  },
+  "Back to one spark infinite galaxifying": {
+    "ko": "One Spark, Infinite Galaxifying으로 돌아가기"
+  },
+  "Back to one spark infinite galaxifying Paper 01: Biz Quantum Mechanics Paper 02: Qubit Deep Learning Mechanism Print / Save PDF": {
+    "ko": "One Spark, Infinite Galaxifying으로 돌아가기 논문 01: 비즈니스 양자역학 논문 02: 큐비트 딥러닝 메커니즘 인쇄 / PDF 저장"
+  },
+  "Back to One Spark Infinite Galaxifying 03. Dual Engines Paper Print / Save PDF": {
+    "ko": "One Spark Infinite Galaxifying 03. Dual Engines Paper로 돌아가기 (인쇄 / PDF 저장)"
+  },
+  "Back to One Spark Infinite Galaxifying": {
+    "ko": "One Spark Infinite Galaxifying으로 돌아가기",
+    "ja": "One Spark, Infinite Galaxifying へ戻る"
+  },
+  "Back to One Spark Infinite Galaxifying 04. Multi-Project Value Realization 06. QubitOS Core Engine → Print / Save PDF": {
+    "ko": "One Spark Infinite Galaxifying으로 돌아가기 04. 다중 프로젝트 가치 실현 06. QubitOS Core Engine → 인쇄 / PDF 저장"
+  },
+  "Back to cosmo seed biz models Open Paper: Qubit Deep Learning Mechanism → Print / Save PDF": {
+    "ko": "cosmo seed 비즈니스 모델로 돌아가기 | 논문 열람: Qubit Deep Learning Mechanism → | 인쇄 / PDF 저장"
+  },
+  "Back to cosmo seed biz models": {
+    "ko": "cosmo seed 비즈니스 모델로 돌아가기",
+    "ja": "cosmo seed biz models へ戻る"
+  },
+  "Open Paper: Qubit Deep Learning Mechanism": {
+    "ko": "논문 열람: Qubit Deep Learning Mechanism"
+  },
+  "Back to cosmo seed biz models 01. Cross-Projects Management Open Paper: Qubit Algorithm Dual Engines → Print / Save PDF": {
+    "ko": "cosmo seed biz models 01로 돌아가기. 크로스 프로젝트 매니지먼트 논문 열람: Qubit Algorithm Dual Engines → 인쇄 / PDF 저장"
+  },
+  "Open Paper: Qubit Algorithm Dual Engines": {
+    "ko": "논문 열람: Qubit Algorithm Dual Engines",
+    "ja": "公開論文：Qubit Algorithm デュアルエンジン"
+  },
+  "Back to Cosmo Seed Biz Models 03. Ideal Project Composing Print / Save PDF": {
+    "ko": "Cosmo Seed 비즈니스 모델로 돌아가기 03. 이상적 프로젝트 구성 인쇄 / PDF 저장"
+  },
+  "View Master Corporate Brochure Print / Export Dossier PDF": {
+    "ko": "마스터 기업 브로슈어 보기 인쇄 / 도시에(Dossier) PDF 내보내기"
+  },
+  "Download PDF Open Web Brochure": {
+    "ko": "PDF 브로슈어 다운로드 웹 브로슈어 열기"
+  },
+  "Back to Cosmo Seed Biz Models": {
+    "ko": "cosmo seed 비즈니스 모델로 돌아가기",
+    "ja": "Cosmo Seed™事業モデルへ戻る"
+  },
+  "07. AI Learning Pipeline": {
+    "ko": "07. AI 학습 파이프라인",
+    "ja": "07. AI学習パイプライン"
+  },
+  "Back to COSMO SEED Biz Models": {
+    "ko": "COSMO SEED 비즈니스 모델로 돌아가기",
+    "ja": "COSMO SEED Biz Modelsへ戻る"
+  },
+  "▪ web builder": {
+    "ko": "웹 빌더",
+    "ja": "▪ Webビルダー"
+  },
+  "06. QubitOS Core Engine": {
+    "ko": "06. QubitOS 코어 엔진",
+    "ja": "06. QubitOSコアエンジン"
+  },
+  "Open Paper: deep learning mechanism": {
+    "ko": "논문 열람: 딥러닝 메커니즘"
+  },
+  "Back to Intelligence-Core": {
+    "ko": "Intelligence-Core로 돌아가기",
+    "ja": "Intelligence-Coreへ戻る"
+  },
+  "Pillar 01: Data Intelligence": {
+    "ko": "Pillar 01: 데이터 인텔리전스",
+    "ja": "ピラー 01: データ・インテリジェンス"
+  },
+  "Pillar 03: Biz Intelligence": {
+    "ko": "Pillar 03: 비즈니스 인텔리전스"
+  },
+  "Pillar 04: Commerce & Trade Engine": {
+    "ko": "Pillar 04: 커머스 & 무역 엔진",
+    "ja": "Pillar 04: コマース＆トレードエンジン"
+  },
+  "Layer 2: Qubit Algorithm™": {
+    "ko": "레이어 2: Qubit Algorithm™"
+  },
+  "Layer 4A: Scarlet-AI": {
+    "ko": "레이어 4A: Scarlet-AI"
+  },
+  "Layer 4B: Qubit-Biz": {
+    "ko": "레이어 4B: Qubit-Biz"
+  },
+  "▪ biz intelligence": {
+    "ko": "▪ 비즈니스 인텔리전스",
+    "ja": "▪ ビジネスインテリジェンス"
+  },
+  "▪ ai commerce": {
+    "ko": "▪ AI 커머스",
+    "ja": "▪ AIコマース"
+  },
+  "▪ ai trade intl": {
+    "ko": "▪ AI 글로벌 무역",
+    "ja": "▪ AI国際貿易"
+  },
+  "▪ physical ai robotics": {
+    "ko": "▪ 피지컬 AI 로보틱스",
+    "ja": "▪ フィジカルAIロボティクス"
+  },
+  "▪ agent builder": {
+    "ko": "▪ 에이전트 빌더",
+    "ja": "▪ エージェントビルダー"
+  },
+  "▪ work automation": {
+    "ko": "▪ 업무 자동화",
+    "ja": "▪ 業務自動化（ワークオートメーション）"
+  },
+  "▪ exo brain": {
+    "ko": "▪ 엑소 브레인(Exo Brain)",
+    "ja": "▪ Exo-Brain"
+  },
+  "▪ data factory": {
+    "ko": "▪ 데이터 팩토리",
+    "ja": "▪ データファクトリー"
+  },
+  "▪ money making designs": {
+    "ko": "▪ 수익 창출형 디자인",
+    "ja": "▪ 収益創出型デザイン（マネタイゼーションデザイン）"
+  },
+  "▪ brand new online delights": {
+    "ko": "▪ 혁신적 온라인 고객 경험(Online Delights)",
+    "ja": "▪ 次世代オンライン体験（デライト）"
+  },
+  "▪ brand new ai delights": {
+    "ko": "▪ 차세대 AI 고객 경험(AI Delights)",
+    "ja": "▪ 次世代AI体験（デライト）"
+  },
+  "▪ browser works": {
+    "ko": "▪ 브라우저 웍스(Browser Works)",
+    "ja": "▪ ブラウザワークス（自律ブラウザ実行）"
+  },
+  "Pillar 05: Agent & Creation Forge": {
+    "ko": "필러 05: 에이전트 & 크리에이션 포지(Creation Forge)"
+  },
+  "Open Web Brochure": {
+    "ko": "웹 브로슈어 열람",
+    "ja": "Webブローシャーを開く"
+  },
+  "Explore Qubit Engine Architecture": {
+    "ko": "Qubit 엔진 아키텍처 살펴보기",
+    "kr": "Qubit 엔진 아키텍처 살펴보기",
+    "ja": "Qubit Engineアーキテクチャを探索する"
+  },
+  "Launch Your Spark with *SC": {
+    "ko": "*SC와 함께 당신의 스파크를 점화하세요",
+    "kr": "*SC와 함께 당신의 스파크를 점화하세요",
+    "ja": "*SCとともにSparkを起動する"
+  },
+  "Prev: AI Learning Pipeline": {
+    "ko": "이전: AI 학습 파이프라인",
+    "ja": "前へ：AIラーニング・パイプライン"
+  },
+  "Next: Commercial QubitOS": {
+    "ko": "다음: 상용 QubitOS",
+    "ja": "次へ：コマーシャル QubitOS"
+  },
+  "Prev: Solve Challenges": {
+    "ko": "이전: 과제 해결",
+    "ja": "前へ：課題解決へのアプローチ"
+  },
+  "Back to SISTAR AI Centers": {
+    "ko": "SISTAR AI Centers로 돌아가기",
+    "ja": "SISTAR AI Centersへ戻る"
+  },
+  "Next Center": {
+    "ko": "다음 센터로 이동",
+    "ja": "次のCenterへ"
+  },
+  "Prev Center": {
+    "ko": "이전 센터",
+    "ja": "前のセンター"
+  },
+  "Center 01: Command Center": {
+    "ko": "센터 01: 커맨드 센터 (Command Center)",
+    "ja": "Center 01: コマンドセンター"
+  },
+  "Open Center": {
+    "ko": "센터 진입",
+    "ja": "センターを開く"
+  },
+  "Back to one spark galaxifying": {
+    "ko": "One Spark Galaxifying으로 복귀",
+    "ja": "one spark galaxifying へ戻る"
+  },
+  "Open Paper: neural mechanism": {
+    "ko": "논문 열람: 신경 메커니즘",
+    "ja": "論文を閲覧: 神経メカニズム"
+  },
+  "Review our companion volumes to see how this paradigm shift is operationalized across our core engines and 15 entangled ventures: *SC Master Brochure → | 15 Founder Projects Dossier": {
+    "ko": "본 패러다임 전환이 당사의 핵심 엔진과 15개 얽힘 벤처에 걸쳐 어떻게 운영 체계화되는지 부속 자료를 통해 확인하십시오: *SC Master Brochure → | 15 Founder Projects Dossier",
+    "ja": "本パラダイムシフトが当社の中核エンジンおよび15のエンタングル（量子もつれ）事業群においていかに実装運用されているかについては、以下の関連資料をご高覧ください：*SC Master Brochure → | 15 Founder Projects Dossier"
+  },
+  "Continue exploring our core thesis: 03 Executive Summary → | 07 The Great Paradigm Shift → | 08 *SC Master Brochure": {
+    "ko": "핵심 테제 지속 탐색: 03 Executive Summary → | 07 The Great Paradigm Shift → | 08 *SC Master Brochure"
+  },
+  "Official Site: sistar-medix.sistarcompany.com": {
+    "ko": "공식 사이트: sistar-medix.sistarcompany.com",
+    "ja": "公式サイト: sistar-medix.sistarcompany.com"
+  },
+  "Visit sistar-medix.sistarcompany.com": {
+    "ko": "sistar-medix.sistarcompany.com 바로가기",
+    "ja": "sistar-medix.sistarcompany.com へアクセス"
+  },
+  "Open sistar.com.vn in Full Tab": {
+    "ko": "sistar.com.vn 새 탭에서 전체 보기",
+    "ja": "sistar.com.vn を新規タブで開く"
+  },
+  "Official Site: sistar.com.vn": {
+    "ko": "공식 사이트: sistar.com.vn",
+    "ja": "公式サイト: sistar.com.vn"
+  },
+  "Launch sistar.com.vn": {
+    "ko": "sistar.com.vn 바로가기",
+    "ja": "sistar.com.vn へアクセス"
+  },
+  "Visit PT. SISTAR Indonesia": {
+    "ko": "PT. SISTAR Indonesia 방문"
+  },
+  "Visit sistar.com.vn": {
+    "ko": "sistar.com.vn 방문"
+  },
+  "*SC Flagship Portal": {
+    "ko": "*SC 플래그십 포털"
+  },
+  "Visit SISTAR BH Korea": {
+    "ko": "SISTAR BH Korea 방문"
+  },
+  "Official Site: terranode.sistarcompany.com": {
+    "ko": "공식 사이트: terranode.sistarcompany.com"
+  },
+  "SC Korea Ltd.": {
+    "ko": "SC Korea Ltd."
+  },
+  "Visit chd-medics.sistarcompany.com": {
+    "ko": "chd-medics.sistarcompany.com 방문하기"
+  },
+  "Visit cosmoseed.sistarcompany.com": {
+    "ko": "cosmoseed.sistarcompany.com 바로가기"
+  },
+  "Visit sispet.sistarcompany.com": {
+    "ko": "sispet.sistarcompany.com 방문하기",
+    "id": "Kunjungi sispet.sistarcompany.com",
+    "vi": "Truy cập sispet.sistarcompany.com",
+    "zh-CN": "访问 sispet.sistarcompany.com",
+    "ja": "sispet.sistarcompany.com を訪問"
+  },
+  "Official Site: sispet.sistarcompany.com": {
+    "ko": "공식 사이트: sispet.sistarcompany.com",
+    "id": "Situs Resmi: sispet.sistarcompany.com",
+    "vi": "Trang web chính thức: sispet.sistarcompany.com",
+    "zh-CN": "官方网站：sispet.sistarcompany.com",
+    "ja": "公式サイト: sispet.sistarcompany.com"
+  },
+  "Visit sispet.sistarcompany.com/dazzle": {
+    "ko": "sispet.sistarcompany.com/dazzle 방문하기",
+    "id": "Kunjungi sispet.sistarcompany.com/dazzle",
+    "vi": "Truy cập sispet.sistarcompany.com/dazzle",
+    "zh-CN": "访问 sispet.sistarcompany.com/dazzle",
+    "ja": "sispet.sistarcompany.com/dazzle を訪問"
+  },
+  "Official Site: sispet.sistarcompany.com/dazzle": {
+    "ko": "공식 사이트: sispet.sistarcompany.com/dazzle",
+    "id": "Situs Resmi: sispet.sistarcompany.com/dazzle",
+    "vi": "Trang web chính thức: sispet.sistarcompany.com/dazzle",
+    "zh-CN": "官方网站：sispet.sistarcompany.com/dazzle",
+    "ja": "公式サイト: sispet.sistarcompany.com/dazzle"
+  },
+  "Official Site: sispet.sistarcompany.com/ca-korea": {
+    "ko": "공식 사이트: sispet.sistarcompany.com/ca-korea",
+    "id": "Situs Resmi: sispet.sistarcompany.com/ca-korea",
+    "vi": "Trang chính thức: sispet.sistarcompany.com/ca-korea",
+    "zh-CN": "官方网站: sispet.sistarcompany.com/ca-korea",
+    "ja": "公式サイト: sispet.sistarcompany.com/ca-korea"
+  },
+  "Visit sispet.sistarcompany.com/ca-korea": {
+    "ko": "sispet.sistarcompany.com/ca-korea 바로가기",
+    "id": "Kunjungi sispet.sistarcompany.com/ca-korea",
+    "vi": "Truy cập sispet.sistarcompany.com/ca-korea",
+    "zh-CN": "访问 sispet.sistarcompany.com/ca-korea",
+    "ja": "sispet.sistarcompany.com/ca-korea へ移動"
+  },
+  "Official Site: sispet.sistarcompany.com/scarlettthecat": {
+    "ko": "공식 사이트: sispet.sistarcompany.com/scarlettthecat",
+    "id": "Situs Resmi: sispet.sistarcompany.com/scarlettthecat",
+    "vi": "Trang chính thức: sispet.sistarcompany.com/scarlettthecat",
+    "zh-CN": "官方网站: sispet.sistarcompany.com/scarlettthecat",
+    "ja": "公式サイト: sispet.sistarcompany.com/scarlettthecat"
+  },
+  "Visit sispet.sistarcompany.com/scarlettthecat": {
+    "ko": "sispet.sistarcompany.com/scarlettthecat 바로가기",
+    "id": "Kunjungi sispet.sistarcompany.com/scarlettthecat",
+    "vi": "Truy cập sispet.sistarcompany.com/scarlettthecat",
+    "zh-CN": "访问 sispet.sistarcompany.com/scarlettthecat",
+    "ja": "sispet.sistarcompany.com/scarlettthecat へ移動"
+  },
+  "Official Site: sispet.sistarcompany.com/foreveryoungdog": {
+    "ko": "공식 사이트: sispet.sistarcompany.com/foreveryoungdog",
+    "id": "Situs Resmi: sispet.sistarcompany.com/foreveryoungdog",
+    "vi": "Trang chính thức: sispet.sistarcompany.com/foreveryoungdog",
+    "zh-CN": "官方网站: sispet.sistarcompany.com/foreveryoungdog",
+    "ja": "公式サイト: sispet.sistarcompany.com/foreveryoungdog"
+  },
+  "Visit sispet.sistarcompany.com/foreveryoungdog": {
+    "ko": "sispet.sistarcompany.com/foreveryoungdog 바로가기",
+    "id": "Kunjungi sispet.sistarcompany.com/foreveryoungdog",
+    "vi": "Truy cập sispet.sistarcompany.com/foreveryoungdog",
+    "zh-CN": "访问 sispet.sistarcompany.com/foreveryoungdog",
+    "ja": "sispet.sistarcompany.com/foreveryoungdog へ移動"
+  },
+  "Open Formula Sheet": {
+    "ko": "포뮬러 시트 열람"
+  },
+  "Open Scarlett the Cat Portal": {
+    "ko": "Scarlett the Cat 포털 열람"
+  },
+  "B2B & Turnkey ODM Hub": {
+    "ko": "B2B 및 턴키 ODM 허브"
+  },
+  "Build RFQ / ODM Brief": {
+    "ko": "견적 요청서(RFQ) / ODM 브리프 생성"
+  },
+  "Open FOREVER-YOUNG Dog Portal": {
+    "ko": "FOREVER-YOUNG 반려견 포털 열기"
+  },
+  "View SKU Specs on Portal": {
+    "ko": "포털에서 SKU 세부 사양 확인"
+  },
+  "Open CA KOREA Portal": {
+    "ko": "CA KOREA 포털 바로가기"
+  },
+  "B2B Partnership Program": {
+    "ko": "B2B 파트너십 프로그램"
+  },
+  "Official Site: cosmoseed.sistarcompany.com": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com"
+  },
+  "Open Home": {
+    "ko": "홈 바로가기"
+  },
+  "Open Platform": {
+    "ko": "플랫폼 바로가기"
+  },
+  "Open Technology": {
+    "ko": "기술 사양 바로가기"
+  },
+  "Open Solutions": {
+    "ko": "솔루션 바로가기"
+  },
+  "Open Investors (IR)": {
+    "ko": "투자 정보(IR) 바로가기"
+  },
+  "Open Company": {
+    "ko": "기업 정보 바로가기"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/platform.html": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/platform.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/platform.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/platform.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/platform.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/platform.html"
+  },
+  "Visit cosmoseed.sistarcompany.com/platform.html": {
+    "ko": "cosmoseed.sistarcompany.com/platform.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/platform.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/platform.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/platform.html",
+    "ja": "cosmoseed.sistarcompany.com/platform.html へ移動"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/solutions.html#verify": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html#verify",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html#verify",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html#verify",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html#verify",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html#verify"
+  },
+  "Visit cosmoseed.sistarcompany.com/solutions.html#verify": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#verify 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html#verify",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html#verify",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html#verify",
+    "ja": "cosmoseed.sistarcompany.com/solutions.html#verify へ移動"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/solutions.html#esg": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html#esg",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html#esg",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html#esg",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html#esg",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html#esg"
+  },
+  "Visit cosmoseed.sistarcompany.com/solutions.html#esg": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#esg 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html#esg",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html#esg",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html#esg",
+    "ja": "cosmoseed.sistarcompany.com/solutions.html#esg へ移動"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/technology.html": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/technology.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/technology.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/technology.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/technology.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/technology.html"
+  },
+  "Visit cosmoseed.sistarcompany.com/technology.html": {
+    "ko": "cosmoseed.sistarcompany.com/technology.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/technology.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/technology.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/technology.html",
+    "ja": "cosmoseed.sistarcompany.com/technology.html へ移動"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/solutions.html": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/solutions.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/solutions.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/solutions.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/solutions.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/solutions.html"
+  },
+  "Visit cosmoseed.sistarcompany.com/solutions.html": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/solutions.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/solutions.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/solutions.html",
+    "ja": "cosmoseed.sistarcompany.com/solutions.html へ移動"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/investors.html": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/investors.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/investors.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/investors.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/investors.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/investors.html"
+  },
+  "Visit cosmoseed.sistarcompany.com/investors.html": {
+    "ko": "cosmoseed.sistarcompany.com/investors.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/investors.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/investors.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/investors.html",
+    "ja": "cosmoseed.sistarcompany.com/investors.html へ移動"
+  },
+  "Official Site: cosmoseed.sistarcompany.com/company.html": {
+    "ko": "공식 사이트: cosmoseed.sistarcompany.com/company.html",
+    "id": "Situs Resmi: cosmoseed.sistarcompany.com/company.html",
+    "vi": "Trang chính thức: cosmoseed.sistarcompany.com/company.html",
+    "zh-CN": "官方网站: cosmoseed.sistarcompany.com/company.html",
+    "ja": "公式サイト: cosmoseed.sistarcompany.com/company.html"
+  },
+  "Visit cosmoseed.sistarcompany.com/company.html": {
+    "ko": "cosmoseed.sistarcompany.com/company.html 바로가기",
+    "id": "Kunjungi cosmoseed.sistarcompany.com/company.html",
+    "vi": "Truy cập cosmoseed.sistarcompany.com/company.html",
+    "zh-CN": "访问 cosmoseed.sistarcompany.com/company.html",
+    "ja": "cosmoseed.sistarcompany.com/company.html へ移動"
+  },
+  "CosmoSeed Inc. Home": {
+    "ko": "CosmoSeed Inc. 홈",
+    "id": "Beranda CosmoSeed Inc.",
+    "vi": "Trang chủ CosmoSeed Inc.",
+    "zh-CN": "CosmoSeed Inc. 首页",
+    "ja": "CosmoSeed Inc. ホーム"
+  },
+  "Open Monograph": {
+    "ko": "모노그래프 열기",
+    "id": "Buka Monograf",
+    "vi": "Mở chuyên khảo",
+    "zh-CN": "打开专题报告",
+    "ja": "モノグラフを開く"
+  },
+  "CosmoSeed Bio-Inputs": {
+    "ko": "CosmoSeed 바이오 투입재(Bio-Inputs)"
+  },
+  "CosmoSeed Aqua Solutions": {
+    "ko": "CosmoSeed 아쿠아 솔루션"
+  },
+  "Open cosmoseed.sistarcompany.com/solutions.html#verify": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#verify 바로가기"
+  },
+  "Inspect Field Data QA": {
+    "ko": "필드 데이터 QA 점검"
+  },
+  "Open cosmoseed.sistarcompany.com/technology.html": {
+    "ko": "cosmoseed.sistarcompany.com/technology.html 바로가기"
+  },
+  "CosmoSeed AI Tech Specs": {
+    "ko": "CosmoSeed AI 기술 사양서(Tech Specs)"
+  },
+  "Open cosmoseed.sistarcompany.com/platform.html": {
+    "ko": "cosmoseed.sistarcompany.com/platform.html 바로가기"
+  },
+  "Open cosmoseed.sistarcompany.com/company.html": {
+    "ko": "cosmoseed.sistarcompany.com/company.html 바로가기"
+  },
+  "SISTAR Vietnam Inc.": {
+    "ko": "SISTAR Vietnam Inc."
+  },
+  "Explore IR Pitchdeck": {
+    "ko": "IR 피치덱 살펴보기 ->"
+  },
+  "Master Brochure": {
+    "ko": "마스터 브로슈어"
+  },
+  "Explore Partnership Gateway": {
+    "ko": "파트너십 게이트웨이 탐색"
+  },
+  "Live Family Portals & Proposals": {
+    "ko": "라이브 패밀리 포털 & 제안서 확인"
+  },
+  "Mulai Kemitraan Strategis B2B": {
+    "ko": "B2B 전략적 파트너십 구축"
+  },
+  "Explore B2B Strategic Partnership": {
+    "ko": "B2B 전략적 파트너십 모색"
+  },
+  "Pelajari Selengkapnya tentang Biondi & Platform AI": {
+    "ko": "Biondi 및 AI 플랫폼 부문 자세히 알아보기"
+  },
+  "Explore Full Biondi & AI Platforms Division": {
+    "ko": "Biondi 및 AI 플랫폼 사업부 총람"
+  },
+  "Buka Halaman Divisi": {
+    "ko": "사업 부문 페이지 바로가기"
+  },
+  "Explore Division Page": {
+    "ko": "사업 부문 상세 안내"
+  },
+  "Buka Halaman Kemitraan B2B": {
+    "ko": "B2B 파트너십 페이지 이동"
+  },
+  "Go to B2B Partnership Hub": {
+    "ko": "B2B 파트너십 허브 바로가기"
+  },
+  "Read Monograph": {
+    "ko": "모노그래프 열기",
+    "id": "Baca Monograf",
+    "vi": "Đọc chuyên khảo",
+    "zh-CN": "阅读专题报告",
+    "ja": "モノグラフを読む"
+  },
+  "CosmoSeed Inc.": {
+    "ko": "COSMO SEED Inc."
+  },
+  "Next: Executive Summary": {
+    "ko": "다음: 경영진 요약 보고서 (Executive Summary)"
+  },
+  "01. Signal Star Philosophy": {
+    "ko": "01. Signal Star 철학"
+  },
+  "Next: SISTAR Company Identity": {
+    "ko": "다음: SISTAR Company 기업 정체성(CI)"
+  },
+  "Next: Identity & Signatures": {
+    "ko": "다음: 기업 정체성 및 서명 날인 규약"
+  },
+  "Next: *SC 4 Core Pillars": {
+    "ko": "다음: *SC 4대 핵심 축(Core Pillars)"
+  },
+  "Next: 6-Layer SC Architecture": {
+    "ko": "다음: 6계층 SC 아키텍처"
+  },
+  "Next: Master Brochure": {
+    "ko": "다음: 마스터 브로슈어"
+  },
+  "Companion Annex: 15 Founder Projects": {
+    "ko": "별첨 부록: 15대 파운더 프로젝트"
+  },
+  "Open 15 Founder Projects": {
+    "ko": "15대 파운더 프로젝트 공개"
+  },
+  "Next: SISTAR CRM": {
+    "ko": "다음: SISTAR CRM"
+  },
+  "Next: 25+ Yr SISTAR Heritage": {
+    "ko": "Next: 25년 이상의 SISTAR 헤리티지"
+  },
+  "Explore 8 Global Bases (SISTAR Int'l)": {
+    "ko": "8대 글로벌 거점 살펴보기 (SISTAR Int'l)"
+  },
+  "SISTAR BH Korea Portal": {
+    "ko": "SISTAR BH Korea 포털"
+  },
+  "SISTAR Korea (AI Trade)": {
+    "ko": "SISTAR Korea (AI 무역)"
+  },
+  "Open SISTAR Korea": {
+    "ko": "SISTAR Korea 바로가기"
+  },
+  "Open SISTAR BH Korea": {
+    "ko": "SISTAR BH Korea 바로가기"
+  },
+  "Official Portal: PT. SISTAR Indonesia": {
+    "ko": "공식 포털: PT. SISTAR Indonesia"
+  },
+  "SHTP Plant (dfu.com.vn)": {
+    "ko": "SHTP 제조 공장 (dfu.com.vn)"
+  },
+  "Visit dfu.com.vn": {
+    "ko": "dfu.com.vn 방문하기"
+  },
+  "01. SC Korea HQ": {
+    "ko": "01. SC Korea 본사(HQ)"
+  },
+  "Open Node": {
+    "ko": "노드 열람"
+  },
+  "Open Academic Monograph": {
+    "ko": "학술 모노그래프 열기",
+    "id": "Buka Monograf Akademik",
+    "vi": "Mở chuyên khảo học thuật",
+    "zh-CN": "打开学术专著",
+    "ja": "学術モノグラフを開く"
+  },
+  "Open Business Model Dossier": {
+    "ko": "비즈니스 모델 문서 열기",
+    "id": "Buka Dokumen Model Bisnis",
+    "vi": "Mở hồ sơ mô hình kinh doanh",
+    "zh-CN": "打开商业模式档案",
+    "ja": "ビジネスモデル資料を開く"
+  },
+  "Read Lead Paper: Biz Quantum Mechanics": {
+    "ko": "리드 논문 열람: 비즈니스 양자역학(Biz Quantum Mechanics)"
+  },
+  "Next: Cosmo Seed™ Models": {
+    "ko": "다음: Cosmo Seed™ Models"
+  },
+  "Live Showcase: Qubit-Biz": {
+    "ko": "라이브 쇼케이스: Qubit-Biz"
+  },
+  "Read 8-Chapter Academic Paper": {
+    "ko": "8개 챕터 학술 논문 열람"
+  },
+  "Cosmo Seed™ Biz Models": {
+    "ko": "Cosmo Seed™ 비즈니스 모델"
+  },
+  "Pillar I: One Spark Galaxifying (9 Papers)": {
+    "ko": "Pillar I: One Spark Galaxifying (9편의 논문)"
+  },
+  "Open Sub-Module Spec": {
+    "ko": "세부 모듈 명세 열기",
+    "id": "Buka Spesifikasi Sub-Modul",
+    "vi": "Mở thông số mô-đun con",
+    "zh-CN": "打开子模块技术规范",
+    "ja": "サブモジュール仕様を開く"
+  },
+  "Next: Exo-Brain & RAG": {
+    "ko": "다음: Exo-Brain & RAG"
+  },
+  "Intelligence-Core Overview": {
+    "ko": "인텔리전스 코어 개요"
+  },
+  "Next: Biz Intelligence": {
+    "ko": "다음: 비즈니스 인텔리전스 (Biz Intelligence)"
+  },
+  "B2B Private RAG on Qubit-Biz": {
+    "ko": "Qubit-Biz 기반 B2B 엔터프라이즈 프라이빗 RAG"
+  },
+  "Track A: Scarlet-AI": {
+    "ko": "트랙 A: Scarlet-AI"
+  },
+  "Track B: Qubit-Biz": {
+    "ko": "트랙 B: Qubit-Biz"
+  },
+  "Start Pillar 01: Data Intelligence": {
+    "ko": "필러 01 착수: 데이터 인텔리전스"
+  },
+  "Explore Pillar (10 Sub-Modules)": {
+    "ko": "필러 탐색 (10개 하위 모듈)"
+  },
+  "Explore Pillar (3 Sub-Modules)": {
+    "ko": "필러 탐색 (3개 하위 모듈)"
+  },
+  "Explore Pillar (4 Sub-Modules)": {
+    "ko": "필라 상세 탐색 (4대 서브모듈)"
+  },
+  "Explore Pillar (9 Sub-Modules)": {
+    "ko": "필라 상세 탐색 (9대 서브모듈)"
+  },
+  "Explore Pillar (6 Sub-Modules)": {
+    "ko": "필라 상세 탐색 (6대 서브모듈)"
+  },
+  "Next: Commerce & Trade Engine": {
+    "ko": "다음: 커머스 & 무역 엔진"
+  },
+  "Next: Agent & Creation Forge": {
+    "ko": "다음: Agent & Creation Forge"
+  },
+  "Live Storefront: Scarlet-AI": {
+    "ko": "라이브 스토어프론트: Scarlet-AI"
+  },
+  "Pillar 04: Commerce & Trade": {
+    "ko": "Pillar 04: 커머스 & 무역"
+  },
+  "Next: 9 SISTAR AI Centers": {
+    "ko": "다음: 9대 SISTAR AI 센터"
+  },
+  "Live Showcase: SISTAR Media": {
+    "ko": "라이브 쇼케이스: SISTAR Media"
+  },
+  "Enter Trading Venue": {
+    "ko": "트레이딩 데스크 열기",
+    "id": "Masuk ke Meja Dagang",
+    "vi": "Mở sàn giao dịch",
+    "zh-CN": "进入交易专席",
+    "ja": "トレーディングデスクを開く"
+  },
+  "Explore Marketplace": {
+    "ko": "마켓플레이스 열기",
+    "id": "Jelajahi Marketplace",
+    "vi": "Khám phá sàn thương mại",
+    "zh-CN": "探索交易市场",
+    "ja": "マーケットプレイスを開く"
+  },
+  "Open cosmoseed.sistarcompany.com/solutions.html": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html 바로가기"
+  },
+  "Korea Trade HQ: SISTAR Korea": {
+    "ko": "한국 무역 본부: SISTAR Korea"
+  },
+  "Next: AI Marketplaces": {
+    "ko": "다음: AI 마켓플레이스"
+  },
+  "Open B2B Deal Proposals": {
+    "ko": "오픈 B2B 딜 프로포절"
+  },
+  "01. AI Global Trade": {
+    "ko": "01. AI 글로벌 무역"
+  },
+  "Next: Demand & Resell Engine": {
+    "ko": "다음: 디맨드 & 리셀 엔진"
+  },
+  "Engine Room: Intelligence-Core": {
+    "ko": "엔진 룸: 인텔리전스 코어"
+  },
+  "Track B: Qubit-Biz SaaS": {
+    "ko": "트랙 B: Qubit-Biz SaaS"
+  },
+  "Open Global Trade Desk": {
+    "ko": "글로벌 트레이드 데스크 열기"
+  },
+  "Explore Demand & Resell": {
+    "ko": "수요 분석 및 리셀링 시작"
+  },
+  "Inspect O2O & Fulfillment": {
+    "ko": "O2O 및 풀필먼트 인프라 확인"
+  },
+  "Request Partner Terms": {
+    "ko": "파트너십 계약 조건 요청"
+  },
+  "Enter Commercial Hub (4 Venues)": {
+    "ko": "커머셜 허브 진입 (4개 베뉴)"
+  },
+  "Enter Commercial Hub (3 Venues)": {
+    "ko": "커머셜 허브 진입 (3개 베뉴)"
+  },
+  "Enter Commercial Hub (2 Venues)": {
+    "ko": "커머셜 허브 진입 (2개 거점)"
+  },
+  "Open Venue Specification": {
+    "ko": "세부 플랫폼 명세 열기",
+    "id": "Buka Spesifikasi Venue",
+    "vi": "Mở thông số sàn",
+    "zh-CN": "打开专席技术规范",
+    "ja": "プラットフォーム仕様を開く"
+  },
+  "Inspect O2O / 3PL Spec": {
+    "ko": "O2O / 3PL 명세 열기",
+    "id": "Lihat Spesifikasi O2O / 3PL",
+    "vi": "Xem thông số O2O / 3PL",
+    "zh-CN": "查看 O2O / 3PL 规范",
+    "ja": "O2O / 3PL仕様を開く"
+  },
+  "SISTAR Studio Media": {
+    "ko": "SISTAR Studio 미디어"
+  },
+  "Demand & Resell Hub": {
+    "ko": "수요 결집 및 리셀 허브 (Demand & Resell Hub)"
+  },
+  "Open SisCart Spec": {
+    "ko": "SisCart 명세 열람"
+  },
+  "O2O & Fulfillment Hub": {
+    "ko": "O2O 및 풀필먼트 허브"
+  },
+  "Challenger S1–S6 Operator": {
+    "ko": "Challenger S1–S6 오퍼레이터"
+  },
+  "03. Demand & Resell Engine": {
+    "ko": "03. 수요 창출 및 리셀 엔진"
+  },
+  "Scarlet-AI Master Hub": {
+    "ko": "Scarlet-AI 마스터 허브"
+  },
+  "5-Hub CDOB Logistics (SC.ID)": {
+    "ko": "5개 거점 CDOB 로지스틱스 (SC.ID)"
+  },
+  "Open SaaS Specification": {
+    "ko": "SaaS 명세 열기",
+    "id": "Buka Spesifikasi SaaS",
+    "vi": "Mở thông số SaaS",
+    "zh-CN": "打开 SaaS 技术规范",
+    "ja": "SaaS仕様を開く"
+  },
+  "Open Forge Specification": {
+    "ko": "벤처 포지 명세 열기",
+    "id": "Buka Spesifikasi Forge",
+    "vi": "Mở thông số Forge",
+    "zh-CN": "打开克隆工坊规范",
+    "ja": "フォージ仕様を開く"
+  },
+  "Qubit-Biz Overview": {
+    "ko": "Qubit-Biz 개요"
+  },
+  "Request Enterprise Trial": {
+    "ko": "엔터프라이즈 트라이얼 신청"
+  },
+  "Open cosmoseed.sistarcompany.com/investors.html": {
+    "ko": "cosmoseed.sistarcompany.com/investors.html 바로가기"
+  },
+  "Our flagship physical-industry proof is CosmoSeed Inc. (cosmoseed.sistarcompany.com)—our dedicated smart-farming AI spin-off corporation. Using this exact Venture Cloning and Physical AI stack, CosmoSeed Inc. orchestrates rural Space Bank farms, third-party RaaS robotics, sisFarm Verify CCTV/weigh-scale origin QR kits, and 5-Tier 3D Living-Twin spatial displays without heavy land or factory CapEx.": {
+    "ko": "당사의 실물 산업 부문 플래그십 실증 사례는 스마트 파밍 AI 전담 분사 법인인 CosmoSeed Inc. (cosmoseed.sistarcompany.com)입니다. CosmoSeed Inc.는 바로 이 동일한 Venture Cloning 및 Physical AI 스택을 활용하여, 대규모 토지 매입이나 공장 CapEx 투자 없이도 지방 소재 Space Bank 농장, 서드파티 RaaS 로보틱스, sisFarm Verify CCTV/계량 스케일 원산지 QR 키트, 그리고 5-Tier 3D 리빙트윈(Living-Twin) 공간 디스플레이를 정교하게 오케스트레이션합니다."
+  },
+  "01. Enterprise AI OS": {
+    "ko": "01. 엔터프라이즈 AI OS"
+  },
+  "Next: Growth, Talent & Media": {
+    "ko": "다음: 성장, 인재 & 미디어"
+  },
+  "Live Spin-Off Proof: CosmoSeed Inc.": {
+    "ko": "라이브 스핀오프 실증: CosmoSeed Inc."
+  },
+  "Live Spin-Off Proof (CosmoSeed Inc.): Asset-light 4-party farm, RaaS robotics, and Yield-Lock QR SaaS orchestration.": {
+    "ko": "실시간 스핀오프 실증 사례 (CosmoSeed Inc.): 에셋라이트(Asset-light) 4자 농장, RaaS 로보틱스 및 Yield-Lock QR SaaS 오케스트레이션"
+  },
+  "Track A: Scarlet-AI Trade": {
+    "ko": "트랙 A: Scarlet-AI 무역"
+  },
+  "Partner Onboarding": {
+    "ko": "파트너 온보딩"
+  },
+  "Request B2B Quote": {
+    "ko": "B2B 견적 요청"
+  },
+  "Open B2B Arena (5 Modules)": {
+    "ko": "B2B 아레나 바로가기 (5개 모듈)"
+  },
+  "Open B2B Arena (4 Modules)": {
+    "ko": "B2B 아레나 바로가기 (4개 모듈)"
+  },
+  "Open Solution Spec": {
+    "ko": "솔루션 명세 열기",
+    "id": "Buka Spesifikasi Solusi",
+    "vi": "Mở thông số giải pháp",
+    "zh-CN": "打开方案规范",
+    "ja": "ソリューション仕様を開く"
+  },
+  "Inspect FinTech / Bank Spec": {
+    "ko": "핀테크 / 가치은행 명세 열기",
+    "id": "Lihat Spesifikasi FinTech / Bank",
+    "vi": "Xem thông số FinTech / Ngân hàng",
+    "zh-CN": "查看金融 / 价值银行规范",
+    "ja": "フィンテック／バンク仕様を開く"
+  },
+  "Growth, Talent & Media Hub": {
+    "ko": "성장, 인재 및 미디어 허브"
+  },
+  "Challengers Portal (S1–S6)": {
+    "ko": "Challengers 포털 (S1–S6)"
+  },
+  "SISTAR Studio Showcase": {
+    "ko": "SISTAR Studio 쇼케이스"
+  },
+  "Quantum FinTech & Banks Hub": {
+    "ko": "퀀텀 핀테크 & 뱅크스 허브 (Quantum FinTech & Banks Hub)"
+  },
+  "Farmland Space Bank (CosmoSeed Inc.)": {
+    "ko": "팜랜드 스페이스 뱅크 (CosmoSeed Inc.)"
+  },
+  "Rural Farmland Space Bank: Asset-light greenhouse and orchard slot contracting deployed with CosmoSeed Inc.": {
+    "ko": "농촌 농경지 Space Bank: CosmoSeed Inc.와 전개하는 에셋라이트(Asset-Light) 온실 및 과수원 슬롯 계약"
+  },
+  "03. Growth, Talent & Media": {
+    "ko": "03. 성장, 핵심 인재 및 미디어"
+  },
+  "Qubit-Biz Master Hub": {
+    "ko": "Qubit-Biz 마스터 허브"
+  },
+  "Propose Barter Offset": {
+    "ko": "바터 상계 제안"
+  },
+  "Open Sub-Monograph": {
+    "ko": "세부 모노그래프 열기",
+    "id": "Buka Sub-Monograf",
+    "vi": "Mở chuyên khảo con",
+    "zh-CN": "打开子专题报告",
+    "ja": "サブモノグラフを開く"
+  },
+  "DAZZLE": {
+    "ko": "대즐 (Dazzle)"
+  },
+  "Open Dossier": {
+    "ko": "Dossier 열람 ->"
+  },
+  "Official Hub: sispet.sistarcompany.com": {
+    "ko": "공식 허브: sispet.sistarcompany.com"
+  },
+  "CHD Medics Portal": {
+    "ko": "CHD Medics 포털"
+  },
+  "Co-operated with CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc. 공동 협력 운영"
+  },
+  "Agentic Aqua Tech: CosmoSeed Inc.": {
+    "ko": "에이전틱 아쿠아 테크: CosmoSeed Inc."
+  },
+  "Explore Agentic Aquaculture": {
+    "ko": "에이전틱 수산양식(Agentic Aquaculture) 탐색"
+  },
+  "Manufacturer Portal: SISTAR BH Korea": {
+    "ko": "제조사 포털: SISTAR BH Korea"
+  },
+  "SHTP Cleanroom (DFU)": {
+    "ko": "SHTP 클린룸 (DFU)"
+  },
+  "ASEAN Cold-Chain Anchor: PT. SISTAR Indonesia": {
+    "ko": "아세안 콜드체인 앵커: PT. SISTAR Indonesia"
+  },
+  "Open PT. SISTAR Indonesia": {
+    "ko": "PT. SISTAR Indonesia 바로가기"
+  },
+  "Open cosmoseed.sistarcompany.com/solutions.html#esg": {
+    "ko": "cosmoseed.sistarcompany.com/solutions.html#esg 바로가기"
+  },
+  "Trade Arena: Scarlet-AI": {
+    "ko": "무역 아레나: Scarlet-AI"
+  },
+  "Co-Creation: Biz-Hub": {
+    "ko": "공동 창출: Biz-Hub"
+  },
+  "Live Family Sites Directory": {
+    "ko": "실시간 패밀리 사이트 디렉토리"
+  },
+  "Open Dossier (4 L3)": {
+    "ko": "도시에 열람 (4 L3)"
+  },
+  "Open Dossier (5 L3)": {
+    "ko": "도시에 열람 (5 L3)"
+  },
+  "Live Site": {
+    "ko": "라이브 사이트 바로가기"
+  },
+  "Open Dossier (2 L3)": {
+    "ko": "도시에 열람 (2 L3)"
+  },
+  "Open Dossier (1 L3)": {
+    "ko": "도시에 열람 (1 L3)"
+  },
+  "Open Dossier (3 L3)": {
+    "ko": "도시에 열람 (3 L3)"
+  },
+  "Challengers Track (S1–S6)": {
+    "ko": "챌린저스 트랙 (S1–S6)"
+  },
+  "sisPet Hub": {
+    "ko": "SISPet 허브"
+  },
+  "Clinical Vet Line: MedIX Ayurvedic": {
+    "ko": "클리니컬 벳 라인: MedIX Ayurvedic"
+  },
+  "Generates recurring annual OS/slot subscriptions for CosmoSeed Inc.": {
+    "ko": "CosmoSeed Inc.의 반복적 연간 OS/슬롯 구독 매출 창출"
+  },
+  "STEM Smart-Farm Kits": {
+    "ko": "STEM 스마트팜 키트"
+  },
+  "K-Beauty Export Desk: SISTAR Korea": {
+    "ko": "K-뷰티 수출 데스크: SISTAR Korea"
+  },
+  "Pre-Order & O2O: Scarlet-AI": {
+    "ko": "선주문(Pre-Order) 및 O2O: Scarlet-AI"
+  },
+  "Spin-Off IR": {
+    "ko": "스핀오프 IR"
+  },
+  "5-Agent Tech": {
+    "ko": "5대 에이전트 기술"
+  },
+  "Verify & 3D Twins": {
+    "ko": "원산지 검증 및 3D 트윈"
+  },
+  "Open Alliance Monograph": {
+    "ko": "상생 모노그래프 열기",
+    "id": "Buka Monograf Aliansi",
+    "vi": "Mở chuyên khảo liên minh",
+    "zh-CN": "打开共创专著",
+    "ja": "共創モノグラフを開く"
+  },
+  "Tech Build Int'l": {
+    "ko": "테크 빌드 인터내셔널"
+  },
+  "GMP/CDMO Plant: SISTAR BH Korea": {
+    "ko": "GMP/CDMO 플랜트: SISTAR BH Korea"
+  },
+  "Next: Tech Build Int'l": {
+    "ko": "다음: Tech Build Int'l"
+  },
+  "Living Lab: CosmoSeed Inc.": {
+    "ko": "리빙랩: CosmoSeed Inc."
+  },
+  "Next: Zero-Wastage & Bio Campaigns": {
+    "ko": "다음: 제로 웨이스트(Zero-Wastage) 및 바이오 캠페인"
+  },
+  "Open Works-with-sisFarm Specs": {
+    "ko": "Works-with-sisFarm 오픈 규격서"
+  },
+  "Next: O2O Franchiseship": {
+    "ko": "다음: O2O 프랜차이즈십"
+  },
+  "Zero-Wastage Campaigns": {
+    "ko": "제로 웨이스트 캠페인"
+  },
+  "Apply as Store Challenger": {
+    "ko": "스토어 챌린저 지원하기"
+  },
+  "Biz-Hub pools all four heavy infrastructure layers across Korea, PT. SISTAR Indonesia, Vietnam, and CosmoSeed Inc.—so every alliance member enjoys conglomerate-grade execution while retaining independent brand pride.": {
+    "ko": "Biz-Hub는 한국, PT. SISTAR Indonesia, 베트남 및 CosmoSeed Inc.에 걸친 4대 고강도 하드 인프라 레이어를 통합 풀링합니다. 이를 통해 모든 얼라이언스 참여사는 독립 브랜드로서의 자부심을 온전히 유지하면서 대기업급의 실행 역량을 확보하게 됩니다."
+  },
+  "Vertical Stars: Biz-Galaxy": {
+    "ko": "버티컬 스타즈: Biz-Galaxy"
+  },
+  "Open B2B Directory": {
+    "ko": "B2B 디렉토리 열람"
+  },
+  "Join Co-Creation Alliance": {
+    "ko": "코크리에이션 얼라이언스 합류"
+  },
+  "Inspect ODM Protocol": {
+    "ko": "ODM 프로토콜 정밀 검토"
+  },
+  "Enter Co-Creation Hub": {
+    "ko": "공동 창작 허브 입장"
+  },
+  "Enter Co-Creation Hub (1 L3)": {
+    "ko": "공동 창작 허브 입장 (1 L3)"
+  },
+  "Enter Co-Creation Hub (2 L3)": {
+    "ko": "공동 창작 허브 입장 (2 L3)"
+  },
+  "Enter Co-Creation Hub (4 L3)": {
+    "ko": "공동 창작 허브 입장 (4 L3)"
+  },
+  "sistar-medix": {
+    "ko": "▸ SISTAR MedIX"
+  },
+  "pt-sistar-indonesia": {
+    "ko": "PT 씨스타 인도네시아"
+  },
+  "proposal portal": {
+    "ko": "제안서 포털"
+  },
+  "cosmoseed solutions": {
+    "ko": "cosmoseed 솔루션"
+  },
+  "cosmoseed platform": {
+    "ko": "cosmoseed 플랫폼"
+  },
+  "Official Deal Room: proposal.sistarcompany.com": {
+    "ko": "공식 딜 룸(Deal Room): proposal.sistarcompany.com"
+  },
+  "Submit Partner Listing": {
+    "ko": "파트너 리스팅 제출"
+  },
+  "Open SISTAR Proposals": {
+    "ko": "SISTAR 공식 제안서 열람"
+  },
+  "Visit proposal.sistarcompany.com": {
+    "ko": "proposal.sistarcompany.com 바로가기"
+  },
+  "B2B Partnership": {
+    "ko": "B2B 파트너십"
+  },
+  "Apply via Email": {
+    "ko": "이메일 지원"
+  },
+  "Open Challenger Guide (4 L3)": {
+    "ko": "챌린저 가이드(4 L3) 열람"
+  },
+  "Open Challenger Guide (1 L3)": {
+    "ko": "오픈 챌린저 가이드 (1 L3)"
+  },
+  "AgTech & RaaS Partner Desk: Onboard idle farmland (Space Bank), robotics, and municipal B2G rooms with CosmoSeed Inc.": {
+    "ko": "AgTech & RaaS 파트너 데스크: CosmoSeed Inc.와 함께 유휴 농지(스페이스 뱅크), 자동화 로보틱스 및 지자체 B2G 조달 파이프라인을 온보딩하십시오."
+  },
+  "Official Deal Decks: proposal.sistarcompany.com": {
+    "ko": "공식 딜 덱(Deal Decks): proposal.sistarcompany.com"
+  },
+  "Investor IR": {
+    "ko": "투자자 IR"
+  },
+  "Review Live Deal Proposals": {
+    "ko": "진행 중인 딜 제안서(Live Deal Proposals) 검토"
+  },
+  "Open proposal.sistarcompany.com": {
+    "ko": "proposal.sistarcompany.com 바로가기"
+  },
+  "CosmoSeed Partner Desk": {
+    "ko": "CosmoSeed 파트너 데스크"
+  },
+  "Open Partnership Dossier": {
+    "ko": "파트너십 도시에(Dossier) 열람"
+  },
+  "Request Data Room": {
+    "ko": "데이터룸 열람 요청"
+  },
+  "CosmoSeed IR Portal": {
+    "ko": "CosmoSeed IR 포털"
+  },
+  "Open IR Chapter": {
+    "ko": "IR 챕터 열람"
+  },
+  "Shoppable Mall: Scarlet-AI": {
+    "ko": "쇼퍼블 몰: Scarlet-AI"
+  },
+  "Open Media Channel": {
+    "ko": "미디어 채널 바로가기"
+  },
+  "Executive Summary": {
+    "ko": "총괄 요약 (Executive Summary)"
+  },
+  "Parent Hub": {
+    "ko": "상위 허브"
+  },
+  "OPTIBIO & SafeCell Specs": {
+    "ko": "OPTIBIO & SafeCell 세부 규격(Specs)"
+  },
+  "Next: 04. O2O & Fulfillment": {
+    "ko": "다음: 04. O2O 및 풀필먼트"
+  },
+  "Biz-Galaxy Hub": {
+    "ko": "Biz-Galaxy 허브"
+  },
+  "Open Scarlett 6-SKU Portal": {
+    "ko": "Scarlett 6-SKU 포털 접속"
+  },
+  "Open FOREVER-YOUNG 12-SKU Portal": {
+    "ko": "FOREVER-YOUNG 12-SKU 포털 열기"
+  },
+  "Official Site: bioherbs.sistarcompany.com": {
+    "ko": "공식 사이트: bioherbs.sistarcompany.com"
+  },
+  "Portal Home": {
+    "ko": "포털 홈"
+  },
+  "Raw Materials DB (199+)": {
+    "ko": "원료 DB (199+)"
+  },
+  "6 Target Industries": {
+    "ko": "6대 핵심 타깃 산업군"
+  },
+  "R&D & HPTLC QC": {
+    "ko": "R&D 및 HPTLC QC"
+  },
+  "Global Sourcing (IN·KR·GL)": {
+    "ko": "글로벌 소싱 (IN·KR·GL)"
+  },
+  "Stream A/B Custom OEM": {
+    "ko": "Stream A/B 커스텀 OEM"
+  },
+  "144+ Scientific Papers & SOPs": {
+    "ko": "144편 이상의 학술 논문 및 SOP"
+  },
+  "B2B Sample & COA Desk": {
+    "ko": "B2B 샘플 및 COA 데스크"
+  },
+  "Raw Materials Catalog: bioherbs.sistarcompany.com": {
+    "ko": "원료 카탈로그: bioherbs.sistarcompany.com"
+  },
+  "Inspect 199+ Raw Materials on BioHerbs": {
+    "ko": "BioHerbs 플랫폼에서 199종 이상의 원자재 규격 검토"
+  },
+  "Divisi 03: PT. SISTAR Indonesia": {
+    "ko": "사업부 03: PT. SISTAR Indonesia"
+  },
+  "Live R&D & GEO Portal: bioherbs.sistarcompany.com": {
+    "ko": "라이브 R&D 및 GEO 포털: bioherbs.sistarcompany.com"
+  },
+  "Open BioHerbs R&D & Library": {
+    "ko": "BioHerbs R&D 및 라이브러리 열람"
+  },
+  "Next: Venture Cloning Factory": {
+    "ko": "차기 단계: Venture Cloning Factory"
+  },
+  "Live Reference Portal: bioherbs.sistarcompany.com": {
+    "ko": "라이브 레퍼런스 포털: bioherbs.sistarcompany.com"
+  },
+  "Inspect Live Portal Architecture": {
+    "ko": "라이브 포털 아키텍처 점검"
+  },
+  "Next: 03. Petfood Bank": {
+    "ko": "다음: 03. Petfood Bank"
+  },
+  "02. Time/Space/Idea Banks": {
+    "ko": "02. 시공간/아이디어 뱅크 (Time/Space/Idea Banks)"
+  },
+  "sisPet Nutrition Hub": {
+    "ko": "SISPet Nutrition Hub"
+  },
+  "Biz-Hub Home": {
+    "ko": "Biz-Hub 홈"
+  },
+  "Next: 02. Co-Brands & Pooled ODM": {
+    "ko": "다음 단계: 02. 공동 브랜드 및 풀링 ODM"
+  },
+  "OEM & Custom Specs: bioherbs.sistarcompany.com/oem": {
+    "ko": "OEM 및 맞춤형 규격: bioherbs.sistarcompany.com/oem"
+  },
+  "Open BioHerbs OEM & Custom Desk": {
+    "ko": "BioHerbs OEM 및 맞춤형 데스크 열기"
+  },
+  "Open Studio Butter Spec": {
+    "ko": "Studio Butter 기술 사양서 확인"
+  },
+  "*sc Core": {
+    "ko": "*sc 코어"
+  },
+  "Visit bioherbs.sistarcompany.com": {
+    "ko": "bioherbs.sistarcompany.com 바로가기"
+  },
+  "Official Site: intelligence.sistarcompany.com": {
+    "ko": "공식 사이트: intelligence.sistarcompany.com"
+  },
+  "Visit intelligence.sistarcompany.com": {
+    "ko": "intelligence.sistarcompany.com 방문하기"
+  },
+  "Flagship Hub": {
+    "ko": "플래그십 허브"
+  },
+  "Biondi 5-Yr Heritage & About": {
+    "ko": "Biondi 5년의 헤리티지 & 기업 개요"
+  },
+  "Sovereign IT-AI Trade (8 Hubs)": {
+    "ko": "소버린 IT-AI 무역 (8대 허브)"
+  },
+  "Intelligence-Core R&D": {
+    "ko": "인텔리전스 코어 R&D"
+  },
+  "Qubit & Cosmo Seed™ Models": {
+    "ko": "Qubit & Cosmo Seed™ 모델"
+  },
+  "Scarlet-AI & Qubit-Biz Ops": {
+    "ko": "Scarlet-AI & Qubit-Biz 운영"
+  },
+  "Apps & AI Delights": {
+    "ko": "애플리케이션 & AI 딜라이트"
+  },
+  "B2B Partnership Desk": {
+    "ko": "B2B 파트너십 데스크"
+  },
+  "Scarlett Cat": {
+    "ko": "스칼렛 캣(Scarlett Cat)"
+  },
+  "FYD Dog": {
+    "ko": "FYD 도그(FYD Dog)"
+  },
+  "IPSA Indonesia (Divisi 08)": {
+    "ko": "IPSA 인도네시아 (제08사업부)"
+  },
+  "Overview": {
+    "ko": "개요"
+  },
+  "Live 9-Center Routing: intelligence.sistarcompany.com": {
+    "ko": "실시간 9대 센터 라우팅: intelligence.sistarcompany.com"
+  },
+  "Open Core R&D Portal": {
+    "ko": "코어 R&D 포털 바로가기"
+  },
+  "Sovereign IT-AI Trade: intelligence.sistarcompany.com": {
+    "ko": "소버린 IT-AI 무역: intelligence.sistarcompany.com"
+  },
+  "Open Sovereign Trade Desk": {
+    "ko": "소버린 트레이드 데스크 열기"
+  },
+  "Explore Apps & AI Delights": {
+    "ko": "애플리케이션 및 AI Delights 둘러보기"
+  },
+  "IT-AI Corp: intelligence.sistarcompany.com": {
+    "ko": "IT·AI 사업 법인: intelligence.sistarcompany.com"
+  },
+  "Core R&D Roadmap": {
+    "ko": "핵심 R&D 로드맵"
+  },
+  "AI Delights & Media Tech": {
+    "ko": "ai delights & media tech"
+  },
+  "Open AI Delights Showcase": {
+    "ko": "AI Delights 쇼케이스 바로가기"
+  },
+  "Open AI Delights Portal": {
+    "ko": "AI Delights 포털 진입"
+  },
+  "Scarlet-AI & mall.sisTV Ops": {
+    "ko": "Scarlet-AI & mall.sisTV 운영(Ops)"
+  },
+  "Biondi & Studio Butter Heritage": {
+    "ko": "Biondi & Studio Butter 헤리티지"
+  },
+  "Co-R&D Venture Studio": {
+    "ko": "공동 R&D 벤처 스튜디오"
+  },
+  "Pillar 01: SISTAR Studio": {
+    "ko": "필라 01: SISTAR Studio"
+  },
+  "Pillar 02: The SISTAR Post": {
+    "ko": "필라 02: The SISTAR Post"
+  },
+  "Sovereign Trade Desk: intelligence.sistarcompany.com": {
+    "ko": "소버린 무역 데스크: intelligence.sistarcompany.com"
+  },
+  "Open Sovereign Trade Portal": {
+    "ko": "소버린 무역 포털 바로가기"
+  },
+  "8-Country Sovereign Trade Matrix": {
+    "ko": "8개국 소버린 무역 매트릭스"
+  },
+  "Scarlet-AI Platform Ops": {
+    "ko": "Scarlet-AI 플랫폼 Ops"
+  },
+  "Propose SaaS Trade Deal": {
+    "ko": "SaaS 무역 딜 제안"
+  },
+  "Hardware Corridor: Tech Trade Int'l": {
+    "ko": "하드웨어 코리도: Tech Trade Int'l"
+  },
+  "L3 Spec: IT-AI & SaaS Trade": {
+    "ko": "L3 사양: IT-AI 및 SaaS 무역"
+  },
+  "Platform Operator: intelligence.sistarcompany.com": {
+    "ko": "플랫폼 운용사: intelligence.sistarcompany.com"
+  },
+  "Sovereign IT-AI Trade": {
+    "ko": "소버린 IT-AI 무역"
+  },
+  "Platform Ops Portal": {
+    "ko": "플랫폼 운용 포털"
+  },
+  "Enterprise AI Adoption: intelligence.sistarcompany.com": {
+    "ko": "엔터프라이즈 AI 도입: intelligence.sistarcompany.com"
+  },
+  "Enterprise Partnership Desk": {
+    "ko": "엔터프라이즈 파트너십 데스크"
+  },
+  "Partnership Desk: intelligence.sistarcompany.com": {
+    "ko": "파트너십 데스크: intelligence.sistarcompany.com"
+  },
+  "Open Partnership Configurator": {
+    "ko": "파트너십 컨피규레이터 열기"
+  },
+  "5 Partnership Models & Deal Builder": {
+    "ko": "5대 파트너십 모델 및 딜 빌더"
+  },
+  "Qubit-Biz Platform Governance": {
+    "ko": "Qubit-Biz 플랫폼 거버넌스"
+  },
+  "Cosmo Seed™ 3D Tensor": {
+    "ko": "Cosmo Seed™ 3D 텐서"
+  },
+  "24–72h Qubit Web Builder": {
+    "ko": "24–72시간 Qubit Web Builder"
+  },
+  "Sovereign SaaS Publishing: intelligence.sistarcompany.com": {
+    "ko": "소버린 SaaS 퍼블리싱: intelligence.sistarcompany.com"
+  },
+  "Sovereign SaaS Publishing": {
+    "ko": "소버린 SaaS 퍼블리싱"
+  },
+  "Explore Qubit Models": {
+    "ko": "Qubit 모델 탐색"
+  },
+  "Quantum Banks Hub": {
+    "ko": "Quantum Banks 허브"
+  },
+  "01. Qubit Banks Core": {
+    "ko": "01. Qubit Banks 코어"
+  },
+  "Venture Studio Desk: intelligence.sistarcompany.com": {
+    "ko": "벤처 스튜디오 데스크: intelligence.sistarcompany.com"
+  },
+  "Inspect 15 Live Verticals": {
+    "ko": "15개 라이브 버티컬 실사"
+  },
+  "Co-R&D AI Delight Studio": {
+    "ko": "공동 R&D AI Delight Studio"
+  },
+  "Open Partnership Desk": {
+    "ko": "오픈 파트너십 데스크"
+  },
+  "Parent Tech Corp: intelligence.sistarcompany.com": {
+    "ko": "모기업 테크 법인: intelligence.sistarcompany.com"
+  },
+  "Explore AI Delights & UX": {
+    "ko": "AI Delights & UX 탐색"
+  },
+  "SISTAR Intelligence": {
+    "ko": "sistar intelligence"
+  },
+  "IT-AI Operating Corp: intelligence.sistarcompany.com": {
+    "ko": "IT·AI 사업 운영 법인: intelligence.sistarcompany.com"
+  },
+  "Open IT-AI Partnership Desk": {
+    "ko": "IT-AI 파트너십 데스크 바로가기"
+  },
+  "Inspect SISTAR Intelligence": {
+    "ko": "SISTAR Intelligence 상세 검토"
+  },
+  "Terminology Note for Investment Committees: Within our diligence materials, Cosmo Seed™ (two words) refers to our universal quantum business-model blueprint, whereas CosmoSeed Inc. (one word with Inc.) is our standalone legal corporation dedicated to Smart Farming Agent & AI Farming Intelligence.": {
+    "ko": "투자심의위원회를 위한 용어 가이드: 당사 실사(DD) 자료에서 Cosmo Seed™(띄어쓰기 2단어)는 범용 퀀텀 비즈니스 모델 청사진을 의미하며, CosmoSeed Inc.(Inc.가 포함된 한 단어)는 스마트 파밍 에이전트 및 AI 파밍 인텔리전스를 전담하는 독립 법인입니다."
+  },
+  "Tangible Barriers to Entry: TÜV ISO 13485 & KVGMP manufacturing (SISTAR BH Korea), asset-light export clearing (SISTAR Korea), and 5-hub ASEAN cold-chain distribution (PT. SISTAR Indonesia).": {
+    "ko": "실질적 진입장벽: TÜV ISO 13485 및 KVGMP 제조(SISTAR BH Korea), 에셋 라이트(Asset-Light) 수출 통관(SISTAR Korea), ASEAN 5개 허브 콜드체인 유통(PT. SISTAR Indonesia)."
+  },
+  "Spin-Off IR: CosmoSeed Inc.": {
+    "ko": "스핀오프 IR: CosmoSeed Inc."
   }
 };

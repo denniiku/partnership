@@ -449,19 +449,19 @@
           '<p id="sc-gf-desc" style="margin:0 0 10px 0 !important;font-size:0.84rem;line-height:1.62;color:#475569;">' + t.desc + '</p>' +
           '<div style="font-family:\'Space Grotesk\',monospace;font-size:0.78rem;color:#0f766e;font-weight:600;">' +
             '<a href="mailto:sc@sistarcompany.com" style="color:#0f766e;text-decoration:none;">sc@sistarcompany.com</a> &bull; ' +
-            '<a href="https://sistarcompany.com/connect/" style="color:#0f172a;text-decoration:none;">connect hub &rarr;</a>' +
+            '<a href="https://sistarcompany.com/connect/" style="color:#0f172a;text-decoration:none;">connect hub</a>' +
           '</div>' +
         '</div>' +
         '<div>' +
           '<div id="sc-gf-c1" class="sc-gf-col-title">' + t.col1 + '</div>' +
           '<div class="sc-gf-links">' +
-            '<a href="https://sistarcompany.com/sistar-korea/" target="_blank" rel="noopener">SISTAR Korea &#8599;</a>' +
-            '<a href="https://sistarcompany.com/sistar-bh-korea/" target="_blank" rel="noopener">SISTAR BH Korea &#8599;</a>' +
-            '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">PT. SISTAR Indonesia &#8599;</a>' +
-            '<a href="https://cosmoseed.sistarcompany.com/" target="_blank" rel="noopener">CosmoSeed Inc. &#8599;</a>' +
-            '<a href="https://sistar-medix.sistarcompany.com/" target="_blank" rel="noopener">SISTAR MedIX &#8599;</a>' +
-            '<a href="https://sispet.sistarcompany.com/" target="_blank" rel="noopener">sisPet Inc. &#8599;</a>' +
-            '<a href="https://proposal.sistarcompany.com/" target="_blank" rel="noopener">Proposals &#8599;</a>' +
+            '<a href="https://sistarcompany.com/sistar-korea/" target="_blank" rel="noopener">SISTAR Korea</a>' +
+            '<a href="https://sistarcompany.com/sistar-bh-korea/" target="_blank" rel="noopener">SISTAR BH Korea</a>' +
+            '<a href="https://sistarcompany.com/pt-sistar-indonesia/" target="_blank" rel="noopener">PT. SISTAR Indonesia</a>' +
+            '<a href="https://cosmoseed.sistarcompany.com/" target="_blank" rel="noopener">CosmoSeed Inc.</a>' +
+            '<a href="https://sistar-medix.sistarcompany.com/" target="_blank" rel="noopener">SISTAR MedIX</a>' +
+            '<a href="https://sispet.sistarcompany.com/" target="_blank" rel="noopener">sisPet Inc.</a>' +
+            '<a href="https://proposal.sistarcompany.com/" target="_blank" rel="noopener">Proposals</a>' +
           '</div>' +
         '</div>' +
         '<div>' +
